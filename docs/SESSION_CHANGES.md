@@ -2,6 +2,19 @@
 
 当前会话记录写在本文件；历史记录已移至 [`SESSION_CHANGES_ARCHIVE.md`](SESSION_CHANGES_ARCHIVE.md)，按日期保留原始内容。
 
+## 2026-11-19
+
+### docs: 增加技能/法术数据分析路径
+
+- **改动原因**：为后续分析各职业技能/法术的伤害、治疗、Scaling 和属性来源，固化本次生命吸取（Life Drain）与吸血鬼（Vampirism）的排查方法。
+- **变更文件**：docs/REFERENCE_SKILL_ANALYSIS.md、AGENTS.md、docs/REFERENCE.md、docs/AGENT_REFERENCE.md、docs/SESSION_CHANGES.md。
+- **关键逻辑/映射关系**：
+  1. 新增 `docs/REFERENCE_SKILL_ANALYSIS.md`，记录从中文名 → 本地化键 → `--scan` 虚拟路径 → 导出 Skill/Spell/Perk 数据资产 → 读 `Exec*` 字段与 `AssetTags` → 属性映射与公式 → 验证的完整路径。
+  2. 明确两个目录：`Data/Generated/V2/Skill/{Skill,SkillAbility,SkillEffect}` 与 `Data/Generated/V2/Spell/{Spell,SpellAbility,SpellEffect}`；生命吸取在后者，Skill 目录没有 LifeDrain。
+  3. 记录关键映射：`ExecAttributeBonusRatio` 为千分比 Scaling（250 = 0.25），只缩放平坦加成与 Power Bonus，不缩放核心属性与 Healing Mod；`MagicalDamageBase`（魔法伤害）、`MagicalDamageMod`（魔法伤害加成）、`MagicalHealMod`（魔法治疗加成）分别对应装备/属性来源。
+  4. 记录特例：生命吸取治疗 = 造成伤害的 100%，只受 Healing Mod 影响；吸血鬼提供 `MagicalHealMod: 200`（20%），因此治疗 ×1.2。
+- **验证**：`git diff --check` 通过；文档内命令与实际 `--scan`/`--asset`/`--manifest` 用法一致；新增文档及索引链接目标均存在；代码围栏成对。仅本地提交，未推送。
+
 ## 2026-11-18
 
 ### fix: 最后秒数档位改为 15 秒起、每 30 秒一档至 165 秒

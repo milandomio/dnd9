@@ -9,6 +9,7 @@
 | 任务 | 文档 |
 |------|------|
 | 管道顺序、Spawner、坐标提取、实体分类 | [`REFERENCE_DATA_PIPELINE.md`](REFERENCE_DATA_PIPELINE.md) |
+| 技能/法术数据链、Exec 字段、Scaling、属性映射 | [`REFERENCE_SKILL_ANALYSIS.md`](REFERENCE_SKILL_ANALYSIS.md) |
 | SpawnRate、DropRate、变体和掉落详情显示 | [`REFERENCE_DROP_RATES.md`](REFERENCE_DROP_RATES.md) |
 | 地图模块、旋转、Layout、extra_rows、图片 | [`REFERENCE_MAP_MODULES.md`](REFERENCE_MAP_MODULES.md) |
 | SSR、SSG、JSON fetch、共享 Hook、Hydration | [`REFERENCE_FRONTEND_DATA.md`](REFERENCE_FRONTEND_DATA.md) |

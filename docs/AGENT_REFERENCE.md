@@ -253,6 +253,7 @@ git update-index --skip-worktree api/data/darkfindv5.db
 | `AGENT_REFERENCE.md` | 低频架构/页面/排障/文档索引归档 |
 | `REFERENCE.md` | 技术参考索引 |
 | `REFERENCE_DATA_PIPELINE.md` | 数据管道、Spawner、坐标和实体分类 |
+| `REFERENCE_SKILL_ANALYSIS.md` | 技能/法术数据链、Exec 字段、Scaling 与属性映射 |
 | `REFERENCE_DROP_RATES.md` | 生成概率、物品爆率和变体显示 |
 | `REFERENCE_MAP_MODULES.md` | 地图模块、Layout、旋转和图片 |
 | `REFERENCE_FRONTEND_DATA.md` | SSR/SSG、JSON 加载和 Hydration |
