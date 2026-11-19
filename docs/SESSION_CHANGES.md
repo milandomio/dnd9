@@ -1,5 +1,17 @@
 # 会话修改记录
 
+## 2026-11-20
+
+### feat: 实验功能改为行内文字链接
+
+- **改动原因**：用户希望把「地图轮换」做成「实验功能：地图轮换」这样的一行文字链接，而不是独立区块与卡片。
+- **变更文件**：web/src/pages/HomePage.tsx、docs/SESSION_CHANGES.md。
+- **关键逻辑/映射关系**：
+  1. 移除「实验功能」标题与实验卡片网格，改为底部一行：前缀「实验功能：」+ 链接「地图轮换」，链接指向 /:lang/dungeon_timer/，使用主题强调色与虚线下划线。
+  2. 删除 experimentalEntries 与区块样式；renderCard 仍供常规网格使用。
+  3. ui.home.experimental 与 ui.home.card_labels.dungeon_timer 两个既有文案复用，无新增 key。
+- **验证**：Prettier、tsc、ESLint 通过；重新构建成功；Playwright 确认首页无 h2 标题、底部存在「实验功能：地图轮换」链接且 href 正确、地图轮换不再以卡片形式出现。仅本地提交，未推送。
+
 当前会话记录写在本文件；历史记录已移至 [`SESSION_CHANGES_ARCHIVE.md`](SESSION_CHANGES_ARCHIVE.md)，按日期保留原始内容。
 
 ## 2026-11-19

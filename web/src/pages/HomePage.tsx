@@ -139,9 +139,6 @@ export default function HomePage() {
   }, [ssrData, dataVersion]);
 
   const entries = data.filter((e) => !('_comment' in e));
-  const experimentalEntries: IndexEntry[] = [
-    { page: 'dungeon_timer', label: 'dungeon_timer', count: 3 },
-  ];
 
   const renderCard = (entry: IndexEntry) => {
     const t = CARD_THEME[entry.page] ?? DEFAULT_THEME;
@@ -241,29 +238,28 @@ export default function HomePage() {
       </Helmet>
       <div style={CARD_GRID_STYLE}>{entries.map(renderCard)}</div>
 
-      <section style={{ marginTop: 32 }}>
-        <h2
+      <div
+        style={{
+          marginTop: 28,
+          display: 'flex',
+          alignItems: 'center',
+          gap: 4,
+          fontSize: 14,
+          color: tokens.muted,
+        }}
+      >
+        <span>{ut('ui.home.experimental')}：</span>
+        <Link
+          to={`/${lang}/dungeon_timer/`}
           style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 8,
-            margin: '0 0 12px',
-            fontSize: 18,
-            color: tokens.text,
+            color: tokens.accent,
+            textDecoration: 'none',
+            borderBottom: `1px dashed ${tokens.accent}`,
           }}
         >
-          <span
-            style={{
-              width: 4,
-              height: 18,
-              borderRadius: 2,
-              background: tokens.accent,
-            }}
-          />
-          {ut('ui.home.experimental')}
-        </h2>
-        <div style={CARD_GRID_STYLE}>{experimentalEntries.map(renderCard)}</div>
-      </section>
+          {ut('ui.home.card_labels.dungeon_timer')}
+        </Link>
+      </div>
     </div>
   );
 }
