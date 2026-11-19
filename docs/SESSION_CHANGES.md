@@ -4,6 +4,17 @@
 
 ## 2026-11-19
 
+### feat: 首页新增「实验功能」栏目，地图轮换移入该栏目
+
+- **改动原因**：用户要求首页最后新增「实验功能」栏目，并把「地图轮换」作为该栏目的二级条目，避免实验性功能与正式数据入口混排。
+- **变更文件**：web/src/pages/HomePage.tsx、web/src/i18n/uiLocale.ts、docs/SESSION_CHANGES.md。
+- **关键逻辑/映射关系**：
+  1. 首页拆成两块：常规条目网格（index.json 数据，去掉 _comment）与末尾的「实验功能」区块；dungeon_timer 不再出现在常规网格。
+  2. 抽出 renderCard(entry) 复用卡片渲染（图标、标题、副标题、悬停动画），常规与实验区块共用，避免重复大段 JSX。
+  3. 新增 ui.home.experimental 四语言文案（实验功能 / Experimental features / 実験機能 / 實驗功能），区块标题带主题色竖条。
+  4. 路由、导航与计时页本身不变。
+- **验证**：Prettier、tsc、ESLint 通过；重新构建成功；Playwright 确认首页底部有「实验功能」标题、地图轮换卡仅出现在该区块、常规网格不再包含它。仅本地提交，未推送。
+
 ### docs: 增加技能/法术数据分析路径
 
 - **改动原因**：为后续分析各职业技能/法术的伤害、治疗、Scaling 和属性来源，固化本次生命吸取（Life Drain）与吸血鬼（Vampirism）的排查方法。

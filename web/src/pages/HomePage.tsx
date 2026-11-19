@@ -112,6 +112,12 @@ const DEFAULT_THEME: CardTheme = {
   titleColorLight: '#333',
 };
 
+const CARD_GRID_STYLE = {
+  display: 'grid',
+  gridTemplateColumns: 'repeat(4, 1fr)',
+  gap: 14,
+} as const;
+
 export default function HomePage() {
   const ssrData = useSSRData<IndexEntry[]>('home');
   const [data, setData] = useState<IndexEntry[]>(ssrData || []);
@@ -132,6 +138,92 @@ export default function HomePage() {
       .catch(console.error);
   }, [ssrData, dataVersion]);
 
+  const entries = data.filter((e) => !('_comment' in e));
+  const experimentalEntries: IndexEntry[] = [
+    { page: 'dungeon_timer', label: 'dungeon_timer', count: 3 },
+  ];
+
+  const renderCard = (entry: IndexEntry) => {
+    const t = CARD_THEME[entry.page] ?? DEFAULT_THEME;
+    return (
+      <Link
+        key={entry.page}
+        to={`/${lang}/${entry.page}/`}
+        style={{
+          textDecoration: 'none',
+          display: 'block',
+          background: `linear-gradient(145deg, ${tokens.surface}, ${tokens.card})`,
+          border: `2px solid ${t.border}`,
+          borderRadius: 16,
+          padding: '18px 16px',
+          textAlign: 'center',
+          transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+          boxShadow: `0 4px 6px ${tokens.darkShadow}`,
+        }}
+        onMouseEnter={(e) => {
+          e.currentTarget.style.background = dark ? t.hoverBg : t.hoverBgLight;
+          e.currentTarget.style.transform = 'translateY(-8px) scale(1.02)';
+          e.currentTarget.style.boxShadow = `0 12px 24px ${tokens.deepShadow}`;
+          const cc = e.currentTarget.children[2] as HTMLElement;
+          if (cc) cc.style.color = dark ? t.titleColor : t.titleColorLight;
+        }}
+        onMouseLeave={(e) => {
+          const defBg = `linear-gradient(145deg, ${tokens.surface}, ${tokens.card})`;
+          e.currentTarget.style.background = defBg;
+          e.currentTarget.style.transform = 'none';
+          e.currentTarget.style.boxShadow = `0 4px 6px ${tokens.darkShadow}`;
+          const cc = e.currentTarget.children[2] as HTMLElement;
+          if (cc) cc.style.color = dark ? t.titleColor : t.titleColorLight;
+        }}
+      >
+        <div
+          style={{
+            fontSize: 50,
+            marginBottom: 4,
+            filter: `drop-shadow(0 0 8px ${t.border})`,
+          }}
+        >
+          {t.icon}
+        </div>
+        <div
+          style={{
+            color: tokens.text,
+            fontSize: 20,
+            fontWeight: 'bold',
+            marginBottom: 2,
+          }}
+        >
+          【{ut(`ui.home.card_labels.${entry.page}`)}】
+        </div>
+        <div style={{ color: t.titleColor, fontSize: 13 }}>
+          {entry.page === 'dungeon_timer'
+            ? ut('ui.timer.card_subtitle')
+            : entry.page === 'quest_npc'
+              ? ut('ui.home.quest_count').replace(
+                  '{count}',
+                  String(entry.count)
+                )
+              : ut('ui.home.card_subtitle')
+                  .replace('{label}', ut(`ui.home.card_labels.${entry.page}`))
+                  .replace('{count}', String(entry.count))}
+        </div>
+        <div style={{ color: tokens.muted, fontSize: 12, marginTop: 2 }}>
+          {entry.page === 'items' && ut('ui.home.view_items')}
+          {entry.page === 'monsters' && ut('ui.home.view_monsters')}
+          {entry.page === 'props' && ut('ui.home.view_props')}
+          {entry.page === 'lootdrops' && ut('ui.home.view_lootdrops')}
+          {entry.page === 'quest_npc' && ut('ui.home.view_quest_npc')}
+          {entry.page === 'dungeon_modules' &&
+            ut('ui.home.view_dungeon_modules')}
+          {entry.page === 'dungeon_shops' && ut('ui.home.view_dungeon_shops')}
+          {entry.page === 'lights' && ut('ui.home.view_lights')}
+          {entry.page === 'crafts' && ut('ui.home.view_crafts')}
+          {entry.page === 'dungeon_timer' && ut('ui.home.view_dungeon_timer')}
+        </div>
+      </Link>
+    );
+  };
+
   return (
     <div style={{ maxWidth: 'var(--shell-max)' as const, margin: '0 auto' }}>
       <Helmet>
@@ -147,107 +239,31 @@ export default function HomePage() {
         <meta property="og:description" content={description} />
         <meta property="og:type" content="website" />
       </Helmet>
-      <div
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(4, 1fr)',
-          gap: 14,
-        }}
-      >
-        {[
-          { page: 'dungeon_timer', label: 'dungeon_timer', count: 3 },
-          ...data.filter((e) => !('_comment' in e)),
-        ].map((entry) => {
-          const t = CARD_THEME[entry.page] ?? DEFAULT_THEME;
-          return (
-            <Link
-              key={entry.page}
-              to={`/${lang}/${entry.page}/`}
-              style={{
-                textDecoration: 'none',
-                display: 'block',
-                background: `linear-gradient(145deg, ${tokens.surface}, ${tokens.card})`,
-                border: `2px solid ${t.border}`,
-                borderRadius: 16,
-                padding: '18px 16px',
-                textAlign: 'center',
-                transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-                boxShadow: `0 4px 6px ${tokens.darkShadow}`,
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.background = dark
-                  ? t.hoverBg
-                  : t.hoverBgLight;
-                e.currentTarget.style.transform =
-                  'translateY(-8px) scale(1.02)';
-                e.currentTarget.style.boxShadow = `0 12px 24px ${tokens.deepShadow}`;
-                const cc = e.currentTarget.children[2] as HTMLElement;
-                if (cc)
-                  cc.style.color = dark ? t.titleColor : t.titleColorLight;
-              }}
-              onMouseLeave={(e) => {
-                const defBg = `linear-gradient(145deg, ${tokens.surface}, ${tokens.card})`;
-                e.currentTarget.style.background = defBg;
-                e.currentTarget.style.transform = 'none';
-                e.currentTarget.style.boxShadow = `0 4px 6px ${tokens.darkShadow}`;
-                const cc = e.currentTarget.children[2] as HTMLElement;
-                if (cc)
-                  cc.style.color = dark ? t.titleColor : t.titleColorLight;
-              }}
-            >
-              <div
-                style={{
-                  fontSize: 50,
-                  marginBottom: 4,
-                  filter: `drop-shadow(0 0 8px ${t.border})`,
-                }}
-              >
-                {t.icon}
-              </div>
-              <div
-                style={{
-                  color: tokens.text,
-                  fontSize: 20,
-                  fontWeight: 'bold',
-                  marginBottom: 2,
-                }}
-              >
-                【{ut(`ui.home.card_labels.${entry.page}`)}】
-              </div>
-              <div style={{ color: t.titleColor, fontSize: 13 }}>
-                {entry.page === 'dungeon_timer'
-                  ? ut('ui.timer.card_subtitle')
-                  : entry.page === 'quest_npc'
-                    ? ut('ui.home.quest_count').replace(
-                        '{count}',
-                        String(entry.count)
-                      )
-                    : ut('ui.home.card_subtitle')
-                        .replace(
-                          '{label}',
-                          ut(`ui.home.card_labels.${entry.page}`)
-                        )
-                        .replace('{count}', String(entry.count))}
-              </div>
-              <div style={{ color: tokens.muted, fontSize: 12, marginTop: 2 }}>
-                {entry.page === 'items' && ut('ui.home.view_items')}
-                {entry.page === 'monsters' && ut('ui.home.view_monsters')}
-                {entry.page === 'props' && ut('ui.home.view_props')}
-                {entry.page === 'lootdrops' && ut('ui.home.view_lootdrops')}
-                {entry.page === 'quest_npc' && ut('ui.home.view_quest_npc')}
-                {entry.page === 'dungeon_modules' &&
-                  ut('ui.home.view_dungeon_modules')}
-                {entry.page === 'dungeon_shops' &&
-                  ut('ui.home.view_dungeon_shops')}
-                {entry.page === 'lights' && ut('ui.home.view_lights')}
-                {entry.page === 'crafts' && ut('ui.home.view_crafts')}
-                {entry.page === 'dungeon_timer' &&
-                  ut('ui.home.view_dungeon_timer')}
-              </div>
-            </Link>
-          );
-        })}
-      </div>
+      <div style={CARD_GRID_STYLE}>{entries.map(renderCard)}</div>
+
+      <section style={{ marginTop: 32 }}>
+        <h2
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 8,
+            margin: '0 0 12px',
+            fontSize: 18,
+            color: tokens.text,
+          }}
+        >
+          <span
+            style={{
+              width: 4,
+              height: 18,
+              borderRadius: 2,
+              background: tokens.accent,
+            }}
+          />
+          {ut('ui.home.experimental')}
+        </h2>
+        <div style={CARD_GRID_STYLE}>{experimentalEntries.map(renderCard)}</div>
+      </section>
     </div>
   );
 }

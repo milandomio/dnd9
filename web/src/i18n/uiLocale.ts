@@ -3641,6 +3641,7 @@ const UI_EXTRA_LOCALE: Partial<Record<SupportedLang, UILocaleDict>> = {
     'ui.crafts.tab.ores': '矿类',
     'ui.nav.dungeon_timer': '轮换',
     'ui.home.card_labels.dungeon_timer': '地图轮换',
+    'ui.home.experimental': '实验功能',
     'ui.home.view_dungeon_timer':
       '查看三张地图在单人队列 / 双人队列 / 三人队列下的轮换倒计时',
     'ui.timer.title': '地图轮换计算器',
@@ -3790,6 +3791,7 @@ const UI_EXTRA_LOCALE: Partial<Record<SupportedLang, UILocaleDict>> = {
     'ui.crafts.tab.ores': 'Ores',
     'ui.nav.dungeon_timer': 'Rotation',
     'ui.home.card_labels.dungeon_timer': 'Rotation',
+    'ui.home.experimental': 'Experimental features',
     'ui.home.view_dungeon_timer':
       'See the Solo / Duo / Trio queue rotation timers for all three maps',
     'ui.timer.title': 'Map Rotation Calculator',
@@ -3938,6 +3940,7 @@ const UI_EXTRA_LOCALE: Partial<Record<SupportedLang, UILocaleDict>> = {
     'ui.crafts.tab.ores': '鉱石',
     'ui.nav.dungeon_timer': 'ローテーション',
     'ui.home.card_labels.dungeon_timer': 'ローテーション',
+    'ui.home.experimental': '実験機能',
     'ui.home.view_dungeon_timer':
       '3マップのソロ / デュオ / トリオ待機列ローテーションタイマーを見る',
     'ui.timer.title': 'マップローテーション計算機',
@@ -4081,6 +4084,7 @@ const UI_EXTRA_LOCALE: Partial<Record<SupportedLang, UILocaleDict>> = {
     'ui.crafts.tab.ores': '礦類',
     'ui.nav.dungeon_timer': '輪替',
     'ui.home.card_labels.dungeon_timer': '地圖輪替',
+    'ui.home.experimental': '實驗功能',
     'ui.home.view_dungeon_timer':
       '查看三張地圖在單人佇列 / 雙人佇列 / 三人佇列下的輪替倒數',
     'ui.timer.title': '地圖輪替計算器',
