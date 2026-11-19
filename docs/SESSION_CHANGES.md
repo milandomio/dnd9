@@ -2,6 +2,19 @@
 
 ## 2026-11-20
 
+### deploy: 新补丁解包更新（0.18.161.10817）与备用映射回退
+
+- **改动原因**：游戏于 2026-11-19 21:02 更新（Steam buildid 26782212），需按补丁流程重新解包、重建 DB、构建 Web。旧映射 0.18.160.10688 对新补丁导致 555 项类/结构反序列化失败；换用用户提供的 0.18.161.10817 后降到 2 项：`Cave_BaseCamp_A`、`Cave_BaseCamp_P` 因补丁未重存这两张旧地图，其 `DCPropDestructCustomizeData` 仍按旧结构序列化，新映射无法解析。
+- **变更文件**：extractor/Program.cs、extractor/BatchExport.cs、extractor/README.md、extractor/keys/README.md、docs/BUILD_AND_DEPLOY.md、docs/SESSION_CHANGES.md、api/data/darkfindv5.db（本地提交）。
+- **关键逻辑/映射关系**：
+  1. 新增 `--fallback-usmap FILE`：批量导出主映射序列化失败时，临时切换备用映射重试；成功则记录 `Fallback` 字段并在差异文档统计「备用映射回退」数量，随后恢复主映射。
+  2. 旧映射导出这两张地图的结果与 11-12 部署逐字节相同（SHA 分别为 25932e5e…、09d2511a…），应用后状态均为 `unchanged`，故回退不引入数据变化。
+  3. 映射获取规则写入文档：usmap 由维护者在 Windows 上用 FModel 生成，**需要新版本时直接询问用户提供，禁止从网络搜索/下载**；批量失败数十至数百项属于映射不匹配，应取得新映射后重跑，不能依赖回退。
+  4. 解包结果：24,827 项，更新 561、新增 118、删除 0、未变 24,148、失败 0、回退 2；14 个目录原子替换成功，旧资源快照为 `extractor/output/update/backup-20261119T163445-b5d5e112/Content`，差异文档 `update-diff-20261119T163445-b5d5e112.md`。
+  5. DB 全量重建：53,104,640 字节，48 表，integrity_check=ok；item_entities 818、lootdrop_groups 75,979、lootdrop_rate_items 25,387、spawners 47,668、monster_entities 740、props_entities 566、translations 13,761。
+  6. 数据版本 `vd9949b43b9fcd317c19fa8f9`，dataDate 1795106521；`Fairy Mushroom Torch` 已随新本地化更新为「仙灵蘑菇火把」。
+- **验证**：解包报告 `Completed/Applied=true`、`Failed=0`、`ApplyError=null`；DB integrity_check 通过；Web 构建 2,970 页、14,992 个文件、sitemap 11,680 URL；preview 8081 首页、物品、掉落、任务 NPC 页面 HTTP 200；`test:item-rarity`、`test:i18n`（29 项）、`test:cache`、解包器备份轮换测试全部通过。仅本地提交，未推送。
+
 ### feat: 实验功能改为行内文字链接
 
 - **改动原因**：用户希望把「地图轮换」做成「实验功能：地图轮换」这样的一行文字链接，而不是独立区块与卡片。

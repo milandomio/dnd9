@@ -41,7 +41,7 @@ Log.Logger = new LoggerConfiguration()
 try
 {
     var options = new Dictionary<string, string>(StringComparer.Ordinal);
-    string[] knownOptions = ["--paks", "--asset", "--output", "--usmap", "--usmap-dir", "--aes-file", "--game",
+    string[] knownOptions = ["--paks", "--asset", "--output", "--usmap", "--usmap-dir", "--fallback-usmap", "--aes-file", "--game",
         "--manifest", "--output-root", "--apply-to", "--report", "--scan", "--config"];
     for (var i = 0; i < args.Length; i += 2)
     {
@@ -105,6 +105,18 @@ try
         Console.WriteLine($"Mappings: {usmap} (optional for .locres)");
     }
 
+    FileUsmapTypeMappingsProvider? fallbackMappings = null;
+    if (options.TryGetValue("--fallback-usmap", out var fallbackPath))
+    {
+        if (!batch)
+            throw new ArgumentException("--fallback-usmap requires --manifest.");
+        fallbackPath = Path.GetFullPath(fallbackPath);
+        if (!File.Exists(fallbackPath))
+            throw new FileNotFoundException($"Fallback mapping file not found: {fallbackPath}");
+        fallbackMappings = new FileUsmapTypeMappingsProvider(fallbackPath);
+        Console.WriteLine($"Fallback mappings: {fallbackPath}");
+    }
+
     FAesKey? aesKey = null;
     var aesFile = options.GetValueOrDefault("--aes-file", settings.AesFile);
     if (File.Exists(aesFile))
@@ -145,7 +157,7 @@ try
         provider.ChangeCulture("en");
     }
     if (batch)
-        return await BatchExport.RunAsync(provider, options);
+        return await BatchExport.RunAsync(provider, options, fallbackMappings);
 
     if (!provider.TryGetGameFile(asset, out var file))
         throw new FileNotFoundException($"Resource not found in mounted containers: {asset}");

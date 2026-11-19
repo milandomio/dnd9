@@ -2,6 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
 using CUE4Parse.FileProvider;
+using CUE4Parse.MappingsProvider.Usmap;
 using CUE4Parse.UE4.VirtualFileSystem;
 
 internal static class BatchExport
@@ -12,7 +13,8 @@ internal static class BatchExport
         WriteIndented = true,
     };
 
-    public static async Task<int> RunAsync(DefaultFileProvider provider, Dictionary<string, string> options)
+    public static async Task<int> RunAsync(DefaultFileProvider provider, Dictionary<string, string> options,
+        FileUsmapTypeMappingsProvider? fallbackMappings = null)
     {
         var manifestPath = Path.GetFullPath(options["--manifest"]);
         var inventory = JsonSerializer.Deserialize<Inventory>(await File.ReadAllTextAsync(manifestPath), JsonOptions)
@@ -67,18 +69,47 @@ internal static class BatchExport
             var file = provider[job.Asset];
             var result = new ExportResult(job.Relative, file.Path, (file as VfsEntry)?.Vfs.Path);
             report.Results.Add(result);
+            string? json = null;
             try
             {
-                var json = await AssetExporter.SerializeAsync(provider, file);
-                result.Sha256 = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(json))).ToLowerInvariant();
-                await AssetExporter.WriteAtomicAsync(Path.Combine(outputRoot, job.Relative), json);
-                result.Status = "exported";
+                json = await AssetExporter.SerializeAsync(provider, file);
             }
             catch (Exception error)
             {
-                result.Status = "failed";
-                result.Error = error.ToString();
-                Console.Error.WriteLine($"FAILED {job.Relative}: {error.Message}");
+                if (fallbackMappings is null)
+                {
+                    result.Status = "failed";
+                    result.Error = error.ToString();
+                    Console.Error.WriteLine($"FAILED {job.Relative}: {error.Message}");
+                }
+                else
+                {
+                    var primaryMappings = provider.MappingsContainer;
+                    provider.MappingsContainer = fallbackMappings;
+                    try
+                    {
+                        json = await AssetExporter.SerializeAsync(provider, file);
+                        result.Fallback = options.GetValueOrDefault("--fallback-usmap");
+                        Console.WriteLine($"FALLBACK {job.Relative}: primary mapping failed; exported with fallback mapping.");
+                    }
+                    catch (Exception fallbackError)
+                    {
+                        result.Status = "failed";
+                        result.Error = error + "\n--- fallback mapping ---\n" + fallbackError;
+                        Console.Error.WriteLine($"FAILED {job.Relative}: {error.Message}; fallback: {fallbackError.Message}");
+                    }
+                    finally
+                    {
+                        provider.MappingsContainer = primaryMappings;
+                    }
+                }
+            }
+
+            if (json is not null)
+            {
+                result.Sha256 = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(json))).ToLowerInvariant();
+                await AssetExporter.WriteAtomicAsync(Path.Combine(outputRoot, job.Relative), json);
+                result.Status = "exported";
             }
             if ((index + 1) % 100 == 0 || index + 1 == jobs.Length)
             {
@@ -233,6 +264,7 @@ internal static class BatchExport
             .AppendLine($"- 新增：{added.Length}")
             .AppendLine($"- 删除：{report.Removed.Length}")
             .AppendLine($"- 未变：{unchanged}")
+            .AppendLine($"- 备用映射回退：{report.Results.Count(result => result.Fallback is not null)}")
             .AppendLine();
 
         AppendDiffSection(document, "更新文件", updated);
@@ -276,6 +308,7 @@ internal static class BatchExport
         public string Status { get; set; } = "pending";
         public string? Sha256 { get; set; }
         public string? Error { get; set; }
+        public string? Fallback { get; set; }
     }
     private sealed record UpdateReport(string OriginalRoot, string OutputRoot, string? BackupRoot, string[] Folders)
     {

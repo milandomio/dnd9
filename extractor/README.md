@@ -109,10 +109,13 @@ nohup setsid dotnet bin/Release/net10.0/Extractor.dll \
 ```bash
 nohup setsid dotnet bin/Release/net10.0/Extractor.dll \
   --manifest update-scope.json \
+  --usmap keys/当前版本.usmap \
   --output-root output/update/Content \
   --apply-to /home/mio/fmod/Output/Exports/DungeonCrawler/Content \
   --report output/update/update-report.json > update.log 2>&1 < /dev/null &
 ```
+
+映射由维护者在 Windows 上用 FModel 生成。需要更新版本时直接向维护者索取，不要从网络搜索或下载；网上不存在与最新补丁同步的映射。若个别未重存的旧资源在新映射下失败，而旧映射可正常导出且结果与上一轮部署逐字节相同，可追加 `--fallback-usmap keys/上一版本.usmap`；报告记录 `Fallback` 字段，差异文档统计回退数量，必须核对回退项为 `unchanged`。批量失败数十至数百项属于映射不匹配，应取得新映射后重跑，不能依赖回退。
 
 独立使用时修改 `--apply-to` 为自己的 Content 目录，省略该参数仅暂存。补丁更新采用「当前项目资源 + 上一轮旧资源 + 持久差异文档」循环：
 
@@ -124,7 +127,7 @@ nohup setsid dotnet bin/Release/net10.0/Extractor.dll \
 
 任一解析失败时跳过目录替换；替换失败时尝试反向回滚，异常记录在 `ApplyError`。差异文档写入失败时不标记旧备份，保留旧资源并报告错误。备份与原目录需位于支持目录重命名的同一文件系统。
 
-正式更新成功判据：进程结束、日志出现 `Batch complete`，报告为 `Completed=true`、`Applied=true`、`Failed=0`、`ApplyError=null` 且存在 `DiffDocument`。仅暂存时应为 `Applied=false`。进度行或进程启动不代表成功。
+正式更新成功判据：进程结束、日志出现 `Batch complete`，报告为 `Completed=true`、`Applied=true`、`Failed=0`、`ApplyError=null` 且存在 `DiffDocument`。仅暂存时应为 `Applied=false`。进度行或进程启动不代表成功。使用 `--fallback-usmap` 时同时核对回退项与上一轮部署一致。
 
 报告包含所有文件的 `Asset`、`Source`、`Sha256`、`Status`、`Removed` 和差异文档路径。传入带 `files` 的 fmodel-query 清单时额外记录 `UnmatchedExisting`。复用暂存目录时仅应用本次报告列出的文件，旧暂存产物不会混入新项目资源。
 
@@ -142,6 +145,6 @@ CUE4Parse 同时挂载所有容器，按 `ReadOrder` 降序查找同一个虚拟
 
 ## 本项目补丁流程
 
-提供最新 usmap → 更新 `keys/` → 从游戏容器更新并清理 14 个目录 → 重建 DB、运行 API 清洗 → Web 构建 → preview HTTP 200 及适用测试 → 记录并本地提交。解包步骤替代 `~/sync_fmod.sh`，推送仍需用户明确要求。站点步骤见主仓库 [`docs/BUILD_AND_DEPLOY.md`](../docs/BUILD_AND_DEPLOY.md) 的「更新部署」。
+向维护者索取最新 usmap（Windows FModel 制作，网上没有最新版）→ 更新 `keys/` → 从游戏容器更新并清理 14 个目录 → 重建 DB、运行 API 清洗 → Web 构建 → preview HTTP 200 及适用测试 → 记录并本地提交。解包步骤替代 `~/sync_fmod.sh`，推送仍需用户明确要求。站点步骤见主仓库 [`docs/BUILD_AND_DEPLOY.md`](../docs/BUILD_AND_DEPLOY.md) 的「更新部署」。
 
 常见失败包括 AES、usmap 或引擎配置不匹配，配套容器缺失，资源类型不支持。先检查第一个具体错误，保留旧源及备份，修正后再运行。Oodle 优先使用内置实现，必要时尝试通过 CUE4Parse 下载并初始化当前平台的本机库。

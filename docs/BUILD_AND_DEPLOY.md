@@ -28,14 +28,19 @@ sleep 2 && curl -s -o /dev/null -w "HTTP %{http_code}\n" http://localhost:8081/
 
 先按 [`extractor/README.md`](../extractor/README.md) 配置 `extractor/config.local.json` 的 `paksDirectory`，把最新 AES 和匹配游戏版本的 usmap 放在 `extractor/keys/`。固定范围由 `extractor/update-scope.json` 维护，包含所有子目录与新增资源；定位其他资源见 [`extractor/docs/FOLDER_DISCOVERY.md`](../extractor/docs/FOLDER_DISCOVERY.md)。
 
+**usmap 必须向维护者索取**：映射由维护者在 Windows 上用 FModel 从当前游戏版本制作，网上没有与最新补丁同步的版本。需要新映射时直接询问用户，不要搜索或下载；游戏更新后先确认 `extractor/keys/` 中已有对应版本再开始解包。批量导出 `Failed` 突增（数十至数百）且集中在类/结构反序列化时，说明映射不匹配，应停止并取得新映射后重跑。
+
 ```bash
 git status --short
 # 1. 在 extractor/ 中，锁定恢复与构建成功后运行（各步后台执行并检查日志）
 nohup setsid dotnet bin/Release/net10.0/Extractor.dll \
   --manifest update-scope.json \
+  --usmap keys/当前版本.usmap \
   --output-root output/update/Content \
   --apply-to /home/mio/fmod/Output/Exports/DungeonCrawler/Content \
   --report output/update/update-report.json > update.log 2>&1 < /dev/null &
+# 仅当个别未重存的旧资源在新映射下失败、旧映射可导出且结果与上一轮逐字节相同时，
+# 追加 --fallback-usmap keys/上一版本.usmap，并在报告中核对这些项为 unchanged。
 # 2. 仅在报告确认解包替换全部成功后，在 api/ 中运行
 nohup setsid python main.py --rebuild-db > pipeline.log 2>&1 < /dev/null &
 # 3. 非 dev 分支：管道成功且 DB 可用后，在 web/ 中运行；dev 直接启动 Vite
@@ -46,7 +51,7 @@ nohup setsid npm run build > build.log 2>&1 < /dev/null &
 
 规则：
 
-- 解包进程结束且报告 `Completed=true`、`Applied=true`、`Failed=0`、`ApplyError=null`、`DiffDocument` 指向已生成的差异 Markdown 后，才能运行 API 管道。任一资源解析失败时保留项目目录；修正配置后重跑。
+- 解包进程结束且报告 `Completed=true`、`Applied=true`、`Failed=0`、`ApplyError=null`、`DiffDocument` 指向已生成的差异 Markdown 后，才能运行 API 管道。任一资源解析失败时保留项目目录；修正配置后重跑。使用 `--fallback-usmap` 时，逐项核对回退资源为 `unchanged` 或确认数据无变化，并把回退数量写入会话记录。
 - 每个范围目录整体备份并替换：新资源进入项目 Content，原项目 Content 完整移动到 `BackupRoot`；差异文档统计更新、新增、删除和未变文件，保留在 `output/update/`。下一轮只清理带 `comparison-complete` 标记且对应差异文档仍存在、并且属于同一 `--apply-to` 目录的旧快照；未完成对比或其他项目的备份均保留。范围外目录保持原状。需要恢复时按解包模块文档操作。
 - `--rebuild-db` 强制全量重建，由管道完成新 DB 的替换；管道必须后台跑并检查 `api/pipeline.log`，成功后用 sqlite-debug 确认 DB 可读、表数量正常。
 - 非 `dev` 分支：管道成功后再运行 Web 构建，构建完成必须验证 preview HTTP 200。`dev` 分支跳过 Web 构建，按 AGENTS.md 启动 Vite 开发模式，无需验证 HTTP 200。
