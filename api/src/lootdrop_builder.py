@@ -886,6 +886,15 @@ def build_and_save_lootdrop_details(
             for _entry in _g_list:
                 _entry["_entity_name"] = _entry.pop("_variant", "")
                 _entry.pop("_q_prio", None)
+        # Entries with no positive rate come from lootdrop rows disabled for
+        # that group+grade (LootDropCount == 0). They must not surface as
+        # sources, otherwise the item page lists monsters that never drop it.
+        for _g in list(_group_drop_info.keys()):
+            _kept = [_e for _e in _group_drop_info[_g] if any(_v > 0 for _v in (_e.get("drop_rates") or {}).values())]
+            if _kept:
+                _group_drop_info[_g] = _kept
+            else:
+                del _group_drop_info[_g]
         # Sort by spawn_rate * drop_rate descending
         for _g_list in _group_drop_info.values():
             _g_list.sort(key=lambda x: x["spawn_rate"] * x["drop_rates"].get("豪客赛", 0), reverse=True)

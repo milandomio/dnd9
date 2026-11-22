@@ -1,5 +1,22 @@
 # 会话修改记录
 
+## 2026-11-22
+
+### fix: 爆率计算忽略 LootDropCount=0 的停用条目
+
+- **改动原因**：`/zh-Hans/lootdrops/TwistedAbyssHorn/` 等物品页把“恶魔狂战士”等实际不掉落的怪物列为来源。根因是 `drop_count`（`LootDropCount`）为 0 表示该组该档停用，但 `compute_drop_rate` / `compute_group_drop_rates` / `compute_container_drop_rates` / `compute_variant_rate` 解包时丢弃该字段（或未跳过），且 `lootdrop_builder` 输出 `group_drop_info` 时不过滤全零条目。同理 `lootdrop_rate_items.drop_count=0`（如 `BlackRose_7001`）也不应计入池内物品与共享分母。
+- **变更文件**：`api/src/drop_rate.py`、`api/src/lootdrop_builder.py`、`docs/SESSION_CHANGES.md`。
+- **关键逻辑/映射关系**：
+  1. 预加载阶段：`lootdrop_groups` 中 `drop_count<=0` 的行不再登记到 `_ordered_drop_groups` / `_ld_id_to_groups`（仍保留在 `_ld_groups` 供计算时逐条跳过）；`lootdrop_rate_items` 中 `drop_count<=0` 的行整体跳过，避免死变体进入 `_existing_variant_suffixes` 与 spawner 映射。
+  2. 四处爆率计算改为解包 `drop_count` 并在 `<=0` 时跳过；`compute_drop_rate` 额外按 `lootdrop_rate_items.drop_count>0` 过滤 `item_info`；`_ld_luck_grade_count` 不计零数量条目，避免稀释共享分母。
+  3. `lootdrop_builder` 在品质去重后剔除 `drop_rates` 全零的 `group_drop_info` 条目，并删除空组键；空来源物品因此不再生成详情文件，索引随后剔除未发布条目。
+- **验证**：
+  - `python main.py` 43.17s 通过，无 ERROR/Traceback，模块图片校验通过。
+  - `TwistedAbyssHorn.json`：`monsters=['恶魔处刑者']`，Inferno 组 `PVE 22.5 / 普通 30 / 豪客赛 30 / 逆袭赛 30`；`BattleWornArmorFragment.json`：`monsters=['地狱猎手']`，同数值。
+  - 全量审计：489 个详情文件，空来源 0，`group_drop_info` 1696 条中零爆率条目 0；`BreathOfTheDeceased`、`BrokenWarHorn`、`CursedBell`、`CaptainsCorrodedKey` 等仅靠停用条目出现的物品已从索引移除。
+  - `npm run build` 142.7s 成功（2964 页、14920 文件、11620 sitemap URL）；`vite preview` 下 `/`、`/zh-Hans/lootdrops/TwistedAbyssHorn/`、`/zh-Hans/lootdrops/BattleWornArmorFragment/` 均 HTTP 200；dist 数据文件确认来源仅剩正确怪物。
+  - `npm run check`（0 errors / 20 既有 warnings）、`test:cache`、`BASE_URL=http://localhost:8081 test:i18n`（29/29）、`test:item-rarity` 全部通过。
+
 ## 2026-11-20
 
 ### deploy: 新补丁解包更新（0.18.161.10817）与备用映射回退

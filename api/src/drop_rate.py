@@ -155,13 +155,20 @@ class DropRateEngine:
         for _row in _c.execute(
             "SELECT group_id, dungeon_grade, lootdrop_id, lootdrop_rate_id, drop_count FROM lootdrop_groups"
         ):
-            self._ordered_drop_groups.setdefault(_row["lootdrop_id"], []).append(_row["group_id"])
+            # drop_count == 0 disables the lootdrop for that group+grade, so it
+            # must not register as a drop source for spawner/base-item mapping.
+            if _row["drop_count"] > 0:
+                self._ordered_drop_groups.setdefault(_row["lootdrop_id"], []).append(_row["group_id"])
             self._ld_groups.setdefault(_row["group_id"], {}).setdefault(_row["dungeon_grade"], []).append(
                 (_row["lootdrop_id"], _row["lootdrop_rate_id"], _row["drop_count"])
             )
 
         # lootdrop_rate_items
         for _row in _c.execute("SELECT lootdrop_id, item_name, luck_grade, drop_count FROM lootdrop_rate_items"):
+            # Item-level drop_count 0 means "never drops": skip it entirely so it
+            # is not exported as a variant suffix or spawner-mapped item.
+            if _row["drop_count"] <= 0:
+                continue
             self._ordered_rate_items.append((_row["lootdrop_id"], _row["item_name"]))
             self._ld_rate_items.setdefault(_row["lootdrop_id"], {}).setdefault(_row["item_name"], []).append(
                 (_row["luck_grade"], _row["drop_count"])
@@ -169,9 +176,16 @@ class DropRateEngine:
         for _ld_id, _items in self._ld_rate_items.items():
             _lg_counts: dict[int, int] = {}
             for _item_name, _item_entries in _items.items():
-                for _lg, _ in _item_entries:
+                _has_count = False
+                for _lg, _cnt in _item_entries:
+                    # item drop_count 0 means the item never drops from this pool,
+                    # so it must not count towards the shared divisor.
+                    if _cnt <= 0:
+                        continue
                     _lg_counts[_lg] = _lg_counts.get(_lg, 0) + 1
-                self._item_to_ld_ids.setdefault(_item_name, set()).add(_ld_id)
+                    _has_count = True
+                if _has_count:
+                    self._item_to_ld_ids.setdefault(_item_name, set()).add(_ld_id)
             for _lg, _cnt in _lg_counts.items():
                 self._ld_luck_grade_count[(_ld_id, _lg)] = _cnt
 
@@ -198,7 +212,9 @@ class DropRateEngine:
         # Build lootdrop_id → group_ids mapping (from _ld_groups)
         for _gid, _grades in self._ld_groups.items():
             for _grade_data in _grades.values():
-                for _ld_id, _lr_id, _ in _grade_data:
+                for _ld_id, _lr_id, _drop_count in _grade_data:
+                    if _drop_count <= 0:
+                        continue
                     self._ld_id_to_groups.setdefault(_ld_id, set()).add(_gid)
 
         # Build base item → spawner keywords once instead of scanning all rate
@@ -322,7 +338,9 @@ class DropRateEngine:
             seen_drop_ids: set[str] = set()
             for group_id in group_ids:
                 for grade_rows in self._ld_groups.get(group_id, {}).values():
-                    for lootdrop_id, _, _ in grade_rows:
+                    for lootdrop_id, _, _drop_count in grade_rows:
+                        if _drop_count <= 0:
+                            continue
                         if lootdrop_id in seen_drop_ids:
                             continue
                         seen_drop_ids.add(lootdrop_id)
@@ -458,18 +476,24 @@ class DropRateEngine:
         found = False
         _item_lookup = 0.0
         _weight_math = 0.0
-        for ld_id, lr_id, _ in grade_data:
+        for ld_id, lr_id, drop_count in grade_data:
+            if drop_count <= 0:
+                # LootDropCount 0 = pool disabled for this group+grade.
+                continue
             rate_items = self._ld_rate_items.get(ld_id, {})
             _item_lookup_started = time.perf_counter() if profile is not None else 0.0
             item_info = self._resolve_rate_item(ld_id, rate_items, item_name)
             if profile is not None:
                 _item_lookup += time.perf_counter() - _item_lookup_started
-            if item_info is None:
+            if not item_info:
+                continue
+            _valid_item_info = [(lg, cnt) for lg, cnt in item_info if cnt > 0]
+            if not _valid_item_info:
                 continue
             found = True
             _weight_math_started = time.perf_counter() if profile is not None else 0.0
             _rate_total = self._ld_rate_totals.get(lr_id, 10000)
-            for luck_grade, _item_count in item_info:
+            for luck_grade, _item_count in _valid_item_info:
                 _pool_weight = self._ld_rate_weights.get(lr_id, {}).get(luck_grade, 0)
                 _shared = self._ld_luck_grade_count.get((ld_id, luck_grade), 1)
                 total_weight += _pool_weight / _shared / _rate_total
@@ -719,13 +743,17 @@ class DropRateEngine:
                 grade_data = self._ld_groups.get(ldg_id, {}).get(full_grade, [])
                 if not grade_data:
                     continue
-                for ld_id, lr_id, _ in grade_data:
+                for ld_id, lr_id, drop_count in grade_data:
+                    if drop_count <= 0:
+                        continue
                     rate_items = self._ld_rate_items.get(ld_id, {})
                     if not rate_items:
                         continue
                     _lg_weights: dict[int, int] = {}
                     for _item_entries in rate_items.values():
-                        for lg, _ in _item_entries:
+                        for lg, cnt in _item_entries:
+                            if cnt <= 0:
+                                continue
                             _w = self._ld_rate_weights.get(lr_id, {}).get(lg, 0)
                             if _w > _lg_weights.get(lg, 0):
                                 _lg_weights[lg] = _w
@@ -753,13 +781,17 @@ class DropRateEngine:
                     continue
                 total_any_prob = 0.0
                 for ld_id, lr_id, drop_count in grade_data:
+                    if drop_count <= 0:
+                        continue
                     rate_items = self._ld_rate_items.get(ld_id, {})
                     if not rate_items:
                         continue
                     rate_total = self._ld_rate_totals.get(lr_id, 10000)
                     _lg_set: set[int] = set()
                     for _item_entries in rate_items.values():
-                        for lg, _ in _item_entries:
+                        for lg, cnt in _item_entries:
+                            if cnt <= 0:
+                                continue
                             _lg_set.add(lg)
                     ld_prob = 0.0
                     for lg in _lg_set:
@@ -796,16 +828,20 @@ class DropRateEngine:
             return 0.0
         total_weight = 0.0
         found = False
-        for ld_id, lr_id, _ in grade_data:
+        for ld_id, lr_id, drop_count in grade_data:
+            if drop_count <= 0:
+                continue
             if target_ld_id and ld_id != target_ld_id:
                 continue
             _found_lgs: list[int] | None = None
             if item_name:
                 rate_items = self._ld_rate_items.get(ld_id, {})
                 item_info = _find_rate_item(rate_items, item_name)
-                if item_info is None:
+                if not item_info:
                     continue
-                _found_lgs = [lg for lg, _ in item_info]
+                _found_lgs = [lg for lg, cnt in item_info if cnt > 0]
+                if not _found_lgs:
+                    continue
             found = True
             if _rt_cache is not None:
                 _rate_total = _rt_cache.setdefault(lr_id, self._ld_rate_totals.get(lr_id, 10000))
