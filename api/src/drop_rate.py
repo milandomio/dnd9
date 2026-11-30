@@ -510,6 +510,18 @@ class DropRateEngine:
             profile["compute_overhead"] += _total - _grade_lookup - _item_lookup - _weight_math
         return result
 
+    def compute_family_drop_rate(self, ldg_id: str, base_item_name: str, full_grade: int) -> float:
+        """Sum drop rates of all quality variants of a base item in one group."""
+        _lootdrop_ids = {
+            _ld_id for _rows in self._ld_groups.get(ldg_id, {}).values() for _ld_id, _lr_id, _cnt in _rows if _cnt > 0
+        }
+        _total = 0.0
+        for _ld_id in _lootdrop_ids:
+            for _name in self._ld_rate_items.get(_ld_id, {}):
+                if _name == base_item_name or re.sub(r"_\d{4}$", "", _name) == base_item_name:
+                    _total += self.compute_drop_rate(ldg_id, _name, full_grade)
+        return _total
+
     def _resolve_group_rate_inputs(
         self, item_name: str, monster_name: str, group_key: str
     ) -> tuple[set[str], set[str], int | None, list[int]]:

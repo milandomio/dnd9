@@ -1,5 +1,24 @@
 # 会话修改记录
 
+## 2026-12-01
+
+### fix: 隐藏综合爆率为 0 的坐标；修正物品刷新率与变体合计
+
+- **改动原因**：`/zh-Hans/items/SkullKey/` 的唯一世界刷新点综合爆率为 0（生成率 100% × 物品爆率 0%），不应显示；排查中还发现直接刷新条目的生成率被写死 100、基名回退到 0 权重变体导致 LavaMushroom 被误隐藏、零生成率条目被清理后前端“未匹配即显示”导致 BlackRose 的 187 个坐标全被列出。
+- **变更文件**：`api/src/enrichment.py`、`api/src/drop_rate.py`、`docs/REFERENCE_DROP_RATES.md`、`docs/SESSION_CHANGES.md`。
+- **关键逻辑/映射关系**：
+  1. 直接刷新条目 `spawn_rate` 改为 `spawner_entries.spawn_rate`（取不到时回退 100）：SkullKey 100、LavaMushroom 90、BlackRose 0。
+  2. 各模式物品爆率全 0 时显式写入 0 值，便于核对“生成率 × 爆率”两层；前端可见性仍按物品爆率 > 0，综合爆率为 0 的坐标隐藏（不单凭 `spawn_rate=0` 隐藏，避免宝藏哥布林等缺省 0 的真实来源被误删）。
+  3. 新增 `compute_family_drop_rate`：基名回退到 0 权重变体时汇总同族变体（LavaMushroom→_5001 为 0，家族合计 100%）。
+  4. 零爆率清理保留物品自身的直接刷新条目，避免 `group_drop_info` 为空时前端 `!match` 分支把原始坐标全部显示。
+- **验证**：
+  - `python main.py` 25.62s 通过，无 ERROR/Traceback，模块图片校验通过。
+  - `items/SkullKey`：数据 1 个坐标（生成率 100%、四模式爆率 0），页面“共 0 个位置点”，无“综合爆率 0%”卡片。
+  - `items/BlackRose`：0 个位置点（生成率 0、爆率 0）；`items/LavaMushroom`：40 个位置点，参考爆率 `熔岩菇90%[普通:100%][豪客赛:100%][逆袭赛:100%]`；`items/Ale`：1 个位置点不变。
+  - `items/SilverCoin` 44 点、`items/GoldCoins` 420 点；`lootdrops/SkullKey` 1 点、综合爆率 3%，未受影响。
+  - `npm run build` 72.3s 成功（2964 页、14920 文件）；上述页面与 `/zh-Hans/lootdrops/SkullKey/` 均 HTTP 200。
+  - `npm run check` 0 errors / 20 既有 warnings；`ruff`/`black --check` 通过。
+
 ## 2026-11-22
 
 ### fix: 爆率计算忽略 LootDropCount=0 的停用条目

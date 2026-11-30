@@ -51,6 +51,8 @@ SpawnerDataAsset
 
 - 坐标级 `spawn_rate` 只有不等于 100 时才显示。
 - 实体级 `drop_rates` 是该实体的聚合爆率；物品级则是指定物品爆率。
+- 物品页“直接刷新”条目（`group_drop_info` 的翻译等于物品翻译）的 `spawn_rate` 取 `spawner_entries.spawn_rate`；`drop_rates` 全 0 时仍写出各模式 0 值，便于核对两层爆率。零生成率条目也保留，避免前端“未匹配即显示”把原始坐标全部列出。
+- 坐标可见性按物品爆率判断：可见模式爆率为 0（综合爆率 = 生成率 × 物品爆率 = 0）即隐藏；不要仅凭 `spawn_rate=0` 隐藏，部分真实来源（如宝藏哥布林）该字段缺省为 0。基名回退变体权重为 0 时（如 LavaMushroom→_5001）改用同族变体合计。
 - 坐标 score 为 `spawn_rate * high_roller_rate / 100`，低于导出阈值的坐标可在 `lootdrop_builder.py` 过滤。
 - 怪物来源按钮按 `max_score` 降序；没有爆率数据的条目排最后并保持可见。
 - 变体点按 `group_parent` 去重计算有效刷怪位，不能直接用坐标点数代替互斥组数。

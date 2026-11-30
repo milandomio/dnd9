@@ -71,6 +71,10 @@ def enrich_all_entities(
                 seen_groups.add(g)
         if not seen_groups:
             continue
+        # Real spawner generation rate; fall back to 100 for base-name mapped spawners.
+        _spawn_rate = spawn_rate_cache.get(iname)
+        if _spawn_rate is None:
+            _spawn_rate = 100.0
         group_drop_info: dict[str, list[dict]] = {}
         for g in seen_groups:
             suffixes = MODULE_GROUP_FLOOR_SUFFIXES.get(g, [])
@@ -87,11 +91,30 @@ def enrich_all_entities(
                 rate_pct = _round_rate(best_rate * 100)
                 if rate_pct > 0:
                     mode_rates[mode_name] = rate_pct
+            if not mode_rates:
+                # Keep explicit 0% entries so the page can show both the
+                # spawner generation rate and the item drop rate.
+                mode_rates = {_mn: 0.0 for _mn in DUNGEON_MODE_NAMES.values()}
+                # Base-name fallback may resolve to a zero-weight variant
+                # (e.g. LavaMushroom_5001); try the whole quality family.
+                family_rates: dict[str, float] = {}
+                for mode_id, mode_name in DUNGEON_MODE_NAMES.items():
+                    best_rate = 0.0
+                    for suffix in suffixes:
+                        full_grade = mode_id * 1000 + suffix
+                        rate = drop_engine.compute_family_drop_rate(ldg_id, iname, full_grade)
+                        if rate > best_rate:
+                            best_rate = rate
+                    rate_pct = _round_rate(best_rate * 100)
+                    if rate_pct > 0:
+                        family_rates[mode_name] = rate_pct
+                if family_rates:
+                    mode_rates = family_rates
             group_drop_info[g] = [
                 {
                     "translation": entity_data["translation"],
                     "translation_key": entity_data.get("translation_key", ""),
-                    "spawn_rate": 100,
+                    "spawn_rate": _spawn_rate,
                     "drop_rates": mode_rates,
                 }
             ]
@@ -302,10 +325,16 @@ def enrich_all_entities(
             changed = False
             new_gdi: dict[str, list[dict]] = {}
             for g, entries in gdi.items():
+                # Keep the item's own direct-spawn entry even at 0% so the page
+                # can still hide its coords instead of falling back to "match
+                # not found" and rendering every raw spawn point.
+                _self_translation = edata.get("translation")
                 filtered = [
                     e
                     for e in entries
-                    if e.get("spawn_rate", 0) > 0 or any(v > 0 for v in e.get("drop_rates", {}).values())
+                    if e.get("spawn_rate", 0) > 0
+                    or any(v > 0 for v in e.get("drop_rates", {}).values())
+                    or e.get("translation") == _self_translation
                 ]
                 if filtered:
                     new_gdi[g] = filtered
