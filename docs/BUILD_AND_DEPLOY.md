@@ -28,7 +28,7 @@ sleep 2 && curl -s -o /dev/null -w "HTTP %{http_code}\n" http://localhost:8081/
 
 先按 [`extractor/README.md`](../extractor/README.md) 配置 `extractor/config.local.json` 的 `paksDirectory`，把最新 AES 和匹配游戏版本的 usmap 放在 `extractor/keys/`。固定范围由 `extractor/update-scope.json` 维护，包含所有子目录与新增资源；定位其他资源见 [`extractor/docs/FOLDER_DISCOVERY.md`](../extractor/docs/FOLDER_DISCOVERY.md)。
 
-**usmap 必须向维护者索取**：映射由维护者在 Windows 上用 FModel 从当前游戏版本制作，网上没有与最新补丁同步的版本。需要新映射时直接询问用户，不要搜索或下载；游戏更新后先确认 `extractor/keys/` 中已有对应版本再开始解包。批量导出 `Failed` 突增（数十至数百）且集中在类/结构反序列化时，说明映射不匹配，应停止并取得新映射后重跑。
+**usmap 必须向维护者索取**：映射由维护者在 Windows 上用 FModel 从当前游戏版本制作，网上没有与最新补丁同步的版本。需要新映射时直接询问用户，不要搜索或下载；游戏更新后先确认 `extractor/keys/` 中已有对应版本再开始解包。维护者产出的新映射默认备选位置为 `E:\Game\fmod`（WSL `/mnt/e/Game/fmod`），按版本号取用并复制到 `extractor/keys/`，不要全盘搜索 usmap 文件。批量导出 `Failed` 突增（数十至数百）且集中在类/结构反序列化时，说明映射不匹配，应停止并取得新映射后重跑。
 
 ```bash
 git status --short

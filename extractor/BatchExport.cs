@@ -25,6 +25,8 @@ internal static class BatchExport
         var folders = inventory.Folders.Select(NormalizeRelative).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
         if (folders.Any(folder => folders.Any(other => folder != other && folder.StartsWith(other + "/", StringComparison.OrdinalIgnoreCase))))
             throw new InvalidDataException("Manifest folders must not overlap.");
+        var ignoreFailures = (inventory.IgnoreFailures ?? [])
+            .Select(NormalizeRelative).ToHashSet(StringComparer.OrdinalIgnoreCase);
         var outputRoot = Path.GetFullPath(options.GetValueOrDefault("--output-root", "output/update/Content"));
         var reportPath = Path.GetFullPath(options.GetValueOrDefault("--report", Path.Combine(Path.GetDirectoryName(outputRoot)!, "update-report.json")));
         var applyRoot = options.TryGetValue("--apply-to", out var applyTo) ? Path.GetFullPath(applyTo) : null;
@@ -111,6 +113,21 @@ internal static class BatchExport
                 await AssetExporter.WriteAtomicAsync(Path.Combine(outputRoot, job.Relative), json);
                 result.Status = "exported";
             }
+            else if (applyRoot is not null && ignoreFailures.Contains(job.Relative))
+            {
+                var previous = Path.Combine(applyRoot, job.Relative);
+                if (File.Exists(previous))
+                {
+                    var bytes = await File.ReadAllBytesAsync(previous);
+                    var destination = Path.Combine(outputRoot, job.Relative);
+                    Directory.CreateDirectory(Path.GetDirectoryName(destination)!);
+                    await File.WriteAllBytesAsync(destination, bytes);
+                    result.Sha256 = Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant();
+                    result.Status = "ignored";
+                    result.Ignored = true;
+                    Console.WriteLine($"IGNORED {job.Relative}: known legacy failure; previous export retained.");
+                }
+            }
             if ((index + 1) % 100 == 0 || index + 1 == jobs.Length)
             {
                 Console.WriteLine($"Progress: {index + 1}/{jobs.Length}; failed: {report.Failed}");
@@ -154,7 +171,7 @@ internal static class BatchExport
 
         report.Completed = true;
         await SaveReportAsync(reportPath, report);
-        Console.WriteLine($"Batch complete: total={report.Results.Count}, failed={report.Failed}, "
+        Console.WriteLine($"Batch complete: total={report.Results.Count}, failed={report.Failed}, ignored={report.Ignored}, "
             + $"updated={report.Results.Count(r => r.Status == "updated")}, added={report.Results.Count(r => r.Status == "added")}, "
             + $"removed={report.Removed.Length}, unchanged={report.Results.Count(r => r.Status == "unchanged")}");
         Console.WriteLine($"Report: {reportPath}");
@@ -265,6 +282,7 @@ internal static class BatchExport
             .AppendLine($"- 删除：{report.Removed.Length}")
             .AppendLine($"- 未变：{unchanged}")
             .AppendLine($"- 备用映射回退：{report.Results.Count(result => result.Fallback is not null)}")
+            .AppendLine($"- 已知忽略（历史遗留）：{report.Results.Count(result => result.Ignored)}")
             .AppendLine();
 
         AppendDiffSection(document, "更新文件", updated);
@@ -296,7 +314,7 @@ internal static class BatchExport
     private static Task SaveReportAsync(string path, UpdateReport report) =>
         AssetExporter.WriteAtomicAsync(path, JsonSerializer.Serialize(report, JsonOptions) + "\n");
 
-    private sealed record Inventory(string Root, string[] Folders, string[]? Files);
+    private sealed record Inventory(string Root, string[] Folders, string[]? Files, string[]? IgnoreFailures);
     private sealed record Job(string Asset, string Relative);
     private sealed record FolderSwap(string Target, string Temporary, string Backup)
     {
@@ -309,6 +327,7 @@ internal static class BatchExport
         public string? Sha256 { get; set; }
         public string? Error { get; set; }
         public string? Fallback { get; set; }
+        public bool Ignored { get; set; }
     }
     private sealed record UpdateReport(string OriginalRoot, string OutputRoot, string? BackupRoot, string[] Folders)
     {
@@ -321,5 +340,6 @@ internal static class BatchExport
         public string[] Removed { get; set; } = [];
         public string[] UnmatchedExisting { get; set; } = [];
         public int Failed => Results.Count(result => result.Status == "failed");
+        public int Ignored => Results.Count(result => result.Ignored);
     }
 }

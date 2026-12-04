@@ -31,7 +31,7 @@ cp config.local.json.example config.local.json
 
 Windows 的 `E:\soft\Steam\steamapps\common\Dark and Darker\DungeonCrawler\Content\Paks`，在 WSL 中填写 `/mnt/e/soft/Steam/steamapps/common/Dark and Darker/DungeonCrawler/Content/Paks`。
 
-将 AES 放到 `keys/aes.txt`，将匹配当前游戏版本的 usmap 放到 `keys/`。AES 文件是一条 64 位十六进制密钥，可带 `0x` 前缀。真实密钥、映射和本机配置均忽略 Git 提交；其他使用者自行提供。
+将 AES 放到 `keys/aes.txt`，将匹配当前游戏版本的 usmap 放到 `keys/`。AES 文件是一条 64 位十六进制密钥，可带 `0x` 前缀。真实密钥、映射和本机配置均忽略 Git 提交；其他使用者自行提供。维护者产出的新映射默认放在 `E:\Game\fmod`（WSL `/mnt/e/Game/fmod`）；更新时按版本号从该目录取用并复制到 `keys/`，不要全盘搜索 usmap 文件。
 
 配置优先级：命令行 > `config.local.json` > `config.json`。配置中的相对路径以配置文件所在目录为基准；命令行中的相对路径以工作目录为基准。`--config FILE` 选择另一份配置，并加载其同目录的 `config.local.json`。
 
@@ -115,7 +115,7 @@ nohup setsid dotnet bin/Release/net10.0/Extractor.dll \
   --report output/update/update-report.json > update.log 2>&1 < /dev/null &
 ```
 
-映射由维护者在 Windows 上用 FModel 生成。需要更新版本时直接向维护者索取，不要从网络搜索或下载；网上不存在与最新补丁同步的映射。若个别未重存的旧资源在新映射下失败，而旧映射可正常导出且结果与上一轮部署逐字节相同，可追加 `--fallback-usmap keys/上一版本.usmap`；报告记录 `Fallback` 字段，差异文档统计回退数量，必须核对回退项为 `unchanged`。批量失败数十至数百项属于映射不匹配，应取得新映射后重跑，不能依赖回退。
+映射由维护者在 Windows 上用 FModel 生成，默认输出到 `E:\Game\fmod`（WSL `/mnt/e/Game/fmod`）。需要更新版本时直接从该目录按版本号取用并复制到 `keys/`，不要全盘搜索，也不要从网络搜索或下载；网上不存在与最新补丁同步的映射。若个别未重存的旧资源在新映射下失败，而旧映射可正常导出且结果与上一轮部署逐字节相同，可追加 `--fallback-usmap keys/上一版本.usmap`；报告记录 `Fallback` 字段，差异文档统计回退数量，必须核对回退项为 `unchanged`。批量失败数十至数百项属于映射不匹配，应取得新映射后重跑，不能依赖回退。
 
 独立使用时修改 `--apply-to` 为自己的 Content 目录，省略该参数仅暂存。补丁更新采用「当前项目资源 + 上一轮旧资源 + 持久差异文档」循环：
 
@@ -127,7 +127,14 @@ nohup setsid dotnet bin/Release/net10.0/Extractor.dll \
 
 任一解析失败时跳过目录替换；替换失败时尝试反向回滚，异常记录在 `ApplyError`。差异文档写入失败时不标记旧备份，保留旧资源并报告错误。备份与原目录需位于支持目录重命名的同一文件系统。
 
-正式更新成功判据：进程结束、日志出现 `Batch complete`，报告为 `Completed=true`、`Applied=true`、`Failed=0`、`ApplyError=null` 且存在 `DiffDocument`。仅暂存时应为 `Applied=false`。进度行或进程启动不代表成功。使用 `--fallback-usmap` 时同时核对回退项与上一轮部署一致。
+正式更新判据：进程结束、日志出现 `Batch complete`，报告为 `Completed=true`、`Applied=true`、`Failed=0`、`ApplyError=null` 且存在 `DiffDocument`。仅暂存时应为 `Applied=false`。进度行或进程启动不代表成功。使用 `--fallback-usmap` 时同时核对回退项与上一轮部署一致。`ignoreFailures` 中的历史遗留项记为 `Ignored`，不计入 `Failed`。
+
+### 已知历史遗留失败（永久忽略）
+
+`update-scope.json` 的 `ignoreFailures` 列出已知历史遗留资源：它们由极旧的 usmap 版本序列化，当前映射无法解析。导出失败时改为从 `--apply-to` 目录复制上一轮文件填充暂存区，状态记为 `ignored`，不阻断目录替换；报告给出 `Ignored` 计数，差异文档统计“已知忽略（历史遗留）”。这些文件不再重导，旧内容原样保留，以后补丁再次出现同一失败时继续忽略。当前已知项：
+
+- `DungeonCrawler/Maps/BaseCamp/Cave/Cave_BaseCamp_A.json`：`Could not read BP_ArcheryTarget2_C named BP_ArcheryTarget2_C_1 correctly`
+- `DungeonCrawler/Maps/BaseCamp/Cave/Cave_BaseCamp_P.json`：`Could not read BP_SafetyZone_C named BP_SafetyZone_0 correctly`
 
 报告包含所有文件的 `Asset`、`Source`、`Sha256`、`Status`、`Removed` 和差异文档路径。传入带 `files` 的 fmodel-query 清单时额外记录 `UnmatchedExisting`。复用暂存目录时仅应用本次报告列出的文件，旧暂存产物不会混入新项目资源。
 

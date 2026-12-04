@@ -1,5 +1,21 @@
 # 会话修改记录
 
+## 2026-12-04
+
+### deploy: 0.18.162.11076 补丁更新；usmap 备选位置与历史遗留失败忽略
+
+- **改动原因**：游戏更新到 0.18.162.11076，需用新映射重新解包 14 个目录并重建数据；同时把 usmap 默认产出位置 `E:\Game\fmod` 记录为备选位置，避免全盘搜索；两张 BaseCamp 旧地图在补丁中无法用新映射解析，按要求记录为永久忽略项。
+- **变更文件**：`extractor/BatchExport.cs`、`extractor/update-scope.json`、`extractor/README.md`、`extractor/keys/README.md`、`docs/BUILD_AND_DEPLOY.md`、`docs/SESSION_CHANGES.md`、`api/data/darkfindv5.db`。
+- **关键逻辑/映射关系**：
+  1. `update-scope.json` 新增 `ignoreFailures`：`DungeonCrawler/Maps/BaseCamp/Cave/Cave_BaseCamp_A.json`（`Could not read BP_ArcheryTarget2_C`）与 `Cave_BaseCamp_P.json`（`Could not read BP_SafetyZone_C`）。导出失败时从 `--apply-to` 复制上一轮文件填充暂存区，状态记 `ignored`，不计入 `Failed`、不阻断目录替换；报告新增 `Ignored` 计数，差异文档统计「已知忽略（历史遗留）」。
+  2. 文档记录新 usmap 默认备选位置 `E:\Game\fmod`（WSL `/mnt/e/Game/fmod`），按版本号取用并复制到 `keys/`，不再全盘搜索 usmap。
+  3. 解包 0.18.162.11076：24,838 项，更新 272、新增 11（含 `ID_Lootdrop_Spawn_SilverCoin_Coffin_*`/`RoyalCoffin_*`、`Id_ItemEffect_HurlWeaponAxeAttackHit` 等）、删除 0、未变 24,555、忽略 2；报告 `Completed/Applied=true`、`Failed=0`、`ApplyError=null`，差异文档 `update-diff-20261204T103217-60a24db3.md`。
+  4. DB 全量重建 37.76s，`import_completed_at=2026-12-04T10:39:36Z`、`quick_check=ok`；交付数据版本 `r-vd93ab3b48874cd3ef44941eb`，两处忽略文件保留旧内容。
+- **验证**：
+  - `npm run build` 74.3s，2964 页、14,920 文件、11,620 sitemap URL。
+  - Playwright：`items/SilverCoin` 420 点、`items/GoldCoins` 420 点、`items/SkullKey` 0 点、`items/LavaMushroom` 40 点（参考爆率 90%）、`items/Ale` 1 点、`items/BlackRose` 0 点、`lootdrops/SkullKey` 1 点（综合爆率 9%）、`/en/items/SilverCoin` 正常；均 HTTP 200。
+  - `npm run check` 0 errors / 20 既有 warnings；`test:cache`、`test:item-rarity` 通过；`test:i18n` 重跑 29/29（首次 1 项 `ERR_NETWORK_CHANGED` 瞬时错误）。
+
 ## 2026-12-01
 
 ### fix: 隐藏综合爆率为 0 的坐标；修正物品刷新率与变体合计
