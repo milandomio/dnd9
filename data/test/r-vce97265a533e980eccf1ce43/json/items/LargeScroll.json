@@ -1,0 +1,90 @@
+{
+  "name": "LargeScroll",
+  "translation": "远古卷轴",
+  "translation_key": "Text_DesignData_Item_Item_LargeScroll_1001",
+  "category": "",
+  "variant_count": 7,
+  "monsters": [
+    "Coffin_06",
+    "CursedSealedChest",
+    "FrozenGhost",
+    "GoldChest",
+    "GoldChest_UnderSea",
+    "GoldChest_Unlocked",
+    "Hoard01",
+    "Hoard01_3",
+    "Hoard01_5",
+    "Hoard01_6",
+    "Hoard01_9",
+    "HoardChest",
+    "HoardChest01",
+    "HoardChest01_3",
+    "HoardChest01_9",
+    "LootGoblin",
+    "MarvelousChest",
+    "OrnateChestLarge",
+    "OrnateChestLarge_Locked",
+    "OrnateChestLarge_Locked_UnderSea",
+    "OrnateChestLarge_UnderSea",
+    "StoneTomb01",
+    "SuperHoard01_3",
+    "SuperHoard01_9",
+    "SuperHoardChest01_9",
+    "WoodenCrateMedium01",
+    "WoodenCrateMedium_UnderSea",
+    "WoodenCrateSmall",
+    "WoodenCrateSmall_UnderSea",
+    "WoodenCrate_Firedeep_01",
+    "WoodenCrate_Firedeep_02"
+  ],
+  "coords": [
+    {
+      "x": 1175.0,
+      "y": -890.0,
+      "z": -880.0589,
+      "yaw": 50.0,
+      "map": "CaveTown",
+      "file": "CaveTown_D.json",
+      "version": "(D)",
+      "label": "LargeScroll"
+    },
+    {
+      "x": -320.0,
+      "y": 1174.0,
+      "z": 0.0,
+      "yaw": 220.0,
+      "map": "Cemetery_03",
+      "file": "Cemetery_03_D.json",
+      "version": "(D)",
+      "label": "LargeScroll"
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "远古卷轴",
+        "translation_key": "Text_DesignData_Item_Item_LargeScroll_1001",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "Crypt": [
+      {
+        "translation": "远古卷轴",
+        "translation_key": "Text_DesignData_Item_Item_LargeScroll_1001",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "map_base": "ShipGraveyard_Empty_05",
+  "entities": [
+    {
+      "name": "AmbientLight_Ocean_Weak",
+      "translation": "环境光（海洋-弱）",
+      "translation_key": "df5.hardcoded.AmbientLight_Ocean_Weak",
+      "type": "decoration",
+      "color": "#F39C12",
+      "coords": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "环境光（海洋-弱）",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "BluefinTuna",
+      "translation": "蓝鳍金枪鱼",
+      "translation_key": "Text_DesignData_Monster_Monster_BluefinTuna",
+      "type": "monster",
+      "color": "#9B59B6",
+      "coords": [
+        {
+          "x": -1055.0,
+          "y": 185.0,
+          "z": -385.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "BluefinTuna",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1055.0,
+          "y": 290.0,
+          "z": -385.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "BluefinTuna",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1055.0,
+          "y": 395.0,
+          "z": -385.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "BluefinTuna",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1055.0,
+          "y": 495.0,
+          "z": -385.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "BluefinTuna",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1055.0,
+          "y": 595.0,
+          "z": -385.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "BluefinTuna",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "ConchShell",
+      "translation": "海螺壳",
+      "translation_key": "Text_DesignData_Item_Item_ConchShell",
+      "type": "item",
+      "color": "#1ABC9C",
+      "coords": [
+        {
+          "x": 461.6735,
+          "y": 1559.628,
+          "z": -999.9999,
+          "yaw": 283.9,
+          "version": "(D)",
+          "label": "ConchShell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1462.136,
+          "y": 1393.7933,
+          "z": -991.022,
+          "yaw": 348.4,
+          "version": "(D)",
+          "label": "ConchShell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "FloorPortal",
+      "translation": "传送门",
+      "translation_key": "Text_DesignData_Props_Props_FloorPortal",
+      "type": "props",
+      "color": "#E67E22",
+      "coords": [
+        {
+          "x": 1020.0,
+          "y": 960.0,
+          "z": -990.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 580.0,
+          "y": -1517.4434,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 320.0,
+          "y": -555.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -550.0,
+          "y": 60.0,
+          "z": -1005.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 170.0,
+          "y": 1400.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1240.0,
+          "y": -60.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -850.0,
+          "y": 430.0,
+          "z": -790.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "GameObjectLinker",
+      "translation": "对象链接器",
+      "translation_key": "df5.hardcoded.GameObjectLinker",
+      "type": "decoration",
+      "color": "#2980B9",
+      "coords": [
+        {
+          "x": -55.0,
+          "y": -1355.0,
+          "z": -975.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "对象链接器",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "GameSpawnerGroup",
+      "translation": "生成器组",
+      "translation_key": "df5.hardcoded.GameSpawnerGroup",
+      "type": "decoration",
+      "color": "#27AE60",
+      "coords": [
+        {
+          "x": 155.0,
+          "y": -1165.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 180.0,
+          "y": -1205.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 60.0,
+          "y": -1030.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 25.0,
+          "y": -1210.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -105.0,
+          "y": -1365.0,
+          "z": -975.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -75.0,
+          "y": -1285.0,
+          "z": -995.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 105.0,
+          "y": -1085.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 130.0,
+          "y": -1125.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "生成器组",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "GoldChest_UnderSea",
+      "translation": "黄金宝箱",
+      "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+      "type": "props",
+      "color": "#D35400",
+      "coords": [
+        {
+          "x": -26.734001,
+          "y": -1467.103,
+          "z": -998.6699,
+          "yaw": 286.6,
+          "version": "(D)",
+          "label": "GoldChest__UnderSea",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "Hoard01_3",
+      "translation": "宝藏堆",
+      "translation_key": "Text_DesignData_Props_Props_Hoard",
+      "type": "props",
+      "color": "#8E44AD",
+      "coords": [
+        {
+          "x": -235.0,
+          "y": -1398.42266,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Hoard01_3",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -379.04437,
+          "y": -908.56097,
+          "z": -1000.0,
+          "yaw": 295.0,
+          "version": "(D)",
+          "label": "Hoard01_3",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -62.198691,
+          "y": -1120.72484,
+          "z": -1005.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "HoardChest",
+          "group_parent": "BP_GameSpawnerGroup_C_13",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": true,
+      "group_size": 3
+    },
+    {
+      "name": "Morayeel",
+      "translation": "海鳗",
+      "translation_key": "Text_DesignData_Monster_Monster_Morayeel",
+      "type": "monster",
+      "color": "#C0392B",
+      "coords": [
+        {
+          "x": -535.3093,
+          "y": 896.1612,
+          "z": -877.3223,
+          "yaw": 210.0,
+          "version": "(D)",
+          "label": "海鳗",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "OxyVent",
+      "translation": "氧气口",
+      "translation_key": "Text_DesignData_Props_Props_OxyVent",
+      "type": "decoration",
+      "color": "#2C3E50",
+      "coords": [
+        {
+          "x": -388.0,
+          "y": 683.0,
+          "z": -998.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "OxyVent",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "Saltvine",
+      "translation": "盐藤",
+      "translation_key": "Text_DesignData_Item_Item_Saltvine_1001",
+      "type": "props",
+      "color": "#7F8C8D",
+      "coords": [
+        {
+          "x": -797.0,
+          "y": -21.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Saltvine",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "SeaPiranha",
+      "translation": "深海食人鱼",
+      "translation_key": "Text_DesignData_Monster_Monster_SeaPiranha",
+      "type": "monster",
+      "color": "#FF6B35",
+      "coords": [
+        {
+          "x": -257.19867999999997,
+          "y": -1301.724846,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -352.1987,
+          "y": -1322.72485,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -171.198685,
+          "y": -1265.72484,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -257.19867999999997,
+          "y": -1360.724845,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -317.19867,
+          "y": -1460.724846,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -127.19869,
+          "y": -1170.72484,
+          "z": -475.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -352.19867,
+          "y": -1375.724848,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -212.19868,
+          "y": -1440.724846,
+          "z": -355.0,
+          "yaw": 180.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -568.1802,
+          "y": -1190.08951,
+          "z": -530.0,
+          "yaw": 20.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -446.0201,
+          "y": -1145.62689,
+          "z": -530.0,
+          "yaw": 20.0,
+          "version": "(D)",
+          "label": "SeaPiranha",
+          "group_parent": "",
+          "sub_group_parent": "BP_GameObjectLinker_C_3",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "Seashell",
+      "translation": "贝壳",
+      "translation_key": "Text_DesignData_Item_Item_Seashell",
+      "type": "item",
+      "color": "#00BFFF",
+      "coords": [
+        {
+          "x": -1574.3472,
+          "y": 906.90485,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1508.8545,
+          "y": 995.3836,
+          "z": -1000.0,
+          "yaw": 283.2,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1429.6091,
+          "y": 1361.2888,
+          "z": -1000.0,
+          "yaw": 299.2,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -794.64,
+          "y": 1503.5814,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -678.71246,
+          "y": 1534.0618,
+          "z": -1000.0,
+          "yaw": 129.8,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 71.917435,
+          "y": 1257.2361,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1534.5986,
+          "y": 1180.011,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1553.6283,
+          "y": 668.6708,
+          "z": -1000.0,
+          "yaw": 123.2,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1451.0719,
+          "y": 670.4183,
+          "z": -1000.0,
+          "yaw": 305.9,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "SkeletonCorpse01_UnderSea",
+      "translation": "遗骸",
+      "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+      "type": "props",
+      "color": "#FFD700",
+      "coords": [
+        {
+          "x": -53.140137,
+          "y": -1276.0574,
+          "z": -997.3638,
+          "yaw": 51.6,
+          "version": "(D)",
+          "label": "海底骷髅尸体",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "Starfish",
+      "translation": "海星",
+      "translation_key": "Text_DesignData_Item_Item_Starfish",
+      "type": "item",
+      "color": "#FF69B4",
+      "coords": [
+        {
+          "x": -1430.0847,
+          "y": 1138.0057,
+          "z": -1000.0,
+          "yaw": 71.4,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 105.34182,
+          "y": 1454.9425,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1303.1569,
+          "y": 1386.0007,
+          "z": -994.95087,
+          "yaw": 0.7,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 939.29877,
+          "y": 223.5406,
+          "z": -984.7584,
+          "yaw": 292.1,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 858.4427,
+          "y": 281.46744,
+          "z": -991.8258,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1486.3552,
+          "y": -1197.432,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 170.39528,
+          "y": -1582.617,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    }
+  ]
+}

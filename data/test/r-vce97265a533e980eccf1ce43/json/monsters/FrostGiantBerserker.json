@@ -1,0 +1,279 @@
+{
+  "name": "FrostGiantBerserker",
+  "translation": "冰霜巨人狂战士",
+  "translation_key": "Text_DesignData_Monster_Monster_FrostGiantBerserker",
+  "coords": [
+    {
+      "x": 708.0,
+      "y": -7.0,
+      "z": 0.0001,
+      "yaw": 20.0,
+      "map": "IceCave_Barricade",
+      "file": "IceCave_Barricade_D.json",
+      "version": "(D)",
+      "label": "FrostGiantBerserker"
+    },
+    {
+      "x": 644.0,
+      "y": -157.00002,
+      "z": -81.902596,
+      "yaw": 180.0,
+      "map": "IceCave_Bridge",
+      "file": "IceCave_Bridge_D.json",
+      "version": "(D)",
+      "label": "FrostGiantBerserker"
+    },
+    {
+      "x": 161.0,
+      "y": -253.0,
+      "z": -299.99988,
+      "yaw": 0.0,
+      "map": "IceCave_DualCaverns",
+      "file": "IceCave_DualCaverns_D.json",
+      "version": "(D)",
+      "label": "FrostGiantBerserker"
+    },
+    {
+      "x": -21.0,
+      "y": 188.0,
+      "z": 68.46484,
+      "yaw": 0.0,
+      "map": "IceCave_NarrowBridge",
+      "file": "IceCave_NarrowBridge_D.json",
+      "version": "(D)",
+      "label": "FrostGiantBerserker"
+    },
+    {
+      "x": 288.999985,
+      "y": -356.0,
+      "z": -399.99989539649,
+      "yaw": 180.0,
+      "map": "IceCave_Spiral",
+      "file": "IceCave_Spiral_D.json",
+      "version": "(D)",
+      "label": "FrostGiantBerserker",
+      "group_parent": "BP_GameSpawner_C_29",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_FrostSkeletonCrossbowman",
+          "name": "冰霜骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_FrostGiantBerserker",
+          "name": "冰霜巨人狂战士"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_FrostGiantShielder",
+          "name": "冰霜持盾巨人"
+        }
+      ]
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_HuntTrophies",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_HuntTrophies",
+      "translation": "Bundle Hunt Trophies",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "ThickHide",
+          "page": "ThickHide",
+          "translation": "厚毛皮",
+          "translation_key": "Text_DesignData_Item_Item_ThickHide",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WolfClaw",
+          "page": "WolfClaw",
+          "translation": "狼爪",
+          "translation_key": "Text_DesignData_Item_Item_WolfClaw",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WolfFang",
+          "page": "WolfFang",
+          "translation": "狼牙",
+          "translation_key": "Text_DesignData_Item_Item_WolfFang",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightHide",
+          "page": "LightHide",
+          "translation": "轻毛皮",
+          "translation_key": "Text_DesignData_Item_Item_LightHide",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Pocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Pocket",
+      "translation": "Bundle Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CampfireKit_2001",
+          "page": "CampfireKit",
+          "translation": "营火工具",
+          "translation_key": "Text_DesignData_Item_Item_CampfireKit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RedApple",
+          "page": "RedApple",
+          "translation": "红苹果",
+          "translation_key": "Text_DesignData_Item_Item_RedApple",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_FrostGiantBerserker",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_FrostGiantBerserker",
+      "translation": "冰霜巨人狂战士",
+      "translation_key": "Text_DesignData_Monster_Monster_FrostGiantBerserker",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "NorthernFullTunic_2001",
+          "page": "NorthernFullTunic",
+          "translation": "北境战袍",
+          "translation_key": "Text_DesignData_Item_Item_NorthernFullTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DoubleAxe_2001",
+          "page": "DoubleAxe",
+          "translation": "双刃斧",
+          "translation_key": "Text_DesignData_Item_Item_DoubleAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GlovesOfUtility_2001",
+          "page": "GlovesOfUtility",
+          "translation": "实用手套",
+          "translation_key": "Text_DesignData_Item_Item_GlovesOfUtility_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SleekHidePants_2001",
+          "page": "SleekHidePants",
+          "translation": "抛光兽皮裤",
+          "translation_key": "Text_DesignData_Item_Item_SleekHidePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RawhideGloves_2001",
+          "page": "RawhideGloves",
+          "translation": "生皮手套",
+          "translation_key": "Text_DesignData_Item_Item_RawhideGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherGloves_2001",
+          "page": "LeatherGloves",
+          "translation": "皮革手套",
+          "translation_key": "Text_DesignData_Item_Item_LeatherGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingHelm_2001",
+          "page": "VikingHelm",
+          "translation": "维京战盔",
+          "translation_key": "Text_DesignData_Item_Item_VikingHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PaddedLeggings_2001",
+          "page": "PaddedLeggings",
+          "translation": "衬垫护腿",
+          "translation_key": "Text_DesignData_Item_Item_PaddedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ElkwoodGloves_2001",
+          "page": "ElkwoodGloves",
+          "translation": "鹿角木手套",
+          "translation_key": "Text_DesignData_Item_Item_ElkwoodGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "GiantToe",
+          "page": "GiantToe",
+          "translation": "巨人脚趾",
+          "translation_key": "Text_DesignData_Item_Item_GiantToe",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "IceCavern": [
+      {
+        "translation": "冰霜巨人狂战士",
+        "translation_key": "Text_DesignData_Monster_Monster_FrostGiantBerserker",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

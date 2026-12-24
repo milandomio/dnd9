@@ -1,0 +1,1521 @@
+{
+  "name": "SkeletonMage",
+  "translation": "骷髅法师",
+  "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+  "coords": [
+    {
+      "x": 175.0,
+      "y": 320.0,
+      "z": -446.491019,
+      "yaw": 0.0,
+      "map": "CaveMaze",
+      "file": "CaveMaze_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_3",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+          "name": "骷髅法师"
+        }
+      ]
+    },
+    {
+      "x": 716.0,
+      "y": -404.00003,
+      "z": -499.9999,
+      "yaw": 360.0,
+      "map": "Cave_Rooms",
+      "file": "Cave_Rooms_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -160.0,
+      "y": 1191.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Cemetery_03",
+      "file": "Cemetery_03_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -1602.0,
+      "y": 3960.0,
+      "z": 287.98273,
+      "yaw": 270.0,
+      "map": "CenterTower",
+      "file": "CenterTower_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 1175.0,
+      "y": 25.0,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "CorridorofDarkPriests",
+      "file": "CorridorofDarkPriests_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -540.0,
+      "y": 1110.0,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "CorridorofDarkPriests",
+      "file": "CorridorofDarkPriests_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_5",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -455.0,
+      "y": 10.0,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "CorridorofDarkPriests",
+      "file": "CorridorofDarkPriests_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_5",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -1100.0,
+      "y": -1125.0,
+      "z": 0.0,
+      "yaw": 50.0,
+      "map": "CorridorofDarkPriests",
+      "file": "CorridorofDarkPriests_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_5",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -1175.0,
+      "y": 325.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "CorridorofDarkPriests",
+      "file": "CorridorofDarkPriests_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_5",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 1100.0,
+      "y": 1095.0,
+      "z": 0.0,
+      "yaw": 220.0,
+      "map": "CorridorofDarkPriests",
+      "file": "CorridorofDarkPriests_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -60.000015,
+      "y": -19.99999,
+      "z": -189.99966,
+      "yaw": 90.0,
+      "map": "Crypt_Atrium",
+      "file": "Crypt_Atrium_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -18.511719,
+      "y": 1038.9376,
+      "z": 100.98538,
+      "yaw": 270.0,
+      "map": "Crypt_Chapel",
+      "file": "Crypt_Chapel_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 3.718422,
+      "y": -2.002717,
+      "z": 390.00027,
+      "yaw": 90.0,
+      "map": "Crypt_Ramparts",
+      "file": "Crypt_Ramparts_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 185.0,
+      "y": 665.0,
+      "z": 0.31406483,
+      "yaw": 0.0,
+      "map": "DarkMagicLibrary_Center",
+      "file": "DarkMagicLibrary_Center_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 24.0,
+      "y": -1093.0,
+      "z": 0.0,
+      "yaw": 90.0,
+      "map": "DarkMagicLibrary_Center",
+      "file": "DarkMagicLibrary_Center_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 675.0,
+      "y": -4.5474735e-13,
+      "z": 300.0,
+      "yaw": 180.0,
+      "map": "DeathAltar",
+      "file": "DeathAltar_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -469.99466,
+      "y": -809.9908,
+      "z": 100.0,
+      "yaw": 90.0,
+      "map": "FishingGround",
+      "file": "FishingGround_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 1300.0,
+      "y": 80.0,
+      "z": -350.0,
+      "yaw": 180.0,
+      "map": "HBridge",
+      "file": "HBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 87.70965,
+      "y": -107.94037,
+      "z": 0.0,
+      "yaw": 90.0,
+      "map": "IceCave_Path",
+      "file": "IceCave_Path_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 1275.0,
+      "y": -1275.0,
+      "z": 80.0,
+      "yaw": 110.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -15.0,
+      "y": 695.0,
+      "z": 450.0,
+      "yaw": 270.0,
+      "map": "Inferno_Hellwind",
+      "file": "Inferno_Hellwind_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 835.0,
+      "y": -735.0,
+      "z": -250.0,
+      "yaw": 90.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 830.0,
+      "y": 765.0,
+      "z": -255.0,
+      "yaw": 270.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 920.0,
+      "y": 975.0,
+      "z": -150.0,
+      "yaw": 230.0,
+      "map": "Inferno_LavaCorner",
+      "file": "Inferno_LavaCorner_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -3.6503884e-06,
+      "y": -1150.0,
+      "z": 850.0,
+      "yaw": 90.0,
+      "map": "Inferno_Painfulsteps",
+      "file": "Inferno_Painfulsteps_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -470.0,
+      "y": 1295.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "OssuaryEdge",
+      "file": "OssuaryEdge_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -2435.0,
+      "y": -265.0,
+      "z": 700.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -808.14905,
+      "y": 825.0536,
+      "z": 1011.0,
+      "yaw": 325.0,
+      "map": "StoneGrave_Center_02",
+      "file": "StoneGrave_Center_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 110.9999,
+      "y": -536.99994,
+      "z": 0.0,
+      "yaw": 60.0,
+      "map": "Storeroom",
+      "file": "Storeroom_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": -135.05539,
+      "y": -812.49115,
+      "z": -400.0,
+      "yaw": 352.7,
+      "map": "Swamp",
+      "file": "Swamp_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 1.8189894e-12,
+      "y": 990.0,
+      "z": -500.0,
+      "yaw": 270.0,
+      "map": "TheCage",
+      "file": "TheCage_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 160.0,
+      "y": 1105.0,
+      "z": -149.9999,
+      "yaw": 0.0,
+      "map": "TheMiniWheel",
+      "file": "TheMiniWheel_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 1150.0,
+      "y": 150.0,
+      "z": 10.0,
+      "yaw": 180.0,
+      "map": "Tomb_Center",
+      "file": "Tomb_Center_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    },
+    {
+      "x": 1019.0,
+      "y": -1020.0,
+      "z": -285.0,
+      "yaw": 135.0,
+      "map": "UndergroundAltar",
+      "file": "UndergroundAltar_D.json",
+      "version": "(D)",
+      "label": "SkeletonMage"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_GraveGoods",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_GraveGoods",
+      "translation": "Bundle Grave Goods",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CeremonialDagger_2001",
+          "page": "CeremonialDagger",
+          "translation": "仪式匕首（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GemRing_2001",
+          "page": "GemRing",
+          "translation": "宝石戒指（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GemRing_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCandleHolder_2001",
+          "page": "GoldCandleHolder",
+          "translation": "金烛台（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldCandleHolder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_RustedKit",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_RustedKit",
+      "translation": "Bundle Rusted Kit",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IronPowder_2001",
+          "page": "IronPowder",
+          "translation": "铁粉",
+          "translation_key": "Text_DesignData_Item_Item_IronPowder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmorScrap",
+          "page": "ArmorScrap",
+          "translation": "盔甲碎片",
+          "translation_key": "Text_DesignData_Item_Item_ArmorScrap",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BronzeScale",
+          "page": "BronzeScale",
+          "translation": "青铜天秤",
+          "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SkeletonMage",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SkeletonMage",
+      "translation": "骷髅法师",
+      "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "ArcaneHood_2001",
+          "page": "ArcaneHood",
+          "translation": "奥术兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArcaneGloves_2001",
+          "page": "ArcaneGloves",
+          "translation": "奥术手套",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistRobe_2001",
+          "page": "OccultistRobe",
+          "translation": "术士长袍",
+          "translation_key": "Text_DesignData_Item_Item_OccultistRobe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistPants_2001",
+          "page": "OccultistPants",
+          "translation": "术士长裤",
+          "translation_key": "Text_DesignData_Item_Item_OccultistPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrystalBall_2001",
+          "page": "CrystalBall",
+          "translation": "水晶球",
+          "translation_key": "Text_DesignData_Item_Item_CrystalBall_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MysticGloves_2001",
+          "page": "MysticGloves",
+          "translation": "秘法手套",
+          "translation_key": "Text_DesignData_Item_Item_MysticGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spellbook_2001",
+          "page": "Spellbook",
+          "translation": "魔法书",
+          "translation_key": "Text_DesignData_Item_Item_Spellbook_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WizardStaff_2001",
+          "page": "WizardStaff",
+          "translation": "魔法杖",
+          "translation_key": "Text_DesignData_Item_Item_WizardStaff_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SpellScrolls",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SpellScrolls",
+      "translation": "Spell Scrolls",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "MendingGroveScroll",
+          "page": "MendingGroveScroll",
+          "translation": "万愈丛卷轴",
+          "translation_key": "Text_DesignData_Item_Item_MendingGroveScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "UnholyGroundScroll",
+          "page": "UnholyGroundScroll",
+          "translation": "不洁之地卷轴",
+          "translation_key": "Text_DesignData_Item_Item_UnholyGroundScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TeleportScroll",
+          "page": "TeleportScroll",
+          "translation": "传送术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_TeleportScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SleepScroll",
+          "page": "SleepScroll",
+          "translation": "催眠术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SleepScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ElementalBoltScroll",
+          "page": "ElementalBoltScroll",
+          "translation": "元素飞弹卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ElementalBoltScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightScroll",
+          "page": "LightScroll",
+          "translation": "光法珠卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LightScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "IceBoundScroll",
+          "page": "IceBoundScroll",
+          "translation": "冰封术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_IceBoundScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "IceSpearScroll",
+          "page": "IceSpearScroll",
+          "translation": "冰矛卷轴",
+          "translation_key": "Text_DesignData_Item_Item_IceSpearScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "IceBoltScroll",
+          "page": "IceBoltScroll",
+          "translation": "冰箭卷轴",
+          "translation_key": "Text_DesignData_Item_Item_IceBoltScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CleanseScroll",
+          "page": "CleanseScroll",
+          "translation": "净化卷轴",
+          "translation_key": "Text_DesignData_Item_Item_CleanseScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "HasteScroll",
+          "page": "HasteScroll",
+          "translation": "加速术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_HasteScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "PolymorphScroll",
+          "page": "PolymorphScroll",
+          "translation": "变形术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_PolymorphScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SummonHydraScroll",
+          "page": "SummonHydraScroll",
+          "translation": "召唤九头蛇卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SummonHydraScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SummonRadiantBladeScroll",
+          "page": "SummonRadiantBladeScroll",
+          "translation": "召唤光辉魔剑卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SummonRadiantBladeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SummonEarthElementalScroll",
+          "page": "SummonEarthElementalScroll",
+          "translation": "召唤土元素卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SummonEarthElementalScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SummonTreantScroll",
+          "page": "SummonTreantScroll",
+          "translation": "召唤树人卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SummonTreantScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SummonLavaElementalScroll",
+          "page": "SummonLavaElementalScroll",
+          "translation": "召唤熔岩元素卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SummonLavaElementalScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "RecallScroll",
+          "page": "RecallScroll",
+          "translation": "回城卷轴",
+          "translation_key": "Text_DesignData_Item_Item_RecallScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "HolyLightScroll",
+          "page": "HolyLightScroll",
+          "translation": "圣光卷轴",
+          "translation_key": "Text_DesignData_Item_Item_HolyLightScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "HolyStrikeScroll",
+          "page": "HolyStrikeScroll",
+          "translation": "圣击卷轴",
+          "translation_key": "Text_DesignData_Item_Item_HolyStrikeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "HellguardGlaiveScroll",
+          "page": "HellguardGlaiveScroll",
+          "translation": "地狱守卫偃月刀卷轴",
+          "translation_key": "Text_DesignData_Item_Item_HellguardGlaiveScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "HellfireScroll",
+          "page": "HellfireScroll",
+          "translation": "地狱火卷轴",
+          "translation_key": "Text_DesignData_Item_Item_HellfireScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "EarthquakeScroll",
+          "page": "EarthquakeScroll",
+          "translation": "地震卷轴",
+          "translation_key": "Text_DesignData_Item_Item_EarthquakeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ResurrectionScroll",
+          "page": "ResurrectionScroll",
+          "translation": "复活术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ResurrectionScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "RestoreScroll",
+          "page": "RestoreScroll",
+          "translation": "复苏卷轴",
+          "translation_key": "Text_DesignData_Item_Item_RestoreScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ThornofEarthScroll",
+          "page": "ThornofEarthScroll",
+          "translation": "大地之刺卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ThornofEarthScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "VeilOfJudgmentScroll",
+          "page": "VeilOfJudgmentScroll",
+          "translation": "审判帷幕卷轴",
+          "translation_key": "Text_DesignData_Item_Item_VeilOfJudgmentScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GlaciateScroll",
+          "page": "GlaciateScroll",
+          "translation": "寒冰灌注卷轴",
+          "translation_key": "Text_DesignData_Item_Item_GlaciateScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FrostBreathScroll",
+          "page": "FrostBreathScroll",
+          "translation": "寒霜吐息卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FrostBreathScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FrostWaveScroll",
+          "page": "FrostWaveScroll",
+          "translation": "寒霜波卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FrostWaveScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SanctuaryScroll",
+          "page": "SanctuaryScroll",
+          "translation": "庇护所卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SanctuaryScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LevitationScroll",
+          "page": "LevitationScroll",
+          "translation": "悬浮术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LevitationScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TransmutationScroll",
+          "page": "TransmutationScroll",
+          "translation": "拟态术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_TransmutationScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "VortexScroll",
+          "page": "VortexScroll",
+          "translation": "旋风卷轴",
+          "translation_key": "Text_DesignData_Item_Item_VortexScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BindEvilScroll",
+          "page": "BindEvilScroll",
+          "translation": "束缚卷轴",
+          "translation_key": "Text_DesignData_Item_Item_BindEvilScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "EntanglingVinesScroll",
+          "page": "EntanglingVinesScroll",
+          "translation": "束缚藤蔓卷轴",
+          "translation_key": "Text_DesignData_Item_Item_EntanglingVinesScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WitheringWordScroll",
+          "page": "WitheringWordScroll",
+          "translation": "枯萎之言卷轴",
+          "translation_key": "Text_DesignData_Item_Item_WitheringWordScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BarkskinArmorScroll",
+          "page": "BarkskinArmorScroll",
+          "translation": "树皮护甲卷轴",
+          "translation_key": "Text_DesignData_Item_Item_BarkskinArmorScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LesserHealScroll",
+          "page": "LesserHealScroll",
+          "translation": "次级治疗术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LesserHealScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WaterBoltScroll",
+          "page": "WaterBoltScroll",
+          "translation": "水弹卷轴",
+          "translation_key": "Text_DesignData_Item_Item_WaterBoltScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WaterCannonScroll",
+          "page": "WaterCannonScroll",
+          "translation": "水炮卷轴",
+          "translation_key": "Text_DesignData_Item_Item_WaterCannonScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "AquaPrisonScroll",
+          "page": "AquaPrisonScroll",
+          "translation": "水牢卷轴",
+          "translation_key": "Text_DesignData_Item_Item_AquaPrisonScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SpellPredationScroll",
+          "page": "SpellPredationScroll",
+          "translation": "法术掠夺卷轴",
+          "translation_key": "Text_DesignData_Item_Item_SpellPredationScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MudShieldScroll",
+          "page": "MudShieldScroll",
+          "translation": "泥浆盾卷轴",
+          "translation_key": "Text_DesignData_Item_Item_MudShieldScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "AbyssalGatewayScroll",
+          "page": "AbyssalGatewayScroll",
+          "translation": "深渊之门卷轴",
+          "translation_key": "Text_DesignData_Item_Item_AbyssalGatewayScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WallofFireScroll",
+          "page": "WallofFireScroll",
+          "translation": "火墙卷轴",
+          "translation_key": "Text_DesignData_Item_Item_WallofFireScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FlamethrowerScroll",
+          "page": "FlamethrowerScroll",
+          "translation": "火焰喷射卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FlamethrowerScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FireOrbScroll",
+          "page": "FireOrbScroll",
+          "translation": "火焰珠卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FireOrbScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FlameWalkerScroll",
+          "page": "FlameWalkerScroll",
+          "translation": "火焰行者卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FlameWalkerScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FireballScroll",
+          "page": "FireballScroll",
+          "translation": "火球卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FireballScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FireArrowScroll",
+          "page": "FireArrowScroll",
+          "translation": "火箭卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FireArrowScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FlamefrostSpearScroll",
+          "page": "FlamefrostSpearScroll",
+          "translation": "火霜矛卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FlamefrostSpearScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FlamestrikeScroll",
+          "page": "FlamestrikeScroll",
+          "translation": "炎击术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FlamestrikeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "IgniteScroll",
+          "page": "IgniteScroll",
+          "translation": "点燃卷轴",
+          "translation_key": "Text_DesignData_Item_Item_IgniteScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "EruptionScroll",
+          "page": "EruptionScroll",
+          "translation": "爆发卷轴",
+          "translation_key": "Text_DesignData_Item_Item_EruptionScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ExplosionScroll",
+          "page": "ExplosionScroll",
+          "translation": "爆裂卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ExplosionScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "PowerofSacrificeScroll",
+          "page": "PowerofSacrificeScroll",
+          "translation": "牺牲之力卷轴",
+          "translation_key": "Text_DesignData_Item_Item_PowerofSacrificeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TreeOfLifeScroll",
+          "page": "TreeOfLifeScroll",
+          "translation": "生命之树卷轴",
+          "translation_key": "Text_DesignData_Item_Item_TreeOfLifeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LifeDrainScroll",
+          "page": "LifeDrainScroll",
+          "translation": "生命吸取卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LifeDrainScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ZapScroll",
+          "page": "ZapScroll",
+          "translation": "电击术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ZapScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "PlasmaBlastScroll",
+          "page": "PlasmaBlastScroll",
+          "translation": "电浆爆卷轴",
+          "translation_key": "Text_DesignData_Item_Item_PlasmaBlastScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CurseofPainScroll",
+          "page": "CurseofPainScroll",
+          "translation": "痛苦诅咒卷轴",
+          "translation_key": "Text_DesignData_Item_Item_CurseofPainScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "StoneSkinScroll",
+          "page": "StoneSkinScroll",
+          "translation": "石肤术",
+          "translation_key": "Text_DesignData_Item_Item_StoneSkinScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BlessScroll",
+          "page": "BlessScroll",
+          "translation": "祝福术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_BlessScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DivineStrikeScroll",
+          "page": "DivineStrikeScroll",
+          "translation": "神击卷轴",
+          "translation_key": "Text_DesignData_Item_Item_DivineStrikeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DivineBarrierScroll",
+          "page": "DivineBarrierScroll",
+          "translation": "神圣屏障卷轴",
+          "translation_key": "Text_DesignData_Item_Item_DivineBarrierScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DivineGraceScroll",
+          "page": "DivineGraceScroll",
+          "translation": "神圣恩典卷轴",
+          "translation_key": "Text_DesignData_Item_Item_DivineGraceScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "NaturesTouchScroll",
+          "page": "NaturesTouchScroll",
+          "translation": "自然之触卷轴",
+          "translation_key": "Text_DesignData_Item_Item_NaturesTouchScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "OrbofNatureScroll",
+          "page": "OrbofNatureScroll",
+          "translation": "自然法珠卷轴",
+          "translation_key": "Text_DesignData_Item_Item_OrbofNatureScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ThornBarrierScroll",
+          "page": "ThornBarrierScroll",
+          "translation": "荆棘屏障卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ThornBarrierScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CurseofWeaknessScroll",
+          "page": "CurseofWeaknessScroll",
+          "translation": "虚弱诅咒卷轴",
+          "translation_key": "Text_DesignData_Item_Item_CurseofWeaknessScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LocustsSwarmScroll",
+          "page": "LocustsSwarmScroll",
+          "translation": "蝗虫群卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LocustsSwarmScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BloodstainedBladeScroll",
+          "page": "BloodstainedBladeScroll",
+          "translation": "血腥之刃卷轴",
+          "translation_key": "Text_DesignData_Item_Item_BloodstainedBladeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CurseAnchorScroll",
+          "page": "CurseAnchorScroll",
+          "translation": "诅咒之锚卷轴",
+          "translation_key": "Text_DesignData_Item_Item_CurseAnchorScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BlessedFareScroll",
+          "page": "BlessedFareScroll",
+          "translation": "赐福食粮卷轴",
+          "translation_key": "Text_DesignData_Item_Item_BlessedFareScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ChainLightningScroll",
+          "page": "ChainLightningScroll",
+          "translation": "连锁闪电卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ChainLightningScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LazyScroll",
+          "page": "LazyScroll",
+          "translation": "迟缓术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LazyScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DreamfireScroll",
+          "page": "DreamfireScroll",
+          "translation": "迷离幻焰卷轴",
+          "translation_key": "Text_DesignData_Item_Item_DreamfireScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "EvilEyeScroll",
+          "page": "EvilEyeScroll",
+          "translation": "邪眼卷轴",
+          "translation_key": "Text_DesignData_Item_Item_EvilEyeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "EldritchShieldScroll",
+          "page": "EldritchShieldScroll",
+          "translation": "邪能护盾卷轴",
+          "translation_key": "Text_DesignData_Item_Item_EldritchShieldScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ElectricDashScroll",
+          "page": "ElectricDashScroll",
+          "translation": "闪电冲刺卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ElectricDashScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightningVortexScroll",
+          "page": "LightningVortexScroll",
+          "translation": "闪电旋风卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LightningVortexScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightningBoltScroll",
+          "page": "LightningBoltScroll",
+          "translation": "闪电链卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LightningBoltScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightningStormScroll",
+          "page": "LightningStormScroll",
+          "translation": "闪电风暴卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LightningStormScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ProtectionScroll",
+          "page": "ProtectionScroll",
+          "translation": "防护术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_ProtectionScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MeteorStrikeScroll",
+          "page": "MeteorStrikeScroll",
+          "translation": "陨石打击卷轴",
+          "translation_key": "Text_DesignData_Item_Item_MeteorStrikeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "InvisibilityScroll",
+          "page": "InvisibilityScroll",
+          "translation": "隐身卷轴",
+          "translation_key": "Text_DesignData_Item_Item_InvisibilityScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightningStrikeScroll",
+          "page": "LightningStrikeScroll",
+          "translation": "雷击卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LightningStrikeScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "LightningSphereScroll",
+          "page": "LightningSphereScroll",
+          "translation": "雷霆结界卷轴",
+          "translation_key": "Text_DesignData_Item_Item_LightningSphereScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FrostLightningScroll",
+          "page": "FrostLightningScroll",
+          "translation": "霜雷术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FrostLightningScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WindBlastScroll",
+          "page": "WindBlastScroll",
+          "translation": "风暴术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_WindBlastScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FlyScroll",
+          "page": "FlyScroll",
+          "translation": "飞行术卷轴",
+          "translation_key": "Text_DesignData_Item_Item_FlyScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MagicLockScroll",
+          "page": "MagicLockScroll",
+          "translation": "魔法锁卷轴",
+          "translation_key": "Text_DesignData_Item_Item_MagicLockScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MagicMissileScroll",
+          "page": "MagicMissileScroll",
+          "translation": "魔法飞弹卷轴",
+          "translation_key": "Text_DesignData_Item_Item_MagicMissileScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "RayOfDarknessScroll",
+          "page": "RayOfDarknessScroll",
+          "translation": "黑暗光线卷轴",
+          "translation_key": "Text_DesignData_Item_Item_RayOfDarknessScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BoltofDarknessScroll",
+          "page": "BoltofDarknessScroll",
+          "translation": "黑暗箭卷轴",
+          "translation_key": "Text_DesignData_Item_Item_BoltofDarknessScroll",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkArrowScroll",
+          "page": "DarkArrowScroll",
+          "translation": "黑暗箭卷轴",
+          "translation_key": "Text_DesignData_Item_Item_DarkArrowScroll",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "translation": "Broken Skull Intact Skull",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IntactSkull",
+          "page": "IntactSkull",
+          "translation": "完整头骨",
+          "translation_key": "Text_DesignData_Item_Item_IntactSkull",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenSkull",
+          "page": "BrokenSkull",
+          "translation": "破碎的头骨",
+          "translation_key": "Text_DesignData_Item_Item_BrokenSkull",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Monster_HealingPotion_ClarityPotion",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Monster_HealingPotion_ClarityPotion",
+      "translation": "Healing Potion Clarity Potion",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "HealingPotion_1001",
+          "page": "HealingPotion",
+          "translation": "治疗药水",
+          "translation_key": "Text_DesignData_Item_Item_HealingPotion_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ClarityPotion_1001",
+          "page": "ClarityPotion",
+          "translation": "清晰药水",
+          "translation_key": "Text_DesignData_Item_Item_ClarityPotion_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "ArcaneEssence_1001",
+          "page": "ArcaneEssence",
+          "translation": "奥术精华",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneEssence_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VolcanicAsh",
+          "page": "VolcanicAsh",
+          "translation": "火山灰",
+          "translation_key": "Text_DesignData_Item_Item_VolcanicAsh",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CursedWater",
+          "page": "CursedWater",
+          "translation": "邪水",
+          "translation_key": "Text_DesignData_Item_Item_CursedWater",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldenTeeth",
+          "page": "GoldenTeeth",
+          "translation": "金牙",
+          "translation_key": "Text_DesignData_Item_Item_GoldenTeeth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "EnchantedDarkFabric",
+          "page": "EnchantedDarkFabric",
+          "translation": "附魔的黑暗织物",
+          "translation_key": "Text_DesignData_Item_Item_EnchantedDarkFabric",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BronzeScale",
+          "page": "BronzeScale",
+          "translation": "青铜天秤",
+          "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Crypt": [
+      {
+        "translation": "骷髅法师",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "IceCavern": [
+      {
+        "translation": "骷髅法师",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "GoblinCave": [
+      {
+        "translation": "骷髅法师",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "ShipGraveyard": [
+      {
+        "translation": "骷髅法师",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "Inferno": [
+      {
+        "translation": "骷髅法师",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonMage",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

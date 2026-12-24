@@ -1,0 +1,37 @@
+{
+  "name": "BrokenGlasses",
+  "translation": "坏眼镜",
+  "translation_key": "Text_DesignData_Item_Item_BrokenGlasses",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [
+    "DemonImp"
+  ],
+  "coords": [
+    {
+      "x": 830.0,
+      "y": 255.0,
+      "z": 100.0,
+      "yaw": 0.0,
+      "map": "Barracks",
+      "file": "Barracks_D.json",
+      "version": "(D)",
+      "label": "BrokenGlasses"
+    }
+  ],
+  "group_drop_info": {
+    "Crypt": [
+      {
+        "translation": "坏眼镜",
+        "translation_key": "Text_DesignData_Item_Item_BrokenGlasses",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

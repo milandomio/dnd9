@@ -1,0 +1,75 @@
+{
+  "name": "Hourglass",
+  "translation": "沙漏",
+  "translation_key": "Text_DesignData_Item_Item_Hourglass",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [],
+  "coords": [
+    {
+      "x": -1360.0,
+      "y": 20.0,
+      "z": 135.0,
+      "yaw": 0.0,
+      "map": "Cemetery_01",
+      "file": "Cemetery_01_D.json",
+      "version": "(D)",
+      "label": "Hourglass"
+    },
+    {
+      "x": -1005.0,
+      "y": -450.0,
+      "z": 137.0,
+      "yaw": 0.0,
+      "map": "Cemetery_02",
+      "file": "Cemetery_02_D.json",
+      "version": "(D)",
+      "label": "Hourglass"
+    },
+    {
+      "x": -485.0,
+      "y": -1300.0,
+      "z": 80.0,
+      "yaw": 0.0,
+      "map": "Crypt_AltarRoomAB",
+      "file": "Crypt_AltarRoomAB_D.json",
+      "version": "(D)",
+      "label": "Hourglass"
+    },
+    {
+      "x": 118.0,
+      "y": 1451.0,
+      "z": -9.0,
+      "yaw": 0.0,
+      "map": "Crypt_Dungeon",
+      "file": "Crypt_Dungeon_D.json",
+      "version": "(D)",
+      "label": "Hourglass"
+    },
+    {
+      "x": -205.0,
+      "y": 763.0,
+      "z": 101.0,
+      "yaw": 0.0,
+      "map": "DarkMagicLibrary_Center",
+      "file": "DarkMagicLibrary_Center_D.json",
+      "version": "(D)",
+      "label": "Hourglass"
+    }
+  ],
+  "group_drop_info": {
+    "Crypt": [
+      {
+        "translation": "沙漏",
+        "translation_key": "Text_DesignData_Item_Item_Hourglass",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

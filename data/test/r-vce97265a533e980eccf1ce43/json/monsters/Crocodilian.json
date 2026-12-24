@@ -1,0 +1,282 @@
+{
+  "name": "Crocodilian",
+  "translation": "鳄鱼人",
+  "translation_key": "Text_DesignData_Monster_Monster_Crocodilian",
+  "coords": [
+    {
+      "x": -1025.0157,
+      "y": 230.88385,
+      "z": 25.757713,
+      "yaw": 345.0,
+      "map": "ShipGraveyard_AbandonedShip_01",
+      "file": "ShipGraveyard_AbandonedShip_01_D.json",
+      "version": "(D)",
+      "label": "Crocodilian"
+    },
+    {
+      "x": 76.0,
+      "y": -7.0,
+      "z": 600.0001,
+      "yaw": 270.0,
+      "map": "ShipGraveyard_SeaFortress",
+      "file": "ShipGraveyard_SeaFortress_D.json",
+      "version": "(D)",
+      "label": "Crocodilian"
+    },
+    {
+      "x": -3705.6418,
+      "y": 3975.7114,
+      "z": 1190.0,
+      "yaw": 320.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "Crocodilian"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "consumable",
+      "kind": "consumable",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "CaptainsCorrodedKey",
+          "page": "CaptainsCorrodedKey",
+          "translation": "船长的锈钥匙",
+          "translation_key": "Text_DesignData_Item_Item_CaptainsCorrodedKey",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Plunder",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Plunder",
+      "translation": "Bundle Plunder",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "PearlNecklace_2001",
+          "page": "PearlNecklace",
+          "translation": "珍珠项链（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_PearlNecklace_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldChaliceA_2001",
+          "page": "GoldChaliceA",
+          "translation": "金圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldChaliceA_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCandleHolder_2001",
+          "page": "GoldCandleHolder",
+          "translation": "金烛台（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldCandleHolder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_SailorPocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_SailorPocket",
+      "translation": "Bundle Sailor Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RedApple",
+          "page": "RedApple",
+          "translation": "红苹果",
+          "translation_key": "Text_DesignData_Item_Item_RedApple",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Crocodilian",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Crocodilian",
+      "translation": "鳄鱼人",
+      "translation_key": "Text_DesignData_Monster_Monster_Crocodilian",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "ChampionArmor_2001",
+          "page": "ChampionArmor",
+          "translation": "冠军铠甲",
+          "translation_key": "Text_DesignData_Item_Item_ChampionArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "NormanNasalHelm_2001",
+          "page": "NormanNasalHelm",
+          "translation": "北境护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_NormanNasalHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "KettleHat_2001",
+          "page": "KettleHat",
+          "translation": "壶盔",
+          "translation_key": "Text_DesignData_Item_Item_KettleHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HandCannon_2001",
+          "page": "HandCannon",
+          "translation": "手铳",
+          "translation_key": "Text_DesignData_Item_Item_HandCannon_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Cutlass_2001",
+          "page": "Cutlass",
+          "translation": "海盗弯刀",
+          "translation_key": "Text_DesignData_Item_Item_Cutlass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FineCuirass_2001",
+          "page": "FineCuirass",
+          "translation": "精美胸甲",
+          "translation_key": "Text_DesignData_Item_Item_FineCuirass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightGauntlets_2001",
+          "page": "LightGauntlets",
+          "translation": "轻型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_LightGauntlets_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyGauntlet_2001",
+          "page": "HeavyGauntlet",
+          "translation": "重型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_HeavyGauntlet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spangenhelm_2001",
+          "page": "Spangenhelm",
+          "translation": "铆钉护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_Spangenhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ChapelDeFer_2001",
+          "page": "ChapelDeFer",
+          "translation": "锅盔",
+          "translation_key": "Text_DesignData_Item_Item_ChapelDeFer_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkCuirass_2001",
+          "page": "DarkCuirass",
+          "translation": "黑暗胸甲",
+          "translation_key": "Text_DesignData_Item_Item_DarkCuirass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "ExplosiveBottle_1001",
+          "page": "ExplosiveBottle",
+          "translation": "炸药瓶",
+          "translation_key": "Text_DesignData_Item_Item_ExplosiveBottle_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrocodilianEyeball",
+          "page": "CrocodilianEyeball",
+          "translation": "鳄鱼人眼球",
+          "translation_key": "Text_DesignData_Item_Item_CrocodilianEyeball",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "鳄鱼人",
+        "translation_key": "Text_DesignData_Monster_Monster_Crocodilian",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

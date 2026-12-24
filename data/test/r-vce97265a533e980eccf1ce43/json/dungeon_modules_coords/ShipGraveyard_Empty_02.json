@@ -1,0 +1,1214 @@
+{
+  "map_base": "ShipGraveyard_Empty_02",
+  "entities": [
+    {
+      "name": "Anchor",
+      "translation": "船锚",
+      "translation_key": "Text_DesignData_Item_Item_Anchor",
+      "type": "item",
+      "color": "#C0392B",
+      "coords": [
+        {
+          "x": 997.56464,
+          "y": 959.51666,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Anchor",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "BrokenJarShard",
+      "translation": "坏罐子碎片",
+      "translation_key": "Text_DesignData_Item_Item_BrokenJarShard",
+      "type": "item",
+      "color": "#2C3E50",
+      "coords": [
+        {
+          "x": -282.73996,
+          "y": 531.54047,
+          "z": -975.03326,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "BrokenJarShard",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "ConchShell",
+      "translation": "海螺壳",
+      "translation_key": "Text_DesignData_Item_Item_ConchShell",
+      "type": "item",
+      "color": "#7F8C8D",
+      "coords": [
+        {
+          "x": 882.00934,
+          "y": 199.98967,
+          "z": -970.26794,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "ConchShell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -256.43008,
+          "y": 153.56818,
+          "z": -895.43976,
+          "yaw": 341.6,
+          "version": "(D)",
+          "label": "ConchShell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -14.521518,
+          "y": -186.06926,
+          "z": -324.89072,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "ConchShell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "CoralFragment",
+      "translation": "珊瑚碎块",
+      "translation_key": "Text_DesignData_Item_Item_CoralFragment",
+      "type": "item",
+      "color": "#FF6B35",
+      "coords": [
+        {
+          "x": -774.8837,
+          "y": 913.4186,
+          "z": -756.7894,
+          "yaw": 30.8,
+          "version": "(D)",
+          "label": "CoralFragment",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1174.6199,
+          "y": -174.24568,
+          "z": -723.08075,
+          "yaw": 240.2,
+          "version": "(D)",
+          "label": "CoralFragment",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "Cuttlefish",
+      "translation": "乌贼",
+      "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+      "type": "monster",
+      "color": "#00BFFF",
+      "coords": [
+        {
+          "x": 510.0,
+          "y": 35.0,
+          "z": -780.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Cuttlefish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "DoctorsBag",
+      "translation": "医师的包",
+      "translation_key": "Text_DesignData_Item_Item_DoctorsBag",
+      "type": "item",
+      "color": "#FFD700",
+      "coords": [
+        {
+          "x": 256.1303,
+          "y": 515.9034,
+          "z": -865.9614,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "DoctorsBag",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "FishSchool_InstancedMesh",
+      "translation": "FishSchool_InstancedMesh",
+      "translation_key": "",
+      "type": "decoration",
+      "color": "#FF69B4",
+      "coords": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_InstancedMesh",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "FishSchool_SplineBased",
+      "translation": "FishSchool_SplineBased",
+      "translation_key": "",
+      "type": "decoration",
+      "color": "#32CD32",
+      "coords": [
+        {
+          "x": -1409.61,
+          "y": 744.7762,
+          "z": -353.37323,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_SplineBased",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -824.19617,
+          "y": 521.635,
+          "z": -479.66565,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_SplineBased",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1394.0242,
+          "y": -363.51315,
+          "z": -619.2927,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_SplineBased",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -491.6923,
+          "y": 402.13593,
+          "z": -768.752,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_SplineBased",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -878.47144,
+          "y": -817.63416,
+          "z": -536.8531,
+          "yaw": 245.6,
+          "version": "(A)",
+          "label": "FishSchool_SplineBased",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -427.3378,
+          "y": -574.28687,
+          "z": -500.76822,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "FishSchool_SplineBased",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "FlatChestLarge_UnderSea",
+      "translation": "方型宝箱",
+      "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+      "type": "props",
+      "color": "#FF4500",
+      "coords": [
+        {
+          "x": 906.3659,
+          "y": -343.36548,
+          "z": -968.8996,
+          "yaw": 209.8,
+          "version": "(D)",
+          "label": "海底大宝箱",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 4,
+          "point_pool_entries": [
+            {
+              "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+              "name": "方型宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+              "name": "狮头宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+              "name": "大型橡木宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+              "name": "大型加固宝箱"
+            }
+          ]
+        }
+      ],
+      "mutually_exclusive": false,
+      "point_pool_size": 4,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+          "name": "狮头宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+          "name": "大型橡木宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+          "name": "大型加固宝箱"
+        }
+      ],
+      "point_pool_count": 1
+    },
+    {
+      "name": "FloorPortal",
+      "translation": "传送门",
+      "translation_key": "Text_DesignData_Props_Props_FloorPortal",
+      "type": "props",
+      "color": "#9370DB",
+      "coords": [
+        {
+          "x": -780.0,
+          "y": -1470.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1400.0,
+          "y": -1420.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1450.0,
+          "y": -600.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1460.0,
+          "y": -160.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1160.0,
+          "y": 60.0,
+          "z": -870.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1440.0,
+          "y": 1060.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -1340.0,
+          "y": 1390.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -910.0,
+          "y": 1400.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -360.0,
+          "y": 1430.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 690.0,
+          "y": 1360.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1130.0,
+          "y": 1190.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 850.0,
+          "y": 1010.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 120.0,
+          "y": 900.0,
+          "z": -870.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -460.0,
+          "y": 750.0,
+          "z": -970.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -860.0,
+          "y": 670.0,
+          "z": -900.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 700.0,
+          "y": 90.0,
+          "z": -930.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -970.0,
+          "y": -410.0,
+          "z": -980.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -50.0,
+          "y": -690.0,
+          "z": -910.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 590.0,
+          "y": -770.0,
+          "z": -910.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1310.0,
+          "y": -60.0,
+          "z": -640.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -550.0,
+          "y": 180.0,
+          "z": -940.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1060.0,
+          "y": -710.0,
+          "z": -980.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1360.0,
+          "y": -1360.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 760.0,
+          "y": -1470.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 340.0,
+          "y": -1470.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -190.0,
+          "y": -1450.0,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "传送门",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "GlowingCoralRoaster01_On",
+      "translation": "灯架子",
+      "translation_key": "Text_DesignData_Props_Props_Roaster",
+      "type": "props",
+      "color": "#00FA9A",
+      "coords": [
+        {
+          "x": 1015.0,
+          "y": -1296.0,
+          "z": -1023.6859,
+          "yaw": 227.8,
+          "version": "(A)",
+          "label": "GlowingCoralRoaster01_On",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 251.0,
+          "y": 113.0,
+          "z": -816.6859,
+          "yaw": 227.8,
+          "version": "(A)",
+          "label": "GlowingCoralRoaster02_On",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -247.0,
+          "y": -1126.0,
+          "z": -1007.6859,
+          "yaw": 160.3,
+          "version": "(A)",
+          "label": "GlowingCoralRoaster02_On",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": -151.0,
+          "y": 179.0,
+          "z": -942.6859,
+          "yaw": 42.2,
+          "version": "(A)",
+          "label": "GlowingCoralRoaster03_On",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false,
+      "group_size": null
+    },
+    {
+      "name": "IronChain",
+      "translation": "铁链",
+      "translation_key": "Text_DesignData_Item_Item_IronChain",
+      "type": "item",
+      "color": "#E74C3C",
+      "coords": [
+        {
+          "x": -680.9215,
+          "y": 1220.8322,
+          "z": -999.7523,
+          "yaw": 299.3,
+          "version": "(D)",
+          "label": "IronChain",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 958.3949,
+          "y": -492.89435,
+          "z": -975.3207,
+          "yaw": 1.6,
+          "version": "(D)",
+          "label": "IronChain",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "OrnateChestLarge_UnderSea",
+      "translation": "狮头宝箱",
+      "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+      "type": "props",
+      "color": "#3498DB",
+      "coords": [
+        {
+          "x": 906.3659,
+          "y": -343.36548,
+          "z": -968.8996,
+          "yaw": 209.8,
+          "version": "(D)",
+          "label": "海底大宝箱",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 4,
+          "point_pool_entries": [
+            {
+              "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+              "name": "方型宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+              "name": "狮头宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+              "name": "大型橡木宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+              "name": "大型加固宝箱"
+            }
+          ]
+        }
+      ],
+      "mutually_exclusive": false,
+      "point_pool_size": 4,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+          "name": "方型宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+          "name": "大型橡木宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+          "name": "大型加固宝箱"
+        }
+      ],
+      "point_pool_count": 1
+    },
+    {
+      "name": "OxyVent",
+      "translation": "氧气口",
+      "translation_key": "Text_DesignData_Props_Props_OxyVent",
+      "type": "decoration",
+      "color": "#2ECC71",
+      "coords": [
+        {
+          "x": -396.0,
+          "y": -194.0,
+          "z": -938.0,
+          "yaw": 0.0,
+          "version": "(A)",
+          "label": "OxyVent",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "ScrawledFilefish",
+      "translation": "扫帚鱼",
+      "translation_key": "Text_DesignData_Monster_Monster_ScrawledFilefish",
+      "type": "monster",
+      "color": "#F39C12",
+      "coords": [
+        {
+          "x": 90.0,
+          "y": 310.0,
+          "z": -650.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "ScrawledFilefish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 280.0,
+          "y": -450.0,
+          "z": -650.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "ScrawledFilefish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 360.0,
+          "y": 400.0,
+          "z": -650.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "ScrawledFilefish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "SeaHarpy",
+      "translation": "海洋鹰身女妖",
+      "translation_key": "Text_DesignData_Monster_Monster_SeaHarpy",
+      "type": "monster",
+      "color": "#9B59B6",
+      "coords": [
+        {
+          "x": 327.44257,
+          "y": 307.6447,
+          "z": 670.0,
+          "yaw": 175.0,
+          "version": "(D)",
+          "label": "SeaHarpy",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "Seashell",
+      "translation": "贝壳",
+      "translation_key": "Text_DesignData_Item_Item_Seashell",
+      "type": "item",
+      "color": "#1ABC9C",
+      "coords": [
+        {
+          "x": -169.13615,
+          "y": -274.2492,
+          "z": -473.1312,
+          "yaw": 347.4,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1167.162,
+          "y": -92.50974,
+          "z": -729.9876,
+          "yaw": 109.6,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1093.7368,
+          "y": -1135.0938,
+          "z": -677.65936,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Seashell",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "SimpleChestLarge_UnderSea",
+      "translation": "大型橡木宝箱",
+      "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+      "type": "props",
+      "color": "#E67E22",
+      "coords": [
+        {
+          "x": 906.3659,
+          "y": -343.36548,
+          "z": -968.8996,
+          "yaw": 209.8,
+          "version": "(D)",
+          "label": "海底大宝箱",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 4,
+          "point_pool_entries": [
+            {
+              "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+              "name": "方型宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+              "name": "狮头宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+              "name": "大型橡木宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+              "name": "大型加固宝箱"
+            }
+          ]
+        }
+      ],
+      "mutually_exclusive": false,
+      "point_pool_size": 4,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+          "name": "方型宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+          "name": "狮头宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+          "name": "大型加固宝箱"
+        }
+      ],
+      "point_pool_count": 1
+    },
+    {
+      "name": "Starfish",
+      "translation": "海星",
+      "translation_key": "Text_DesignData_Item_Item_Starfish",
+      "type": "item",
+      "color": "#2980B9",
+      "coords": [
+        {
+          "x": 1257.9392,
+          "y": -816.1841,
+          "z": -1000.0,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 1031.6847,
+          "y": -663.53467,
+          "z": -979.36017,
+          "yaw": 0.0,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        },
+        {
+          "x": 536.87445,
+          "y": -805.6283,
+          "z": -899.2666,
+          "yaw": 2.5,
+          "version": "(D)",
+          "label": "Starfish",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 0,
+          "point_pool_entries": null
+        }
+      ],
+      "mutually_exclusive": false
+    },
+    {
+      "name": "WoodChestLarge_UnderSea",
+      "translation": "大型加固宝箱",
+      "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+      "type": "props",
+      "color": "#27AE60",
+      "coords": [
+        {
+          "x": 906.3659,
+          "y": -343.36548,
+          "z": -968.8996,
+          "yaw": 209.8,
+          "version": "(D)",
+          "label": "海底大宝箱",
+          "group_parent": "",
+          "sub_group_parent": "",
+          "point_pool_size": 4,
+          "point_pool_entries": [
+            {
+              "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+              "name": "方型宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+              "name": "狮头宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+              "name": "大型橡木宝箱"
+            },
+            {
+              "translation_key": "Text_DesignData_Props_Props_WoodChestLarge",
+              "name": "大型加固宝箱"
+            }
+          ]
+        }
+      ],
+      "mutually_exclusive": false,
+      "point_pool_size": 4,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+          "name": "方型宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+          "name": "狮头宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+          "name": "大型橡木宝箱"
+        }
+      ],
+      "point_pool_count": 1
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "BabyTurtle",
+  "translation": "海龟幼崽",
+  "translation_key": "Text_DesignData_Monster_Monster_BabyTurtle",
+  "coords": [
+    {
+      "x": 301.0,
+      "y": 3394.0,
+      "z": 172.47304,
+      "yaw": 110.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": 422.0,
+      "y": 3621.0,
+      "z": 87.17125,
+      "yaw": 350.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": 731.0,
+      "y": 3307.0,
+      "z": 45.32756,
+      "yaw": 350.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": 731.0,
+      "y": 2959.0,
+      "z": 127.610306,
+      "yaw": 85.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": 10.0,
+      "y": 3695.0,
+      "z": 160.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": 301.0,
+      "y": 3096.0,
+      "z": 256.00204,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": -3758.0,
+      "y": 80.0,
+      "z": 83.0,
+      "yaw": 175.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": -3713.0,
+      "y": 322.0,
+      "z": 132.0,
+      "yaw": 175.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": -3444.0,
+      "y": 231.0,
+      "z": 74.0,
+      "yaw": 40.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": -3993.0,
+      "y": 225.0,
+      "z": 169.0,
+      "yaw": 40.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": -3697.0,
+      "y": 39.0,
+      "z": 86.0,
+      "yaw": 300.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    },
+    {
+      "x": -3474.0,
+      "y": 522.0,
+      "z": 58.0,
+      "yaw": 260.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "BabyTurtle"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Starfish",
+          "page": "Starfish",
+          "translation": "海星",
+          "translation_key": "Text_DesignData_Item_Item_Starfish",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ConchShell",
+          "page": "ConchShell",
+          "translation": "海螺壳",
+          "translation_key": "Text_DesignData_Item_Item_ConchShell",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CoralFragment",
+          "page": "CoralFragment",
+          "translation": "珊瑚碎块",
+          "translation_key": "Text_DesignData_Item_Item_CoralFragment",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Seashell",
+          "page": "Seashell",
+          "translation": "贝壳",
+          "translation_key": "Text_DesignData_Item_Item_Seashell",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "海龟幼崽",
+        "translation_key": "Text_DesignData_Monster_Monster_BabyTurtle",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

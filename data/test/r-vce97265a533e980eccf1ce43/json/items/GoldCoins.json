@@ -1,0 +1,1570 @@
+{
+  "name": "GoldCoins",
+  "translation": "金币",
+  "translation_key": "Text_DesignData_Item_Item_GoldCoins",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [
+    "AshPile",
+    "Bookshelf",
+    "CofferSmall",
+    "Coffin_01",
+    "Coffin_02",
+    "Coffin_03",
+    "Coffin_04",
+    "Coffin_05",
+    "Coffin_06",
+    "CursedSealedChest",
+    "FallenDwarf01",
+    "FallenDwarf02",
+    "FallenDwarf03",
+    "FlatChestLarge",
+    "FlatChestLarge_UnderSea",
+    "FrostSkeletonWoodenBarrer",
+    "GoldChest",
+    "GoldChest_UnderSea",
+    "GoldChest_Unlocked",
+    "Ground",
+    "LootGoblin",
+    "MarvelousChest",
+    "Mimic_Large_Flat",
+    "Mimic_Large_MidLevel",
+    "Mimic_Large_MidLevel_Unique",
+    "Mimic_Large_Ornate",
+    "Mimic_Large_Simple",
+    "Mimic_Medium_MidLevel",
+    "Mimic_Medium_MidLevel_Unique",
+    "Mimic_Medium_Ornate",
+    "Mimic_Medium_Simple",
+    "Mimic_Small_MidLevel",
+    "Mimic_Small_MidLevel_Unique",
+    "Mimic_Small_Ornate",
+    "Mimic_Small_Simple",
+    "MonsterGold_Boss_Common",
+    "MonsterGold_Boss_Elite",
+    "MonsterGold_Boss_Nightmare",
+    "MonsterGold_Normal_Common",
+    "MonsterGold_Normal_Elite",
+    "MonsterGold_Normal_Nightmare",
+    "MonsterGold_SubBoss_Common",
+    "MonsterGold_SubBoss_Elite",
+    "MonsterGold_SubBoss_Nightmare",
+    "OrnateChestLarge",
+    "OrnateChestLarge_Locked",
+    "OrnateChestLarge_Locked_UnderSea",
+    "OrnateChestLarge_UnderSea",
+    "OrnateChestMedium",
+    "OrnateChestMedium_Locked",
+    "OrnateChestMedium_Locked_UnderSea",
+    "OrnateChestMedium_UnderSea",
+    "OrnateChestSmall",
+    "OrnateChestSmall_Locked",
+    "SimpleChestLarge",
+    "SimpleChestLarge_UnderSea",
+    "SimpleChestMedium",
+    "SimpleChestMedium_UnderSea",
+    "SimpleChestSmall",
+    "SimpleChestSmall_UnderSea",
+    "SkeletonCorpse01",
+    "SkeletonCorpse01_UnderSea",
+    "SkeletonCorpse02",
+    "SkeletonCorpse02_UnderSea",
+    "SkeletonCorpse03",
+    "SkeletonCorpse03_UnderSea",
+    "SkeletonWoodenBarrel",
+    "StoneTomb01",
+    "WoodenBarrel",
+    "WoodenBarrel01",
+    "WoodenBarrel02",
+    "WoodenBarrel04",
+    "WoodenBarrel_Firedeep"
+  ],
+  "coords": [
+    {
+      "x": -208.44365,
+      "y": -1175.4436,
+      "z": 9.9e-05,
+      "yaw": 45.0,
+      "map": "AdmirerRoom",
+      "file": "AdmirerRoom_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 800.0,
+      "y": -9.094947e-12,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "Barracks",
+      "file": "Barracks_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -1404.0,
+      "y": 775.00006,
+      "z": -430.9999,
+      "yaw": 0.0,
+      "map": "Cave_Altar_Center",
+      "file": "Cave_Altar_Center_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 571.1863,
+      "y": -939.4354,
+      "z": -499.9999,
+      "yaw": 90.0,
+      "map": "Cave_Rooms",
+      "file": "Cave_Rooms_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 351.38617,
+      "y": -27.869164,
+      "z": -356.4122,
+      "yaw": 178.9,
+      "map": "Cave_Tomb_Center",
+      "file": "Cave_Tomb_Center_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 76.0,
+      "y": 1388.0,
+      "z": -102.0,
+      "yaw": 270.0,
+      "map": "Cistern",
+      "file": "Cistern_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -273.33453,
+      "y": -275.88286,
+      "z": 150.0,
+      "yaw": 45.0,
+      "map": "Crypt_LightlessChamber_01",
+      "file": "Crypt_LightlessChamber_01_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.ChestSpecial",
+          "name": "特殊宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+          "name": "黄金宝箱"
+        }
+      ]
+    },
+    {
+      "x": 278.91586,
+      "y": 276.36752,
+      "z": 151.0,
+      "yaw": 225.0,
+      "map": "Crypt_LightlessChamber_01",
+      "file": "Crypt_LightlessChamber_01_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.ChestSpecial",
+          "name": "特殊宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+          "name": "黄金宝箱"
+        }
+      ]
+    },
+    {
+      "x": 3.650389e-07,
+      "y": 770.0,
+      "z": -50.0,
+      "yaw": 270.0,
+      "map": "Firedeep_AnvilOutpost",
+      "file": "Firedeep_AnvilOutpost_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -326.38919999999996,
+      "y": 178.67987,
+      "z": 0.0,
+      "yaw": 35.0,
+      "map": "Firedeep_BlazeTunnel",
+      "file": "Firedeep_BlazeTunnel_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -1425.0,
+      "y": -210.0,
+      "z": -100.0,
+      "yaw": 0.0,
+      "map": "Firedeep_BlazeTunnel",
+      "file": "Firedeep_BlazeTunnel_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 1027.5736000000002,
+      "y": 1333.7867,
+      "z": 450.0,
+      "yaw": 315.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -1024.5459,
+      "y": -1353.9175,
+      "z": 450.0,
+      "yaw": 135.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 415.0,
+      "y": -180.0,
+      "z": -400.0,
+      "yaw": 90.0,
+      "map": "FourWayConnect",
+      "file": "FourWayConnect_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 1439.2024,
+      "y": 3.7013783,
+      "z": -400.0,
+      "yaw": 180.0,
+      "map": "GoblinJail_Center",
+      "file": "GoblinJail_Center_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 1112.0,
+      "y": -428.0,
+      "z": -700.0,
+      "yaw": 180.0,
+      "map": "HighPriestOssuary",
+      "file": "HighPriestOssuary_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -710.0,
+      "y": -1110.0,
+      "z": -1050.0,
+      "yaw": 90.0,
+      "map": "IceAbyss_FalseThrone",
+      "file": "IceAbyss_FalseThrone_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -532.78174,
+      "y": -575.5635,
+      "z": -500.0,
+      "yaw": 45.0,
+      "map": "IceAbyss_FrozenHold",
+      "file": "IceAbyss_FrozenHold_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -42.32146,
+      "y": 57.810764,
+      "z": -1299.9619,
+      "yaw": 115.0,
+      "map": "IceAbyss_HoundVale",
+      "file": "IceAbyss_HoundVale_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -1475.0,
+      "y": -130.0,
+      "z": -599.9999,
+      "yaw": 360.0,
+      "map": "IceAbyss_IceMaze",
+      "file": "IceAbyss_IceMaze_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": 200.0,
+      "y": -1210.0,
+      "z": -599.9999,
+      "yaw": 90.0,
+      "map": "IceAbyss_IceMaze",
+      "file": "IceAbyss_IceMaze_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": 805.0,
+      "y": 1215.0,
+      "z": -599.9999,
+      "yaw": 270.0,
+      "map": "IceAbyss_IceMaze",
+      "file": "IceAbyss_IceMaze_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -650.0,
+      "y": 1210.0,
+      "z": -599.9999,
+      "yaw": 270.0,
+      "map": "IceAbyss_IceMaze",
+      "file": "IceAbyss_IceMaze_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -1.0000003e-06,
+      "y": -390.0,
+      "z": 150.0,
+      "yaw": 90.0,
+      "map": "IceCave_Altar",
+      "file": "IceCave_Altar_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 43.0,
+      "y": -505.0,
+      "z": 0.0,
+      "yaw": 360.0,
+      "map": "IceCave_IcicleCave",
+      "file": "IceCave_IcicleCave_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 605.0925,
+      "y": -20.984829,
+      "z": -599.9999,
+      "yaw": 220.0,
+      "map": "IceCave_Maze",
+      "file": "IceCave_Maze_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 190.0,
+      "y": -780.0,
+      "z": -400.0,
+      "yaw": 180.0,
+      "map": "IceCave_Pyramid",
+      "file": "IceCave_Pyramid_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -1044.48108,
+      "y": -139.620509,
+      "z": -299.99989,
+      "yaw": 0.0,
+      "map": "IceCave_Watchtower",
+      "file": "IceCave_Watchtower_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -46.48109999999997,
+      "y": 1010.3795,
+      "z": -299.99989,
+      "yaw": 270.0,
+      "map": "IceCave_Watchtower",
+      "file": "IceCave_Watchtower_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": 1079.5189,
+      "y": -554.6205,
+      "z": -299.99989,
+      "yaw": 180.0,
+      "map": "IceCave_Watchtower",
+      "file": "IceCave_Watchtower_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -48.48109999999997,
+      "y": -991.6205,
+      "z": -299.99989,
+      "yaw": 90.0,
+      "map": "IceCave_Watchtower",
+      "file": "IceCave_Watchtower_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -20.0,
+      "y": 0.0,
+      "z": -680.0,
+      "yaw": 180.0,
+      "map": "InfernoMouth",
+      "file": "InfernoMouth_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -510.0,
+      "y": -710.0,
+      "z": 500.0,
+      "yaw": 180.0,
+      "map": "InfernoRooms",
+      "file": "InfernoRooms_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 1189.0,
+      "y": 800.0,
+      "z": 500.0,
+      "yaw": 180.0,
+      "map": "Inferno_DeathPlatforms",
+      "file": "Inferno_DeathPlatforms_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 450.0,
+      "y": 650.0,
+      "z": 0.0001,
+      "yaw": 180.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": 450.0,
+      "y": -650.0,
+      "z": 0.0001,
+      "yaw": 180.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -460.0,
+      "y": -650.0,
+      "z": 0.0001,
+      "yaw": 0.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": -460.0,
+      "y": 650.0,
+      "z": 0.0001,
+      "yaw": 0.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 8,
+      "variant_names": []
+    },
+    {
+      "x": 1030.0,
+      "y": 845.0,
+      "z": -150.0,
+      "yaw": 180.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 1030.0,
+      "y": -855.0,
+      "z": -150.0,
+      "yaw": 180.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -3544.9902,
+      "y": -455.66452,
+      "z": 2112.0002,
+      "yaw": 200.0,
+      "map": "ShipGraveyard_HangingShip",
+      "file": "ShipGraveyard_HangingShip_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": -1990.435,
+      "y": 2297.2422,
+      "z": 2330.954,
+      "yaw": 87.2,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 1274.9774559824878,
+      "y": 404.31109501368684,
+      "z": -347.72374900000005,
+      "yaw": 265.0,
+      "map": "StoneGrave_Center",
+      "file": "StoneGrave_Center_D.json",
+      "version": "(D)",
+      "label": "GoldChest",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.ChestLarge",
+          "name": "大宝箱"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+          "name": "黄金宝箱"
+        }
+      ]
+    },
+    {
+      "x": 1170.0,
+      "y": 520.00006,
+      "z": -399.9999,
+      "yaw": 270.0,
+      "map": "TreasureRoom_01",
+      "file": "TreasureRoom_01_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    },
+    {
+      "x": 170.0,
+      "y": -1.0,
+      "z": 6.0,
+      "yaw": 180.0,
+      "map": "UndergroundAltar",
+      "file": "UndergroundAltar_D.json",
+      "version": "(D)",
+      "label": "GoldChest"
+    }
+  ],
+  "group_drop_info": {
+    "FireDeep": [
+      {
+        "translation": "灰烬堆",
+        "translation_key": "Text_DesignData_Props_Props_AshPile",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "书架",
+        "translation_key": "",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "矮人亡骸组",
+        "translation_key": "Text_DesignData_Props_Props_FallenDwarf",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "卓越宝箱",
+        "translation_key": "Text_DesignData_Props_Props_MarvelousChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "矮人木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel_Firedeep",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ],
+    "IceCavern": [
+      {
+        "translation": "书架",
+        "translation_key": "",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_03",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "皇家棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_06",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸组",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(随机)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 95.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶(随机)",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸(随机)",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 33.3333,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ],
+    "Crypt": [
+      {
+        "translation": "书架",
+        "translation_key": "",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "精致棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_01",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "旧棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_02",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_03",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_05",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "皇家棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_06",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "卓越宝箱",
+        "translation_key": "Text_DesignData_Props_Props_MarvelousChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "巨型宝箱怪",
+        "translation_key": "Text_DesignData_Monster_Monster_Mimic_Large_Simple",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "宝箱怪",
+        "translation_key": "Text_DesignData_Monster_Monster_Mimic_Medium_MidLevel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型宝箱怪",
+        "translation_key": "Text_DesignData_Monster_Monster_Mimic_Small_Simple",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸组",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "石棺",
+        "translation_key": "Text_DesignData_Props_Props_StoneTomb01",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶(随机)",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ],
+    "GoblinCave": [
+      {
+        "translation": "旧棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_02",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_03",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_05",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "皇家棺材",
+        "translation_key": "Text_DesignData_Props_Props_Coffin_06",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "卓越宝箱",
+        "translation_key": "Text_DesignData_Props_Props_MarvelousChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸组",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶(随机)",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ],
+    "IceAbyss": [
+      {
+        "translation": "方型宝箱",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "卓越宝箱",
+        "translation_key": "Text_DesignData_Props_Props_MarvelousChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸组",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸(随机)",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 33.3333,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ],
+    "ShipGraveyard": [
+      {
+        "translation": "黄金宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "卓越宝箱",
+        "translation_key": "Text_DesignData_Props_Props_MarvelousChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型宝箱怪",
+        "translation_key": "Text_DesignData_Monster_Monster_Mimic_Small_Simple",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸组",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(随机)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 95.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶(随机)",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸(随机)",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 33.3333,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ],
+    "Inferno": [
+      {
+        "translation": "地面",
+        "translation_key": "df5.hardcoded.Ground",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "卓越宝箱",
+        "translation_key": "Text_DesignData_Props_Props_MarvelousChest",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸组",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "木桶",
+        "translation_key": "Text_DesignData_Props_Props_WoodBarrel",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "狮头宝箱(特殊)(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestLarge",
+        "spawn_rate": 65.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "大型橡木宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestLarge",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestMedium",
+        "spawn_rate": 54.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "小型橡木宝箱组",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "spawn_rate": 51.996,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 50.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "遗骸(随机)",
+        "translation_key": "Text_DesignData_Props_Props_SkeletonCorpse",
+        "spawn_rate": 33.3333,
+        "drop_rates": {}
+      },
+      {
+        "translation": "方型宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_FlatChestLarge",
+        "spawn_rate": 20.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "受诅咒的箱子(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_CursedSealedChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "黄金宝箱(特殊)",
+        "translation_key": "Text_DesignData_Props_Props_GoldenChest",
+        "spawn_rate": 17.5,
+        "drop_rates": {}
+      },
+      {
+        "translation": "重型华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestMedium",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      },
+      {
+        "translation": "青铜华丽宝箱组(可能上锁)",
+        "translation_key": "Text_DesignData_Props_Props_OrnateChestSmall",
+        "spawn_rate": 5.0,
+        "drop_rates": {}
+      }
+    ]
+  }
+}

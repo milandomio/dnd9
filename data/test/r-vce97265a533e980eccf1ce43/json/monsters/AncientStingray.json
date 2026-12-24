@@ -1,0 +1,758 @@
+{
+  "name": "AncientStingray",
+  "translation": "远古刺鳐",
+  "translation_key": "Text_DesignData_Monster_Monster_AncientStingray",
+  "coords": [
+    {
+      "x": -2365.6975,
+      "y": 1763.4517,
+      "z": -3517.9999,
+      "yaw": 85.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "AncientStingray",
+      "sub_group_parent": "BP_GameObjectLinker_C_0"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Drop_AncientStingray",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_AncientStingray",
+      "translation": "远古刺鳐",
+      "translation_key": "Text_DesignData_Monster_Monster_AncientStingray",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Mitre_2001",
+          "page": "Mitre",
+          "translation": "主教冠",
+          "translation_key": "Text_DesignData_Item_Item_Mitre_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CeremonialHeaddress_2001",
+          "page": "CeremonialHeaddress",
+          "translation": "仪式法帽",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialHeaddress_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StefanBeret_2001",
+          "page": "StefanBeret",
+          "translation": "作家帽",
+          "translation_key": "Text_DesignData_Item_Item_StefanBeret_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "AdventurerBoots_2001",
+          "page": "AdventurerBoots",
+          "translation": "冒险者长靴",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ReinforcedGloves_2001",
+          "page": "ReinforcedGloves",
+          "translation": "加固手套",
+          "translation_key": "Text_DesignData_Item_Item_ReinforcedGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RuggedBoots_2001",
+          "page": "RuggedBoots",
+          "translation": "加固长靴",
+          "translation_key": "Text_DesignData_Item_Item_RuggedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Gjermundbu_2001",
+          "page": "Gjermundbu",
+          "translation": "北境战盔",
+          "translation_key": "Text_DesignData_Item_Item_Gjermundbu_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "NormanNasalHelm_2001",
+          "page": "NormanNasalHelm",
+          "translation": "北境护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_NormanNasalHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrusaderHelm_2001",
+          "page": "CrusaderHelm",
+          "translation": "十字军巨盔",
+          "translation_key": "Text_DesingData_Item_Item_CrusaderHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VisoredSallet_2001",
+          "page": "VisoredSallet",
+          "translation": "半遮面轻盔",
+          "translation_key": "Text_DesingData_Item_Item_VisoredSallet_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DashingBoots_2001",
+          "page": "DashingBoots",
+          "translation": "华丽长靴",
+          "translation_key": "Text_DesignData_Item_Item_DashingBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Topfhelm_2001",
+          "page": "Topfhelm",
+          "translation": "圣殿巨盔",
+          "translation_key": "Text_DesingData_Item_Item_Topfhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "KettleHat_2001",
+          "page": "KettleHat",
+          "translation": "壶盔",
+          "translation_key": "Text_DesignData_Item_Item_KettleHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WarMaul_2001",
+          "page": "WarMaul",
+          "translation": "大铁锤",
+          "translation_key": "Text_DesignData_Item_Item_WarMaul_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Chaperon_2001",
+          "page": "Chaperon",
+          "translation": "头巾帽",
+          "translation_key": "Text_DesignData_Item_Item_Chaperon_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArcaneHood_2001",
+          "page": "ArcaneHood",
+          "translation": "奥术兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArcaneGloves_2001",
+          "page": "ArcaneGloves",
+          "translation": "奥术手套",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GlovesOfUtility_2001",
+          "page": "GlovesOfUtility",
+          "translation": "实用手套",
+          "translation_key": "Text_DesignData_Item_Item_GlovesOfUtility_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "JesterPoulaines_2001",
+          "page": "JesterPoulaines",
+          "translation": "小丑尖头鞋",
+          "translation_key": "Text_DesignData_Item_Item_JesterPoulaines_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "JesterCap_2001",
+          "page": "JesterCap",
+          "translation": "小丑帽子",
+          "translation_key": "Text_DesignData_Item_Item_JesterCap_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BarbutaHelm_2001",
+          "page": "BarbutaHelm",
+          "translation": "尖顶盔",
+          "translation_key": "Text_DesignData_Item_Item_BarbutaHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GreatHelm_2001",
+          "page": "GreatHelm",
+          "translation": "巨盔",
+          "translation_key": "Text_DesingData_Item_Item_GreatHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Coif_2001",
+          "page": "Coif",
+          "translation": "巫师帽",
+          "translation_key": "Text_DesignData_Item_Item_Coif_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OpenSallet_2001",
+          "page": "OpenSallet",
+          "translation": "开面轻盔",
+          "translation_key": "Text_DesingData_Item_Item_OpenSallet_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BuckledBoots_2001",
+          "page": "BuckledBoots",
+          "translation": "扣带皮靴",
+          "translation_key": "Text_DesignData_Item_Item_BuckledBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherBonnet_2001",
+          "page": "LeatherBonnet",
+          "translation": "无檐羽毛帽",
+          "translation_key": "Text_DesignData_Item_Item_LeatherBonnet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldShoes_2001",
+          "page": "OldShoes",
+          "translation": "旧鞋",
+          "translation_key": "Text_DesignData_Item_Item_OldShoes_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkleafBoots_2001",
+          "page": "DarkleafBoots",
+          "translation": "暗叶靴子",
+          "translation_key": "Text_DesignData_Item_Item_DarkleafBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ShadowHood_2001",
+          "page": "ShadowHood",
+          "translation": "暗影兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ShadowHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ShadowMask_2001",
+          "page": "ShadowMask",
+          "translation": "暗影面罩",
+          "translation_key": "Text_DesignData_Item_Item_ShadowMask_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkgroveHood_2001",
+          "page": "DarkgroveHood",
+          "translation": "暗林兜帽",
+          "translation_key": "Text_DesignData_Item_Item_DarkgroveHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistHood_2001",
+          "page": "OccultistHood",
+          "translation": "术士兜帽",
+          "translation_key": "Text_DesignData_Item_Item_OccultistHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistBoots_2001",
+          "page": "OccultistBoots",
+          "translation": "术士长靴",
+          "translation_key": "Text_DesignData_Item_Item_OccultistBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlateBoots_2001",
+          "page": "PlateBoots",
+          "translation": "板甲靴",
+          "translation_key": "Text_DesignData_Item_Item_PlateBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ForestHood_2001",
+          "page": "ForestHood",
+          "translation": "林地兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ForestHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ForestBoots_2001",
+          "page": "ForestBoots",
+          "translation": "林地靴子",
+          "translation_key": "Text_DesignData_Item_Item_ForestBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DryadMask_2001",
+          "page": "DryadMask",
+          "translation": "树妖面具",
+          "translation_key": "Text_DesignData_Item_Item_DryadMask_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Armet_2001",
+          "page": "Armet",
+          "translation": "武装盔",
+          "translation_key": "Text_DesignData_Item_Item_Armet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrystalBall_2001",
+          "page": "CrystalBall",
+          "translation": "水晶球",
+          "translation_key": "Text_DesignData_Item_Item_CrystalBall_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WizardHat_2001",
+          "page": "WizardHat",
+          "translation": "法师帽",
+          "translation_key": "Text_DesignData_Item_Item_WizardHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WizardShoes_2001",
+          "page": "WizardShoes",
+          "translation": "法师鞋",
+          "translation_key": "Text_DesignData_Item_Item_WizardShoes_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RangerHood_2001",
+          "page": "RangerHood",
+          "translation": "游侠兜帽",
+          "translation_key": "Text_DesignData_Item_Item_RangerHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ProwlerGloves_2001",
+          "page": "ProwlerGloves",
+          "translation": "潜行者手套",
+          "translation_key": "Text_DesignData_Item_Item_ProwlerGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hounskull_2001",
+          "page": "Hounskull",
+          "translation": "狗面盔",
+          "translation_key": "Text_DesignData_Item_Item_Hounskull_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrapperHat_2001",
+          "page": "TrapperHat",
+          "translation": "猎人帽",
+          "translation_key": "Text_DesignData_Item_Item_TrapperHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RawhideGloves_2001",
+          "page": "RawhideGloves",
+          "translation": "生皮手套",
+          "translation_key": "Text_DesignData_Item_Item_RawhideGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherCap_2001",
+          "page": "LeatherCap",
+          "translation": "皮帽",
+          "translation_key": "Text_DesignData_Item_Item_LeatherCap_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherGloves_2001",
+          "page": "LeatherGloves",
+          "translation": "皮革手套",
+          "translation_key": "Text_DesignData_Item_Item_LeatherGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RogueCowl_2001",
+          "page": "RogueCowl",
+          "translation": "盗贼风帽",
+          "translation_key": "Text_DesignData_Item_Item_RogueCowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hatchet_2001",
+          "page": "Hatchet",
+          "translation": "短柄斧",
+          "translation_key": "Text_DesignData_Item_Item_Hatchet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LowBoots_2001",
+          "page": "LowBoots",
+          "translation": "短靴",
+          "translation_key": "Text_DesignData_Item_Item_LowBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MysticGloves_2001",
+          "page": "MysticGloves",
+          "translation": "秘法手套",
+          "translation_key": "Text_DesignData_Item_Item_MysticGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RunestoneGloves_2001",
+          "page": "RunestoneGloves",
+          "translation": "符石手套",
+          "translation_key": "Text_DesignData_Item_Item_RunestoneGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SturdyBoots_2001",
+          "page": "SturdyBoots",
+          "translation": "粗厚皮靴",
+          "translation_key": "Text_DesignData_Item_Item_SturdyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LacedTurnshoe_2001",
+          "page": "LacedTurnshoe",
+          "translation": "系带翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_LacedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedBoots_2001",
+          "page": "ButtonedBoots",
+          "translation": "纽扣长靴",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingHelm_2001",
+          "page": "VikingHelm",
+          "translation": "维京战盔",
+          "translation_key": "Text_DesignData_Item_Item_VikingHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StitchedTurnshoe_2001",
+          "page": "StitchedTurnshoe",
+          "translation": "缝合翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_StitchedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WoolenCap_2001",
+          "page": "WoolenCap",
+          "translation": "羊毛帽",
+          "translation_key": "Text_DesignData_Item_Item_WoolenCap_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FeatheredHat_2001",
+          "page": "FeatheredHat",
+          "translation": "羽毛帽",
+          "translation_key": "Text_DesignData_Item_Item_FeatheredHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Pigache_2001",
+          "page": "Pigache",
+          "translation": "翘头鞋",
+          "translation_key": "Text_DesignData_Item_Item_Pigache_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CuffedBoots_2001",
+          "page": "CuffedBoots",
+          "translation": "翻边皮靴",
+          "translation_key": "Text_DesignData_Item_Item_CuffedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Turnshoe_2001",
+          "page": "Turnshoe",
+          "translation": "翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_Turnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StrawHat_2001",
+          "page": "StrawHat",
+          "translation": "草帽",
+          "translation_key": "Text_DesignData_Item_Item_StrawHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BloodwovenGloves_2001",
+          "page": "BloodwovenGloves",
+          "translation": "血纹手套",
+          "translation_key": "Text_DesignData_Item_Item_BloodwovenGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VisoredBarbutaHelm_2001",
+          "page": "VisoredBarbutaHelm",
+          "translation": "覆面尖顶盔",
+          "translation_key": "Text_DesignData_Item_Item_VisoredBarbutaHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RegalMitre_2001",
+          "page": "RegalMitre",
+          "translation": "豪华主教冠",
+          "translation_key": "Text_DesignData_Item_Item_RegalMitre_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightfootBoots_2001",
+          "page": "LightfootBoots",
+          "translation": "轻便长靴",
+          "translation_key": "Text_DesignData_Item_Item_LightfootBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightGauntlets_2001",
+          "page": "LightGauntlets",
+          "translation": "轻型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_LightGauntlets_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Sallet_2001",
+          "page": "Sallet",
+          "translation": "轻盔",
+          "translation_key": "Text_DesingData_Item_Item_Sallet_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyGauntlet_2001",
+          "page": "HeavyGauntlet",
+          "translation": "重型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_HeavyGauntlet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyBoots_2001",
+          "page": "HeavyBoots",
+          "translation": "重型长靴",
+          "translation_key": "Text_DesignData_Item_Item_HeavyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RivetedGloves_2001",
+          "page": "RivetedGloves",
+          "translation": "铆接手套",
+          "translation_key": "Text_DesignData_Item_Item_RivetedGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spangenhelm_2001",
+          "page": "Spangenhelm",
+          "translation": "铆钉护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_Spangenhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ChapelDeFer_2001",
+          "page": "ChapelDeFer",
+          "translation": "锅盔",
+          "translation_key": "Text_DesignData_Item_Item_ChapelDeFer_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StilettoDagger_2001",
+          "page": "StilettoDagger",
+          "translation": "锥刺匕首",
+          "translation_key": "Text_DesignData_Item_Item_StilettoDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spear_2001",
+          "page": "Spear",
+          "translation": "长矛",
+          "translation_key": "Text_DesignData_Item_Item_Spear_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BoneHelm_2001",
+          "page": "BoneHelm",
+          "translation": "骨盔",
+          "translation_key": "Text_DesignData_Item_Item_BoneHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bycocket_2001",
+          "page": "Bycocket",
+          "translation": "鸟嘴帽",
+          "translation_key": "Text_DesignData_Item_Item_Bycocket_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ElkwoodCrown_2001",
+          "page": "ElkwoodCrown",
+          "translation": "鹿角木头冠",
+          "translation_key": "Text_DesignData_Item_Item_ElkwoodCrown_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ElkwoodGloves_2001",
+          "page": "ElkwoodGloves",
+          "translation": "鹿角木手套",
+          "translation_key": "Text_DesignData_Item_Item_ElkwoodGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OnyxGloves_2001",
+          "page": "OnyxGloves",
+          "translation": "黑玉手套",
+          "translation_key": "Text_DesignData_Item_Item_OnyxGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_AncientStingray_Unique",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_AncientStingray_Unique",
+      "translation": "Ancient Stingray Unique",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "WarMaul_7001",
+          "page": "WarMaul",
+          "translation": "大铁锤",
+          "translation_key": "Text_DesignData_Item_Item_WarMaul_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrystalBall_7001",
+          "page": "CrystalBall",
+          "translation": "水晶球",
+          "translation_key": "Text_DesignData_Item_Item_CrystalBall_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StilettoDagger_7001",
+          "page": "StilettoDagger",
+          "translation": "锥刺匕首",
+          "translation_key": "Text_DesignData_Item_Item_StilettoDagger_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spear_7001",
+          "page": "Spear",
+          "translation": "长矛",
+          "translation_key": "Text_DesignData_Item_Item_Spear_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "AncientStingrayEgg",
+          "page": "AncientStingrayEgg",
+          "translation": "远古刺鳐的蛋",
+          "translation_key": "Text_DesignData_Item_Item_AncientStingrayEgg",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "远古刺鳐",
+        "translation_key": "Text_DesignData_Monster_Monster_AncientStingray",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

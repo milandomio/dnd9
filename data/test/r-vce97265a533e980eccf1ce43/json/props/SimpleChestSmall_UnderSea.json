@@ -1,0 +1,718 @@
+{
+  "name": "SimpleChestSmall_UnderSea",
+  "translation": "小型橡木宝箱",
+  "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+  "coords": [
+    {
+      "x": -261.0,
+      "y": 1210.0,
+      "z": -641.0,
+      "yaw": 358.2,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_A.json",
+      "version": "(A)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 182.46606,
+      "y": 1213.0403,
+      "z": -623.5406,
+      "yaw": 16.5,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_A.json",
+      "version": "(A)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 719.46606,
+      "y": 1314.0403,
+      "z": -484.5016,
+      "yaw": 40.0,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_A.json",
+      "version": "(A)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 574.0,
+      "y": 41.993652,
+      "z": -553.2056,
+      "yaw": 105.0,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 1014.8448,
+      "y": 801.69855,
+      "z": -833.8523,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 78.46607,
+      "y": -236.95976,
+      "z": -999.9999,
+      "yaw": 140.0,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 1008.46606,
+      "y": -904.9598,
+      "z": -295.9999,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": -1241.6913,
+      "y": -642.90454,
+      "z": -352.9999,
+      "yaw": 353.9,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": -1186.9551,
+      "y": 775.6547,
+      "z": -999.9999,
+      "yaw": 0.8,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": -202.91666,
+      "y": -885.30396,
+      "z": -999.9999,
+      "yaw": 90.8,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    },
+    {
+      "x": 1155.2869,
+      "y": -1439.8856,
+      "z": -999.9999,
+      "yaw": 90.8,
+      "map": "ShipGraveyard_FloatingIsland",
+      "file": "ShipGraveyard_FloatingIsland_D.json",
+      "version": "(D)",
+      "label": "SimpleChestSmall_UnderSea"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Drop_SimpleChestSmall",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SimpleChestSmall",
+      "translation": "小型橡木宝箱",
+      "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_1001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Lantern_1001",
+          "page": "Lantern",
+          "translation": "灯笼",
+          "translation_key": "Text_DesignData_Item_Item_Lantern_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Lyre_1001",
+          "page": "Lyre",
+          "translation": "里拉琴",
+          "translation_key": "Text_DesignData_Item_Item_Lyre_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Flute_1001",
+          "page": "Flute",
+          "translation": "长笛",
+          "translation_key": "Text_DesignData_Item_Item_Flute_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Lute_1001",
+          "page": "Lute",
+          "translation": "鲁特琴",
+          "translation_key": "Text_DesignData_Item_Item_Lute_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Drum_1001",
+          "page": "Drum",
+          "translation": "鼓",
+          "translation_key": "Text_DesignData_Item_Item_Drum_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SimpleChestSmall_Gear",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SimpleChestSmall_Gear",
+      "translation": "小型橡木宝箱",
+      "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+      "sub_label": "df5.lootpool.Gear",
+      "items": [
+        {
+          "name": "RusticTunic_2001",
+          "page": "RusticTunic",
+          "translation": "乡村束腰外衣",
+          "translation_key": "Text_DesignData_Item_Item_RusticTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "AdventurerTunic_2001",
+          "page": "AdventurerTunic",
+          "translation": "冒险者外衣",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ValiantAttire_2001",
+          "page": "ValiantAttire",
+          "translation": "勇者礼服",
+          "translation_key": "Text_DesignData_Item_Item_ValiantAttire_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LavishShirt_2001",
+          "page": "LavishShirt",
+          "translation": "华丽衬衫",
+          "translation_key": "Text_DesignData_Item_Item_LavishShirt_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArcaneHood_2001",
+          "page": "ArcaneHood",
+          "translation": "奥术兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArcaneGloves_2001",
+          "page": "ArcaneGloves",
+          "translation": "奥术手套",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GlovesOfUtility_2001",
+          "page": "GlovesOfUtility",
+          "translation": "实用手套",
+          "translation_key": "Text_DesignData_Item_Item_GlovesOfUtility_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CourtlyDress_2001",
+          "page": "CourtlyDress",
+          "translation": "宫廷礼服",
+          "translation_key": "Text_DesignData_Item_Item_CourtlyDress_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LooseTrousers_2001",
+          "page": "LooseTrousers",
+          "translation": "宽松长裤",
+          "translation_key": "Text_DesignData_Item_Item_LooseTrousers_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "JesterOutfit_2001",
+          "page": "JesterOutfit",
+          "translation": "小丑外套",
+          "translation_key": "Text_DesignData_Item_Item_JesterOutfit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "JesterPoulaines_2001",
+          "page": "JesterPoulaines",
+          "translation": "小丑尖头鞋",
+          "translation_key": "Text_DesignData_Item_Item_JesterPoulaines_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "JesterPants_2001",
+          "page": "JesterPants",
+          "translation": "小丑裤子",
+          "translation_key": "Text_DesignData_Item_Item_JesterPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ClothPants_2001",
+          "page": "ClothPants",
+          "translation": "布裤",
+          "translation_key": "Text_DesignData_Item_Item_ClothPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldShoes_2001",
+          "page": "OldShoes",
+          "translation": "旧鞋",
+          "translation_key": "Text_DesignData_Item_Item_OldShoes_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ShadowHood_2001",
+          "page": "ShadowHood",
+          "translation": "暗影兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ShadowHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ShadowMask_2001",
+          "page": "ShadowMask",
+          "translation": "暗影面罩",
+          "translation_key": "Text_DesignData_Item_Item_ShadowMask_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkgroveHood_2001",
+          "page": "DarkgroveHood",
+          "translation": "暗林兜帽",
+          "translation_key": "Text_DesignData_Item_Item_DarkgroveHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistHood_2001",
+          "page": "OccultistHood",
+          "translation": "术士兜帽",
+          "translation_key": "Text_DesignData_Item_Item_OccultistHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistPants_2001",
+          "page": "OccultistPants",
+          "translation": "术士长裤",
+          "translation_key": "Text_DesignData_Item_Item_OccultistPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ForestHood_2001",
+          "page": "ForestHood",
+          "translation": "林地兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ForestHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DryadMask_2001",
+          "page": "DryadMask",
+          "translation": "树妖面具",
+          "translation_key": "Text_DesignData_Item_Item_DryadMask_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WizardShoes_2001",
+          "page": "WizardShoes",
+          "translation": "法师鞋",
+          "translation_key": "Text_DesignData_Item_Item_WizardShoes_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WandererAttire_2001",
+          "page": "WandererAttire",
+          "translation": "流浪者外衣",
+          "translation_key": "Text_DesignData_Item_Item_WandererAttire_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RangerHood_2001",
+          "page": "RangerHood",
+          "translation": "游侠兜帽",
+          "translation_key": "Text_DesignData_Item_Item_RangerHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ProwlerGloves_2001",
+          "page": "ProwlerGloves",
+          "translation": "潜行者手套",
+          "translation_key": "Text_DesignData_Item_Item_ProwlerGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrunkHose_2001",
+          "page": "TrunkHose",
+          "translation": "灯笼裤",
+          "translation_key": "Text_DesignData_Item_Item_TrunkHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RawhideGloves_2001",
+          "page": "RawhideGloves",
+          "translation": "生皮手套",
+          "translation_key": "Text_DesignData_Item_Item_RawhideGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PastoralTunic_2001",
+          "page": "PastoralTunic",
+          "translation": "田园束腰外衣",
+          "translation_key": "Text_DesignData_Item_Item_PastoralTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherGloves_2001",
+          "page": "LeatherGloves",
+          "translation": "皮革手套",
+          "translation_key": "Text_DesignData_Item_Item_LeatherGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RogueCowl_2001",
+          "page": "RogueCowl",
+          "translation": "盗贼风帽",
+          "translation_key": "Text_DesignData_Item_Item_RogueCowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LowBoots_2001",
+          "page": "LowBoots",
+          "translation": "短靴",
+          "translation_key": "Text_DesignData_Item_Item_LowBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MysticGloves_2001",
+          "page": "MysticGloves",
+          "translation": "秘法手套",
+          "translation_key": "Text_DesignData_Item_Item_MysticGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RunestoneGloves_2001",
+          "page": "RunestoneGloves",
+          "translation": "符石手套",
+          "translation_key": "Text_DesignData_Item_Item_RunestoneGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LacedTurnshoe_2001",
+          "page": "LacedTurnshoe",
+          "translation": "系带翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_LacedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Doublet_2001",
+          "page": "Doublet",
+          "translation": "紧身衣",
+          "translation_key": "Text_DesignData_Item_Item_Doublet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedLeggings_2001",
+          "page": "ButtonedLeggings",
+          "translation": "纽扣护腿",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StitchedTurnshoe_2001",
+          "page": "StitchedTurnshoe",
+          "translation": "缝合翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_StitchedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Pigache_2001",
+          "page": "Pigache",
+          "translation": "翘头鞋",
+          "translation_key": "Text_DesignData_Item_Item_Pigache_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Turnshoe_2001",
+          "page": "Turnshoe",
+          "translation": "翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_Turnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BloodwovenGloves_2001",
+          "page": "BloodwovenGloves",
+          "translation": "血纹手套",
+          "translation_key": "Text_DesignData_Item_Item_BloodwovenGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Plunderhosen_2001",
+          "page": "Plunderhosen",
+          "translation": "裂口裤",
+          "translation_key": "Text_DesignData_Item_Item_Plunderhosen_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BardicPants_2001",
+          "page": "BardicPants",
+          "translation": "诗人长裤",
+          "translation_key": "Text_DesignData_Item_Item_BardicPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GallantOutfit_2001",
+          "page": "GallantOutfit",
+          "translation": "贵族外套",
+          "translation_key": "Text_DesignData_Item_Item_GallantOutfit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightfootBoots_2001",
+          "page": "LightfootBoots",
+          "translation": "轻便长靴",
+          "translation_key": "Text_DesignData_Item_Item_LightfootBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ElkwoodGloves_2001",
+          "page": "ElkwoodGloves",
+          "translation": "鹿角木手套",
+          "translation_key": "Text_DesignData_Item_Item_ElkwoodGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OnyxGloves_2001",
+          "page": "OnyxGloves",
+          "translation": "黑玉手套",
+          "translation_key": "Text_DesignData_Item_Item_OnyxGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Trinkets",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Trinkets",
+      "translation": "小饰品",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBangle1I_1001",
+          "page": "GoldBangle1I",
+          "translation": "三宝石手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1I_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle1J_1001",
+          "page": "GoldBangle1J",
+          "translation": "叶形金手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1J_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle1C_1001",
+          "page": "GoldBangle1C",
+          "translation": "图案金手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1C_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle1D_1001",
+          "page": "GoldBangle1D",
+          "translation": "圆点金手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1D_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GemRing_1001",
+          "page": "GemRing",
+          "translation": "宝石戒指",
+          "translation_key": "Text_DesignData_Item_Item_GemRing_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GemNecklace_1001",
+          "page": "GemNecklace",
+          "translation": "宝石项链",
+          "translation_key": "Text_DesignData_Item_Item_GemNecklace_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2G_1001",
+          "page": "GoldBangle2G",
+          "translation": "微光手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2G_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle1H_1001",
+          "page": "GoldBangle1H",
+          "translation": "浅金手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1H_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PearlNecklace_1001",
+          "page": "PearlNecklace",
+          "translation": "珍珠项链",
+          "translation_key": "Text_DesignData_Item_Item_PearlNecklace_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle1B_1001",
+          "page": "GoldBangle1B",
+          "translation": "简约金手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1B_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2D_1001",
+          "page": "GoldBangle2D",
+          "translation": "细长手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2D_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle1E_1001",
+          "page": "GoldBangle1E",
+          "translation": "绿松石宝石手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1E_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_1001",
+          "page": "GoldBand",
+          "translation": "金环",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_1001",
+          "page": "MetalCup",
+          "translation": "银圣杯",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2H_1001",
+          "page": "GoldBangle2H",
+          "translation": "闪亮手镯",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2H_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCoins",
+          "page": "GoldCoins",
+          "translation": "金币",
+          "translation_key": "Text_DesignData_Item_Item_GoldCoins",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "小型橡木宝箱",
+        "translation_key": "Text_DesignData_Props_Props_SimpleChestSmall",
+        "label_type": "direct",
+        "may_be_locked": false,
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

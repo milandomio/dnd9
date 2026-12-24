@@ -1,0 +1,207 @@
+{
+  "name": "id_Monster_Cyclops",
+  "translation": "独眼巨人",
+  "translation_key": "Text_DesignData_Monster_Monster_Cyclops",
+  "coords": [
+    {
+      "x": 387.47644,
+      "y": -7.702599999999961,
+      "z": -1151.47031,
+      "yaw": 85.0,
+      "map": "CaveMaze",
+      "file": "CaveMaze_D.json",
+      "version": "(D)",
+      "label": "Cyclops",
+      "sub_group_parent": "BP_GameObjectLinker_C_1"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "consumable",
+      "kind": "consumable",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "MysticalGem",
+          "page": "MysticalGem",
+          "translation": "神秘宝石",
+          "translation_key": "Text_DesignData_Item_Item_MysticalGem",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_AshenGnollChieftain_Unique",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_AshenGnollChieftain_Unique",
+      "translation": "Ashen Gnoll Chieftain Unique",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "WarMaul_7001",
+          "page": "WarMaul",
+          "translation": "大铁锤",
+          "translation_key": "Text_DesignData_Item_Item_WarMaul_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MorningStar_7001",
+          "page": "MorningStar",
+          "translation": "晨星",
+          "translation_key": "Text_DesignData_Item_Item_MorningStar_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Cyclops",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Cyclops",
+      "translation": "独眼巨人",
+      "translation_key": "Text_DesignData_Monster_Monster_Cyclops",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "JesterPants_2001",
+          "page": "JesterPants",
+          "translation": "小丑裤子",
+          "translation_key": "Text_DesignData_Item_Item_JesterPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistPants_2001",
+          "page": "OccultistPants",
+          "translation": "术士长裤",
+          "translation_key": "Text_DesignData_Item_Item_OccultistPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Club_2001",
+          "page": "Club",
+          "translation": "棍棒",
+          "translation_key": "Text_DesignData_Item_Item_Club_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkPaddedHose_2001",
+          "page": "DarkPaddedHose",
+          "translation": "深色衬垫裤",
+          "translation_key": "Text_DesignData_Item_Item_DarkPaddedHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Plunderhosen_2001",
+          "page": "Plunderhosen",
+          "translation": "裂口裤",
+          "translation_key": "Text_DesignData_Item_Item_Plunderhosen_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BardicPants_2001",
+          "page": "BardicPants",
+          "translation": "诗人长裤",
+          "translation_key": "Text_DesignData_Item_Item_BardicPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Gems",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Gems",
+      "translation": "宝石",
+      "translation_key": "Text_Code_DCDataBlueprintLibrary_Type_Item_Misc_Gem",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Ruby_1001",
+          "page": "Ruby",
+          "translation": "红宝石",
+          "translation_key": "Text_DesignData_Item_Item_Ruby_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Emerald_1001",
+          "page": "Emerald",
+          "translation": "翡翠",
+          "translation_key": "Text_DesignData_Item_Item_Emerald_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BlueSapphire_1001",
+          "page": "BlueSapphire",
+          "translation": "蓝宝石",
+          "translation_key": "Text_DesignData_Item_Item_BlueSapphire_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Diamond_1001",
+          "page": "Diamond",
+          "translation": "钻石",
+          "translation_key": "Text_DesignData_Item_Item_Diamond_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "CyclopsClub",
+          "page": "CyclopsClub",
+          "translation": "独眼巨人之棒",
+          "translation_key": "Text_DesignData_Item_Item_CyclopsClub",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CyclopsEye",
+          "page": "CyclopsEye",
+          "translation": "独眼巨人的眼球",
+          "translation_key": "Text_DesignData_Item_Item_CyclopsEye",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CyclopsRags",
+          "page": "CyclopsRags",
+          "translation": "独眼巨人的破布",
+          "translation_key": "Text_DesignData_Item_Item_CyclopsRags",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "独眼巨人",
+        "translation_key": "Text_DesignData_Monster_Monster_Cyclops",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

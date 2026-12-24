@@ -1,0 +1,221 @@
+{
+  "name": "LittleToad_Flame",
+  "translation": "Ember Toad",
+  "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Flame",
+  "coords": [
+    {
+      "x": -1040.0,
+      "y": -250.0,
+      "z": -523.9936,
+      "yaw": 0.0,
+      "map": "Firedeep_BurningPond",
+      "file": "Firedeep_BurningPond_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame"
+    },
+    {
+      "x": 912.0,
+      "y": -337.0,
+      "z": -12.0,
+      "yaw": 0.0,
+      "map": "Firedeep_DwarvenLockWay",
+      "file": "Firedeep_DwarvenLockWay_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Explosion",
+          "name": "Blast Toad"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Flame",
+          "name": "Ember Toad"
+        }
+      ]
+    },
+    {
+      "x": 1130.0,
+      "y": -345.0,
+      "z": -150.0,
+      "yaw": 0.0,
+      "map": "Firedeep_Emberflow",
+      "file": "Firedeep_Emberflow_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame"
+    },
+    {
+      "x": 205.0,
+      "y": 70.0,
+      "z": -150.0,
+      "yaw": 0.0,
+      "map": "Firedeep_Emberflow",
+      "file": "Firedeep_Emberflow_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame"
+    },
+    {
+      "x": -845.0,
+      "y": 475.0,
+      "z": -145.0,
+      "yaw": 0.0,
+      "map": "Firedeep_Emberflow",
+      "file": "Firedeep_Emberflow_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame"
+    },
+    {
+      "x": -70.0,
+      "y": -702.0,
+      "z": -344.0,
+      "yaw": 0.0,
+      "map": "Firedeep_MoltenValley",
+      "file": "Firedeep_MoltenValley_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame"
+    },
+    {
+      "x": -327.0,
+      "y": -563.0,
+      "z": -344.0,
+      "yaw": 0.0,
+      "map": "Firedeep_MoltenValley",
+      "file": "Firedeep_MoltenValley_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame"
+    },
+    {
+      "x": 90.0,
+      "y": 315.0,
+      "z": -390.0,
+      "yaw": 0.0,
+      "map": "Firedeep_ScorchedRange",
+      "file": "Firedeep_ScorchedRange_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Flame",
+          "name": "Ember Toad"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Explosion",
+          "name": "Blast Toad"
+        }
+      ]
+    },
+    {
+      "x": 535.0,
+      "y": 512.0,
+      "z": -90.0,
+      "yaw": 0.0,
+      "map": "Firedeep_StonepillarHall",
+      "file": "Firedeep_StonepillarHall_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Explosion",
+          "name": "Blast Toad"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Flame",
+          "name": "Ember Toad"
+        }
+      ]
+    },
+    {
+      "x": -571.0,
+      "y": -870.0,
+      "z": -100.0,
+      "yaw": 0.0,
+      "map": "Firedeep_StonepillarHall",
+      "file": "Firedeep_StonepillarHall_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Flame",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Explosion",
+          "name": "Blast Toad"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Flame",
+          "name": "Ember Toad"
+        }
+      ]
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Grubs",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Grubs",
+      "translation": "Bundle Grubs",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Earthworm",
+          "page": "Earthworm",
+          "translation": "蚯蚓",
+          "translation_key": "Text_DesignData_Item_Item_Earthworm",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Maggots",
+          "page": "Maggots",
+          "translation": "蛆虫",
+          "translation_key": "Text_DesignData_Item_Item_Maggots",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Ruby_1001",
+          "page": "Ruby",
+          "translation": "红宝石",
+          "translation_key": "Text_DesignData_Item_Item_Ruby_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SearingSlime",
+          "page": "SearingSlime",
+          "translation": "灼热粘液",
+          "translation_key": "Text_DesignData_Item_Item_SearingSlime",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "FireDeep": [
+      {
+        "translation": "Ember Toad",
+        "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Flame",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

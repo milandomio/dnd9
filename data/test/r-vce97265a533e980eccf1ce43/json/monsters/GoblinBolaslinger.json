@@ -1,0 +1,325 @@
+{
+  "name": "GoblinBolaslinger",
+  "translation": "哥布林投石手",
+  "translation_key": "Text_DesignData_Monster_Monster_GoblinBolaslinger",
+  "coords": [
+    {
+      "x": 810.622,
+      "y": -680.5764,
+      "z": -510.0,
+      "yaw": 105.0,
+      "map": "CavernLake_02",
+      "file": "CavernLake_02_D.json",
+      "version": "(D)",
+      "label": "GoblinBolaslinger"
+    },
+    {
+      "x": -440.0,
+      "y": -210.0,
+      "z": 0.0001,
+      "yaw": 0.0,
+      "map": "GoblinJail_Center",
+      "file": "GoblinJail_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinBolaslinger"
+    },
+    {
+      "x": -495.0,
+      "y": 557.0,
+      "z": 111.23729,
+      "yaw": 180.0,
+      "map": "HideoutCave_Center",
+      "file": "HideoutCave_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinBolaslinger"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Pocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Pocket",
+      "translation": "Bundle Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CampfireKit_2001",
+          "page": "CampfireKit",
+          "translation": "营火工具",
+          "translation_key": "Text_DesignData_Item_Item_CampfireKit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RedApple",
+          "page": "RedApple",
+          "translation": "红苹果",
+          "translation_key": "Text_DesignData_Item_Item_RedApple",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Stolen",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Stolen",
+      "translation": "Bundle Stolen",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBangle1B_2001",
+          "page": "GoldBangle1B",
+          "translation": "简约金手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1B_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2D_2001",
+          "page": "GoldBangle2D",
+          "translation": "细长手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2D_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_GoblinBolaslinger",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_GoblinBolaslinger",
+      "translation": "哥布林投石手",
+      "translation_key": "Text_DesignData_Monster_Monster_GoblinBolaslinger",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RuggedBoots_2001",
+          "page": "RuggedBoots",
+          "translation": "加固长靴",
+          "translation_key": "Text_DesignData_Item_Item_RuggedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DashingBoots_2001",
+          "page": "DashingBoots",
+          "translation": "华丽长靴",
+          "translation_key": "Text_DesignData_Item_Item_DashingBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LooseTrousers_2001",
+          "page": "LooseTrousers",
+          "translation": "宽松长裤",
+          "translation_key": "Text_DesignData_Item_Item_LooseTrousers_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ClothPants_2001",
+          "page": "ClothPants",
+          "translation": "布裤",
+          "translation_key": "Text_DesignData_Item_Item_ClothPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkleafBoots_2001",
+          "page": "DarkleafBoots",
+          "translation": "暗叶靴子",
+          "translation_key": "Text_DesignData_Item_Item_DarkleafBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ForestBoots_2001",
+          "page": "ForestBoots",
+          "translation": "林地靴子",
+          "translation_key": "Text_DesignData_Item_Item_ForestBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrunkHose_2001",
+          "page": "TrunkHose",
+          "translation": "灯笼裤",
+          "translation_key": "Text_DesignData_Item_Item_TrunkHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedLeggings_2001",
+          "page": "ButtonedLeggings",
+          "translation": "纽扣护腿",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StitchedTurnshoe_2001",
+          "page": "StitchedTurnshoe",
+          "translation": "缝合翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_StitchedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Pigache_2001",
+          "page": "Pigache",
+          "translation": "翘头鞋",
+          "translation_key": "Text_DesignData_Item_Item_Pigache_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightfootBoots_2001",
+          "page": "LightfootBoots",
+          "translation": "轻便长靴",
+          "translation_key": "Text_DesignData_Item_Item_LightfootBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_GoblinBolaslinger_Spoils_Kept",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_GoblinBolaslinger_Spoils_Kept",
+      "translation": "Goblin Bolaslinger Spoils Kept",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Sling_1001",
+          "page": "Sling",
+          "translation": "投石索",
+          "translation_key": "Text_DesignData_Item_Item_Sling_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HuntingTrap_1001",
+          "page": "HuntingTrap",
+          "translation": "捕兽夹",
+          "translation_key": "Text_DesignData_Item_Item_HuntingTrap_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bolas_1001",
+          "page": "Bolas",
+          "translation": "绊石索",
+          "translation_key": "Text_DesignData_Item_Item_Bolas_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "SlingStone_2001",
+          "page": "SlingStone",
+          "translation": "投石弹",
+          "translation_key": "Text_DesignData_Item_Item_SlingStone_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MoldyBread",
+          "page": "MoldyBread",
+          "translation": "发霉的面包",
+          "translation_key": "Text_DesignData_Item_Item_MoldyBread",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoblinEars",
+          "page": "GoblinEars",
+          "translation": "哥布林耳朵",
+          "translation_key": "Text_DesignData_Item_Item_GoblinEars",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "哥布林投石手",
+        "translation_key": "Text_DesignData_Monster_Monster_GoblinBolaslinger",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

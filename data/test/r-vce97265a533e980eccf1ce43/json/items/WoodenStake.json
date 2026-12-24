@@ -1,0 +1,45 @@
+{
+  "name": "WoodenStake",
+  "translation": "木桩",
+  "translation_key": "Text_DesignData_Item_Item_WoodenStake",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [],
+  "coords": [
+    {
+      "x": -1812.4927,
+      "y": 1423.6597,
+      "z": 353.00162,
+      "yaw": 132.2,
+      "map": "ShipGraveyard_FloatingVillage",
+      "file": "ShipGraveyard_FloatingVillage_D.json",
+      "version": "(D)",
+      "label": "WoodenStake"
+    },
+    {
+      "x": -5.628643,
+      "y": 586.4594,
+      "z": -2003.3853,
+      "yaw": 30.7,
+      "map": "ShipGraveyard_SpawningPool",
+      "file": "ShipGraveyard_SpawningPool_D.json",
+      "version": "(D)",
+      "label": "WoodenStake"
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "木桩",
+        "translation_key": "Text_DesignData_Item_Item_WoodenStake",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

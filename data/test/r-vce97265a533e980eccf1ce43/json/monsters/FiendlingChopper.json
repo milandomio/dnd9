@@ -1,0 +1,421 @@
+{
+  "name": "FiendlingChopper",
+  "translation": "劣魔斩切者",
+  "translation_key": "Text_DesignData_Monster_Monster_FiendlingChopper",
+  "coords": [
+    {
+      "x": 162.0,
+      "y": 274.0,
+      "z": -400.0,
+      "yaw": 90.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": -183.0,
+      "y": -245.0,
+      "z": -400.0,
+      "yaw": 270.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": 962.72076,
+      "y": 501.93903,
+      "z": 0.0,
+      "yaw": 45.0,
+      "map": "InfernoCastleConner",
+      "file": "InfernoCastleConner_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": -662.0531,
+      "y": 988.6591,
+      "z": 510.0,
+      "yaw": 265.0,
+      "map": "InfernoCastleConner",
+      "file": "InfernoCastleConner_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": -257.0,
+      "y": -278.0,
+      "z": -449.9999,
+      "yaw": 0.0,
+      "map": "InfernoColumns",
+      "file": "InfernoColumns_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper",
+      "sub_group_parent": "BP_GameObjectLinker_C_1"
+    },
+    {
+      "x": 610.0,
+      "y": 1230.0,
+      "z": 500.0,
+      "yaw": 180.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": -669.0,
+      "y": -122.0,
+      "z": 200.0,
+      "yaw": 180.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": -1275.0,
+      "y": -5.0,
+      "z": -5.0,
+      "yaw": 40.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 895.0,
+      "y": -1240.0,
+      "z": 9.999999999998899e-05,
+      "yaw": 180.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 150.0,
+      "y": -100.0,
+      "z": -350.0,
+      "yaw": 315.0,
+      "map": "Inferno_Batroost",
+      "file": "Inferno_Batroost_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper",
+      "sub_group_parent": "BP_GameObjectLinker_C_1"
+    },
+    {
+      "x": -715.0,
+      "y": -1255.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": 1360.0,
+      "y": -5.000001,
+      "z": 300.0,
+      "yaw": 180.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": -1330.0,
+      "y": -740.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper"
+    },
+    {
+      "x": 355.85785,
+      "y": -151.00504999999998,
+      "z": 300.0,
+      "yaw": 225.0,
+      "map": "Inferno_DeathPlatforms",
+      "file": "Inferno_DeathPlatforms_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper",
+      "sub_group_parent": "BP_GameObjectLinker_C_1"
+    },
+    {
+      "x": -100.0,
+      "y": -10.0,
+      "z": 80.0,
+      "yaw": 175.0,
+      "map": "Inferno_Painfulsteps",
+      "file": "Inferno_Painfulsteps_D.json",
+      "version": "(D)",
+      "label": "FiendlingChopper",
+      "sub_group_parent": "BP_GameObjectLinker_C_2"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Ritual",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Ritual",
+      "translation": "Bundle Ritual",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CeremonialDagger_2001",
+          "page": "CeremonialDagger",
+          "translation": "仪式匕首（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BlackRose_2001",
+          "page": "BlackRose",
+          "translation": "黑玫瑰",
+          "translation_key": "Text_DesignData_Item_Item_BlackRose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SpentCandle",
+          "page": "SpentCandle",
+          "translation": "燃尽的蜡烛",
+          "translation_key": "Text_DesignData_Item_Item_SpentCandle",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_ThrallLoad",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_ThrallLoad",
+      "translation": "Bundle Thrall Load",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Charcoal",
+          "page": "Charcoal",
+          "translation": "木炭",
+          "translation_key": "Text_DesignData_Item_Item_Charcoal",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Coal",
+          "page": "Coal",
+          "translation": "煤炭",
+          "translation_key": "Text_DesignData_Item_Item_Coal",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Brimstone",
+          "page": "Brimstone",
+          "translation": "硫磺",
+          "translation_key": "Text_DesignData_Item_Item_Brimstone",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Shackles",
+          "page": "Shackles",
+          "translation": "镣铐",
+          "translation_key": "Text_DesignData_Item_Item_Shackles",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_FiendlingChopper",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_FiendlingChopper",
+      "translation": "劣魔斩切者",
+      "translation_key": "Text_DesignData_Monster_Monster_FiendlingChopper",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "AdventurerBoots_2001",
+          "page": "AdventurerBoots",
+          "translation": "冒险者长靴",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RuggedBoots_2001",
+          "page": "RuggedBoots",
+          "translation": "加固长靴",
+          "translation_key": "Text_DesignData_Item_Item_RuggedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DashingBoots_2001",
+          "page": "DashingBoots",
+          "translation": "华丽长靴",
+          "translation_key": "Text_DesignData_Item_Item_DashingBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherLeggings_2001",
+          "page": "LeatherLeggings",
+          "translation": "皮革护腿",
+          "translation_key": "Text_DesignData_Item_Item_LeatherLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hatchet_2001",
+          "page": "Hatchet",
+          "translation": "短柄斧",
+          "translation_key": "Text_DesignData_Item_Item_Hatchet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LowBoots_2001",
+          "page": "LowBoots",
+          "translation": "短靴",
+          "translation_key": "Text_DesignData_Item_Item_LowBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SturdyBoots_2001",
+          "page": "SturdyBoots",
+          "translation": "粗厚皮靴",
+          "translation_key": "Text_DesignData_Item_Item_SturdyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LacedTurnshoe_2001",
+          "page": "LacedTurnshoe",
+          "translation": "系带翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_LacedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedBoots_2001",
+          "page": "ButtonedBoots",
+          "translation": "纽扣长靴",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StitchedTurnshoe_2001",
+          "page": "StitchedTurnshoe",
+          "translation": "缝合翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_StitchedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CuffedBoots_2001",
+          "page": "CuffedBoots",
+          "translation": "翻边皮靴",
+          "translation_key": "Text_DesignData_Item_Item_CuffedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Turnshoe_2001",
+          "page": "Turnshoe",
+          "translation": "翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_Turnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PaddedLeggings_2001",
+          "page": "PaddedLeggings",
+          "translation": "衬垫护腿",
+          "translation_key": "Text_DesignData_Item_Item_PaddedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightfootBoots_2001",
+          "page": "LightfootBoots",
+          "translation": "轻便长靴",
+          "translation_key": "Text_DesignData_Item_Item_LightfootBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HorsemansAxe_2001",
+          "page": "HorsemansAxe",
+          "translation": "骑士斧",
+          "translation_key": "Text_DesignData_Item_Item_HorsemansAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "SmallFiendlingHorn",
+          "page": "SmallFiendlingHorn",
+          "translation": "小型劣魔角",
+          "translation_key": "Text_DesignData_Item_Item_SmallFiendlingHorn",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrandoftheSubservient",
+          "page": "BrandoftheSubservient",
+          "translation": "屈从烙印",
+          "translation_key": "Text_DesignData_Item_Item_BrandoftheSubservient",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DemonBlood",
+          "page": "DemonBlood",
+          "translation": "恶魔之血",
+          "translation_key": "Text_DesignData_Item_Item_DemonBlood",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "劣魔斩切者",
+        "translation_key": "Text_DesignData_Monster_Monster_FiendlingChopper",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

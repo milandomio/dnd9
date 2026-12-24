@@ -1,0 +1,790 @@
+{
+  "name": "SkeletonCrossbowman",
+  "translation": "骷髅弩手",
+  "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+  "coords": [
+    {
+      "x": -548.0,
+      "y": 574.0,
+      "z": -400.0,
+      "yaw": 90.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "sub_group_parent": "BP_GameObjectLinker_C_5"
+    },
+    {
+      "x": 572.0,
+      "y": -586.0,
+      "z": -400.0,
+      "yaw": 90.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        }
+      ]
+    },
+    {
+      "x": 327.0,
+      "y": 1120.000006,
+      "z": 0.0001,
+      "yaw": 180.0,
+      "map": "Crypt_AltarRoomAB",
+      "file": "Crypt_AltarRoomAB_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        }
+      ]
+    },
+    {
+      "x": -100.0,
+      "y": 490.0,
+      "z": -1600.0,
+      "yaw": 270.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": 485.0,
+      "y": 105.00001,
+      "z": -1600.0,
+      "yaw": 180.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": -485.0,
+      "y": -50.00003000000001,
+      "z": -1600.0,
+      "yaw": 0.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": -94.99998,
+      "y": -490.0,
+      "z": -1600.0,
+      "yaw": 90.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": 495.0,
+      "y": 100.00002,
+      "z": -1600.0,
+      "yaw": 180.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_11",
+      "sub_pool_size": 7,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": -1400.9872,
+      "y": -698.094,
+      "z": 600.0002,
+      "yaw": 0.0,
+      "map": "Crypt_GreatWalkway",
+      "file": "Crypt_GreatWalkway_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman"
+    },
+    {
+      "x": 790.0,
+      "y": 1435.0,
+      "z": 600.0002,
+      "yaw": 270.0,
+      "map": "Crypt_GreatWalkway",
+      "file": "Crypt_GreatWalkway_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman"
+    },
+    {
+      "x": -556.28156,
+      "y": -497.00272,
+      "z": 590.0005,
+      "yaw": 90.0,
+      "map": "Crypt_Ramparts",
+      "file": "Crypt_Ramparts_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman"
+    },
+    {
+      "x": 1260.0,
+      "y": -1275.0,
+      "z": -500.0,
+      "yaw": 0.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman"
+    },
+    {
+      "x": -450.0,
+      "y": 0.0,
+      "z": 550.0,
+      "yaw": 0.0,
+      "map": "Inferno_Painfulsteps",
+      "file": "Inferno_Painfulsteps_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman"
+    },
+    {
+      "x": 450.0,
+      "y": 0.0,
+      "z": 550.0,
+      "yaw": 180.0,
+      "map": "Inferno_Painfulsteps",
+      "file": "Inferno_Painfulsteps_D.json",
+      "version": "(D)",
+      "label": "SkeletonCrossbowman"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_GraveGoods",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_GraveGoods",
+      "translation": "Bundle Grave Goods",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CeremonialDagger_2001",
+          "page": "CeremonialDagger",
+          "translation": "仪式匕首（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GemRing_2001",
+          "page": "GemRing",
+          "translation": "宝石戒指（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GemRing_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCandleHolder_2001",
+          "page": "GoldCandleHolder",
+          "translation": "金烛台（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldCandleHolder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_RustedKit",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_RustedKit",
+      "translation": "Bundle Rusted Kit",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IronPowder_2001",
+          "page": "IronPowder",
+          "translation": "铁粉",
+          "translation_key": "Text_DesignData_Item_Item_IronPowder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmorScrap",
+          "page": "ArmorScrap",
+          "translation": "盔甲碎片",
+          "translation_key": "Text_DesignData_Item_Item_ArmorScrap",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BronzeScale",
+          "page": "BronzeScale",
+          "translation": "青铜天秤",
+          "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SkeletonCrossbowman",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SkeletonCrossbowman",
+      "translation": "骷髅弩手",
+      "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Crossbow_2001",
+          "page": "Crossbow",
+          "translation": "十字弩",
+          "translation_key": "Text_DesignData_Item_Item_Crossbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HandCrossbow_2001",
+          "page": "HandCrossbow",
+          "translation": "手弩",
+          "translation_key": "Text_DesignData_Item_Item_HandCrossbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ProwlerGloves_2001",
+          "page": "ProwlerGloves",
+          "translation": "潜行者手套",
+          "translation_key": "Text_DesignData_Item_Item_ProwlerGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherCap_2001",
+          "page": "LeatherCap",
+          "translation": "皮帽",
+          "translation_key": "Text_DesignData_Item_Item_LeatherCap_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RunestoneGloves_2001",
+          "page": "RunestoneGloves",
+          "translation": "符石手套",
+          "translation_key": "Text_DesignData_Item_Item_RunestoneGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WindlassCrossbow_2001",
+          "page": "WindlassCrossbow",
+          "translation": "绞盘弩",
+          "translation_key": "Text_DesignData_Item_Item_WindlassCrossbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BloodwovenGloves_2001",
+          "page": "BloodwovenGloves",
+          "translation": "血纹手套",
+          "translation_key": "Text_DesignData_Item_Item_BloodwovenGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OnyxGloves_2001",
+          "page": "OnyxGloves",
+          "translation": "黑玉手套",
+          "translation_key": "Text_DesignData_Item_Item_OnyxGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "translation": "Broken Skull Intact Skull",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IntactSkull",
+          "page": "IntactSkull",
+          "translation": "完整头骨",
+          "translation_key": "Text_DesignData_Item_Item_IntactSkull",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenSkull",
+          "page": "BrokenSkull",
+          "translation": "破碎的头骨",
+          "translation_key": "Text_DesignData_Item_Item_BrokenSkull",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Bolt_2001",
+          "page": "Bolt",
+          "translation": "弩矢",
+          "translation_key": "Text_DesignData_Item_Item_Bolt_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bowstring",
+          "page": "Bowstring",
+          "translation": "弓弦",
+          "translation_key": "Text_DesignData_Item_Item_Bowstring",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CursedWater",
+          "page": "CursedWater",
+          "translation": "邪水",
+          "translation_key": "Text_DesignData_Item_Item_CursedWater",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldenTeeth",
+          "page": "GoldenTeeth",
+          "translation": "金牙",
+          "translation_key": "Text_DesignData_Item_Item_GoldenTeeth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "骷髅弩手",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "Crypt": [
+      {
+        "translation": "骷髅弩手",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

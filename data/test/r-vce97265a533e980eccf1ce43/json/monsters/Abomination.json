@@ -1,0 +1,333 @@
+{
+  "name": "Abomination",
+  "translation": "憎恶",
+  "translation_key": "Text_DesignData_Monster_Monster_Abomination",
+  "coords": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 150.0,
+      "yaw": 0.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "Abomination",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Abomination",
+          "name": "憎恶"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cerberus",
+          "name": "地狱三头犬"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_HellHunter",
+          "name": "地狱猎手"
+        }
+      ],
+      "point_pool_size": 2,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Abomination",
+          "name": "憎恶"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cerberus",
+          "name": "地狱三头犬"
+        }
+      ]
+    },
+    {
+      "x": 960.0,
+      "y": 30.0,
+      "z": -200.0,
+      "yaw": 175.0,
+      "map": "Inferno_LavaStairway",
+      "file": "Inferno_LavaStairway_D.json",
+      "version": "(D)",
+      "label": "Abomination"
+    },
+    {
+      "x": 0.0,
+      "y": -850.0,
+      "z": 850.0001,
+      "yaw": 90.0,
+      "map": "Inferno_Painfulsteps",
+      "file": "Inferno_Painfulsteps_D.json",
+      "version": "(D)",
+      "label": "Abomination",
+      "sub_group_parent": "BP_GameObjectLinker_C_0"
+    },
+    {
+      "x": -670.0,
+      "y": -50.0,
+      "z": 400.0,
+      "yaw": 0.0,
+      "map": "ThroneRoom_02",
+      "file": "ThroneRoom_02_D.json",
+      "version": "(D)",
+      "label": "Abomination"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Carrion",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Carrion",
+      "translation": "Bundle Carrion",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "InfectedFlesh",
+          "page": "InfectedFlesh",
+          "translation": "染疫血肉",
+          "translation_key": "Text_DesignData_Item_Item_InfectedFlesh",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_SwallowedTreasure",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_SwallowedTreasure",
+      "translation": "Bundle Swallowed Treasure",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBangle2D_2001",
+          "page": "GoldBangle2D",
+          "translation": "细长手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2D_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Abomination",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Abomination",
+      "translation": "憎恶",
+      "translation_key": "Text_DesignData_Monster_Monster_Abomination",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "NormanNasalHelm_2001",
+          "page": "NormanNasalHelm",
+          "translation": "北境护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_NormanNasalHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrusaderArmor_2001",
+          "page": "CrusaderArmor",
+          "translation": "十字军铠甲",
+          "translation_key": "Text_DesignData_Item_Item_CrusaderArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TemplarArmor_2001",
+          "page": "TemplarArmor",
+          "translation": "圣殿铠甲",
+          "translation_key": "Text_DesignData_Item_Item_TemplarArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "KettleHat_2001",
+          "page": "KettleHat",
+          "translation": "壶盔",
+          "translation_key": "Text_DesignData_Item_Item_KettleHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BattleAxe_2001",
+          "page": "BattleAxe",
+          "translation": "战斗斧",
+          "translation_key": "Text_DesignData_Item_Item_BattleAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeaterShield_2001",
+          "page": "HeaterShield",
+          "translation": "斗盾",
+          "translation_key": "Text_DesignData_Item_Item_HeaterShield_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightGauntlets_2001",
+          "page": "LightGauntlets",
+          "translation": "轻型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_LightGauntlets_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyGauntlet_2001",
+          "page": "HeavyGauntlet",
+          "translation": "重型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_HeavyGauntlet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spangenhelm_2001",
+          "page": "Spangenhelm",
+          "translation": "铆钉护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_Spangenhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ChapelDeFer_2001",
+          "page": "ChapelDeFer",
+          "translation": "锅盔",
+          "translation_key": "Text_DesignData_Item_Item_ChapelDeFer_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Halberd_2001",
+          "page": "Halberd",
+          "translation": "长戟",
+          "translation_key": "Text_DesignData_Item_Item_Halberd_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkPlateArmor_2001",
+          "page": "DarkPlateArmor",
+          "translation": "黑暗板甲",
+          "translation_key": "Text_DesignData_Item_Item_DarkPlateArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "GiantHorn",
+          "page": "GiantHorn",
+          "translation": "巨角",
+          "translation_key": "Text_DesignData_Item_Item_GiantHorn",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SmellyVomit",
+          "page": "SmellyVomit",
+          "translation": "恶臭的呕吐物",
+          "translation_key": "Text_DesignData_Item_Item_SmellyVomit",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DemonBlood",
+          "page": "DemonBlood",
+          "translation": "恶魔之血",
+          "translation_key": "Text_DesignData_Item_Item_DemonBlood",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MysteriousPotion",
+          "page": "MysteriousPotion",
+          "translation": "神秘药水",
+          "translation_key": "Text_DesignData_Item_Item_MysteriousPotion",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "RottenLump",
+          "page": "RottenLump",
+          "translation": "腐烂肉块",
+          "translation_key": "Text_DesignData_Item_Item_RottenLump",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "憎恶",
+        "translation_key": "Text_DesignData_Monster_Monster_Abomination",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

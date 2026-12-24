@@ -1,0 +1,173 @@
+{
+  "name": "LittleToad_Poison",
+  "translation": "Venom Toad",
+  "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Poison",
+  "coords": [
+    {
+      "x": 400.0,
+      "y": 200.0,
+      "z": -450.0,
+      "yaw": 0.0,
+      "map": "CaveMaze",
+      "file": "CaveMaze_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": 550.0,
+      "y": -300.0,
+      "z": -150.0,
+      "yaw": 95.0,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": -550.0,
+      "y": -350.0,
+      "z": -150.0,
+      "yaw": 90.0,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -219.68593,
+      "yaw": 0.0,
+      "map": "Cave_PitHall",
+      "file": "Cave_PitHall_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": 150.0,
+      "y": 1250.0,
+      "z": -350.0,
+      "yaw": 0.0,
+      "map": "Cave_Valley",
+      "file": "Cave_Valley_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": -300.0,
+      "y": -550.0,
+      "z": -350.0,
+      "yaw": 0.0,
+      "map": "Cave_Valley",
+      "file": "Cave_Valley_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": -650.0,
+      "y": -50.0,
+      "z": -344.54056,
+      "yaw": 0.0,
+      "map": "Cave_Valley_02",
+      "file": "Cave_Valley_02_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": 800.0,
+      "y": 1150.0,
+      "z": -350.0,
+      "yaw": 0.0,
+      "map": "Cave_Valley_02",
+      "file": "Cave_Valley_02_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": -150.0,
+      "y": 50.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "CavernLake_02",
+      "file": "CavernLake_02_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    },
+    {
+      "x": -900.0,
+      "y": 600.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "CavernLake_02",
+      "file": "CavernLake_02_D.json",
+      "version": "(D)",
+      "label": "LittleToad_Poison"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Grubs",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Grubs",
+      "translation": "Bundle Grubs",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Earthworm",
+          "page": "Earthworm",
+          "translation": "蚯蚓",
+          "translation_key": "Text_DesignData_Item_Item_Earthworm",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Maggots",
+          "page": "Maggots",
+          "translation": "蛆虫",
+          "translation_key": "Text_DesignData_Item_Item_Maggots",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "PoisonVial_3001",
+          "page": "PoisonVial",
+          "translation": "毒药瓶",
+          "translation_key": "Text_DesignData_Item_Item_PoisonVial_3001",
+          "suffix": "3001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Emerald_1001",
+          "page": "Emerald",
+          "translation": "翡翠",
+          "translation_key": "Text_DesignData_Item_Item_Emerald_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "Venom Toad",
+        "translation_key": "Text_DesignData_Monster_Monster_LittleToad_Poison",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

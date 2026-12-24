@@ -1,0 +1,314 @@
+{
+  "name": "Arrow",
+  "translation": "箭",
+  "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [
+    "Bookshelf",
+    "CentaurDemon",
+    "Coffin_02",
+    "Coffin_05",
+    "FrostSkeletonArcher",
+    "GoblinArcher",
+    "Ground",
+    "IceKoboldArcher",
+    "Pot01",
+    "Pot01_UnderSea",
+    "Pot02",
+    "Pot02_UnderSea",
+    "Pot03",
+    "Pot03_UnderSea",
+    "Pot04",
+    "Pot04_UnderSea",
+    "SkeletonArcher",
+    "SkeletonArcher_Summoned",
+    "Slime",
+    "Slime_Unique",
+    "SpiderPot",
+    "SpiderPot_Elite",
+    "SpiderPot_Nightmare",
+    "WoodenCrateMedium01",
+    "WoodenCrateMedium_UnderSea",
+    "WoodenCrateSmall",
+    "WoodenCrateSmall_UnderSea",
+    "WoodenCrate_Firedeep_01",
+    "WoodenCrate_Firedeep_02"
+  ],
+  "coords": [
+    {
+      "x": 532.0821,
+      "y": -779.94086,
+      "z": -739.96985,
+      "yaw": 170.0,
+      "map": "CaveTown",
+      "file": "CaveTown_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": 532.0821,
+      "y": -779.94086,
+      "z": -739.96985,
+      "yaw": 170.0,
+      "map": "CaveTown_02",
+      "file": "CaveTown_02_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": -83.19504,
+      "y": -48.96660000000003,
+      "z": 139.00008999999997,
+      "yaw": 107.2,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_GameSpawnerGroup_C_11"
+    },
+    {
+      "x": 122.0,
+      "y": 550.0,
+      "z": -99.99991,
+      "yaw": 180.0,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": -126.0,
+      "y": 482.0,
+      "z": -60.666565,
+      "yaw": 90.0,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": 532.0821,
+      "y": -779.94086,
+      "z": -582.32764,
+      "yaw": 170.0,
+      "map": "Cave_AntsNest",
+      "file": "Cave_AntsNest_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": 220.49133,
+      "y": -64.02691300000001,
+      "z": 107.77216,
+      "yaw": 94.6,
+      "map": "Cave_BanditCamp_Center",
+      "file": "Cave_BanditCamp_Center_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_GameSpawnerGroup_C_11",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.Potion",
+          "name": "药水"
+        },
+        {
+          "translation_key": "Text_Code_DCDataBlueprintLibrary_Type_Item_Category_Weapon",
+          "name": "武器"
+        }
+      ]
+    },
+    {
+      "x": 209.00065999999998,
+      "y": -73.668728,
+      "z": 137.77216,
+      "yaw": 107.2,
+      "map": "Cave_BanditCamp_Center",
+      "file": "Cave_BanditCamp_Center_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_GameSpawnerGroup_C_11",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.Potion",
+          "name": "药水"
+        },
+        {
+          "translation_key": "Text_Code_DCDataBlueprintLibrary_Type_Item_Category_Weapon",
+          "name": "武器"
+        }
+      ]
+    },
+    {
+      "x": 122.0,
+      "y": 550.0,
+      "z": 103.0,
+      "yaw": 360.0,
+      "map": "Cave_BanditCamp_Center",
+      "file": "Cave_BanditCamp_Center_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": 116.0,
+      "y": 560.0,
+      "z": 103.0,
+      "yaw": 90.0,
+      "map": "Cave_BanditCamp_Center",
+      "file": "Cave_BanditCamp_Center_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": 859.6783,
+      "y": -345.04327,
+      "z": 107.098465,
+      "yaw": 206.2,
+      "map": "Cemetery_02",
+      "file": "Cemetery_02_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": 914.87134,
+      "y": -382.25656,
+      "z": 67.69143,
+      "yaw": 243.2,
+      "map": "Cemetery_02",
+      "file": "Cemetery_02_D.json",
+      "version": "(D)",
+      "label": "Arrow"
+    },
+    {
+      "x": -1349.8397455,
+      "y": 1186.0,
+      "z": 92.401924,
+      "yaw": 0.0,
+      "map": "GoblinCaveCorner_01",
+      "file": "GoblinCaveCorner_01_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_Code_DCDataBlueprintLibrary_Type_Item_Category_Weapon",
+          "name": "武器"
+        },
+        {
+          "translation_key": "df5.hardcoded.Ground",
+          "name": "地面"
+        }
+      ]
+    },
+    {
+      "x": -1959.988402,
+      "y": -1017.24153,
+      "z": 56.111519,
+      "yaw": 94.6,
+      "map": "IceCave_Hive_03",
+      "file": "IceCave_Hive_03_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_GameSpawnerGroup_C_11",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.Potion",
+          "name": "药水"
+        },
+        {
+          "translation_key": "Text_Code_DCDataBlueprintLibrary_Type_Item_Category_Weapon",
+          "name": "武器"
+        }
+      ]
+    },
+    {
+      "x": -2763.412106083105,
+      "y": -1217.7338841864082,
+      "z": 54.737758,
+      "yaw": 25.0,
+      "map": "IceCave_Hive_03",
+      "file": "IceCave_Hive_03_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_GameSpawnerGroup_C_0",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "",
+          "name": "Bandage"
+        },
+        {
+          "translation_key": "df5.hardcoded.Ground",
+          "name": "地面"
+        }
+      ]
+    },
+    {
+      "x": -1916.1364,
+      "y": -1088.34037,
+      "z": 55.8523498,
+      "yaw": 0.0,
+      "map": "IceCave_Hive_03",
+      "file": "IceCave_Hive_03_D.json",
+      "version": "(D)",
+      "label": "Arrow",
+      "group_parent": "BP_GameSpawnerGroup_C_11",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.Potion",
+          "name": "药水"
+        },
+        {
+          "translation_key": "Text_Code_DCDataBlueprintLibrary_Type_Item_Category_Weapon",
+          "name": "武器"
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "IceCavern": [
+      {
+        "translation": "箭",
+        "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "GoblinCave": [
+      {
+        "translation": "箭",
+        "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "Crypt": [
+      {
+        "translation": "箭",
+        "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

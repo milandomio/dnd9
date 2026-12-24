@@ -1,0 +1,33 @@
+{
+  "name": "FrostWyvernEgg",
+  "translation": "冰霜飞龙蛋",
+  "translation_key": "Text_DesignData_Item_Item_FrostWyvernEgg",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [
+    "FrostWyvern"
+  ],
+  "coords": [
+    {
+      "x": -1789.30118,
+      "y": 1505.0,
+      "z": 851.31534,
+      "yaw": 0.0,
+      "map": "IceAbyss_WyvernLair",
+      "file": "IceAbyss_WyvernLair_D.json",
+      "version": "(D)",
+      "label": "FrostWyvernEgg",
+      "sub_group_parent": "BP_GameObjectLinker_C_1"
+    }
+  ],
+  "group_drop_info": {
+    "IceAbyss": [
+      {
+        "translation": "冰霜飞龙",
+        "translation_key": "Text_DesignData_Monster_Monster_FrostWyvern",
+        "spawn_rate": 100.0,
+        "drop_rates": {}
+      }
+    ]
+  }
+}

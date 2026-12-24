@@ -1,0 +1,335 @@
+{
+  "name": "SeaWalker",
+  "translation": "深海行尸",
+  "translation_key": "Text_DesignData_Monster_Monster_SeaWalker",
+  "coords": [
+    {
+      "x": -2395.0,
+      "y": 1410.0,
+      "z": 530.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "SeaWalker"
+    },
+    {
+      "x": -4145.0,
+      "y": 4025.0,
+      "z": 525.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "SeaWalker"
+    },
+    {
+      "x": -445.0,
+      "y": 1990.0,
+      "z": 200.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "SeaWalker"
+    },
+    {
+      "x": -1785.0,
+      "y": 3995.0,
+      "z": 295.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "SeaWalker"
+    },
+    {
+      "x": -1380.0,
+      "y": 370.0,
+      "z": 100.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "SeaWalker"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_ShipGear",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_ShipGear",
+      "translation": "Bundle Ship Gear",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "BrokenTelescopeHead",
+          "page": "BrokenTelescopeHead",
+          "translation": "坏掉的望远镜",
+          "translation_key": "Text_DesignData_Item_Item_BrokenTelescopeHead",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "OldRope",
+          "page": "OldRope",
+          "translation": "旧绳索",
+          "translation_key": "Text_DesignData_Item_Item_OldRope",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Tar",
+          "page": "Tar",
+          "translation": "焦油",
+          "translation_key": "Text_DesignData_Item_Item_Tar",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TornSail",
+          "page": "TornSail",
+          "translation": "破损船帆",
+          "translation_key": "Text_DesignData_Item_Item_TornSail",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Shackles",
+          "page": "Shackles",
+          "translation": "镣铐",
+          "translation_key": "Text_DesignData_Item_Item_Shackles",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Sunken",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Sunken",
+      "translation": "Bundle Sunken",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenTelescopeHead",
+          "page": "BrokenTelescopeHead",
+          "translation": "坏掉的望远镜",
+          "translation_key": "Text_DesignData_Item_Item_BrokenTelescopeHead",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "OldNauticalChartFragment",
+          "page": "OldNauticalChartFragment",
+          "translation": "旧航海图残页",
+          "translation_key": "Text_DesignData_Item_Item_OldNauticalChartFragment",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SeaWalker",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SeaWalker",
+      "translation": "深海行尸",
+      "translation_key": "Text_DesignData_Monster_Monster_SeaWalker",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "AdventurerBoots_2001",
+          "page": "AdventurerBoots",
+          "translation": "冒险者长靴",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LavishShirt_2001",
+          "page": "LavishShirt",
+          "translation": "华丽衬衫",
+          "translation_key": "Text_DesignData_Item_Item_LavishShirt_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Cutlass_2001",
+          "page": "Cutlass",
+          "translation": "海盗弯刀",
+          "translation_key": "Text_DesignData_Item_Item_Cutlass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LowBoots_2001",
+          "page": "LowBoots",
+          "translation": "短靴",
+          "translation_key": "Text_DesignData_Item_Item_LowBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SturdyBoots_2001",
+          "page": "SturdyBoots",
+          "translation": "粗厚皮靴",
+          "translation_key": "Text_DesignData_Item_Item_SturdyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LacedTurnshoe_2001",
+          "page": "LacedTurnshoe",
+          "translation": "系带翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_LacedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Poupoint_2001",
+          "page": "Poupoint",
+          "translation": "紧身棉外套",
+          "translation_key": "Text_DesignData_Item_Item_Poupoint_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedBoots_2001",
+          "page": "ButtonedBoots",
+          "translation": "纽扣长靴",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CuffedBoots_2001",
+          "page": "CuffedBoots",
+          "translation": "翻边皮靴",
+          "translation_key": "Text_DesignData_Item_Item_CuffedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Turnshoe_2001",
+          "page": "Turnshoe",
+          "translation": "翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_Turnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RegalGambeson_2001",
+          "page": "RegalGambeson",
+          "translation": "豪华棉甲",
+          "translation_key": "Text_DesignData_Item_Item_RegalGambeson_0001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightAketon_2001",
+          "page": "LightAketon",
+          "translation": "轻型布面甲",
+          "translation_key": "Text_DesignData_Item_Item_LightAketon_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyGambeson_2001",
+          "page": "HeavyGambeson",
+          "translation": "重型棉甲",
+          "translation_key": "Text_DesignData_Item_Item_HeavyGambeson_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "GraveEssence",
+          "page": "GraveEssence",
+          "translation": "坟墓精华",
+          "translation_key": "Text_DesignData_Item_Item_GraveEssence",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SealedLetter",
+          "page": "SealedLetter",
+          "translation": "密封信函",
+          "translation_key": "Text_DesignData_Item_Item_SealedLetter",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SeaweedNecklace",
+          "page": "SeaweedNecklace",
+          "translation": "海藻项链",
+          "translation_key": "Text_DesignData_Item_Item_SeaweedNecklace",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Maggots",
+          "page": "Maggots",
+          "translation": "蛆虫",
+          "translation_key": "Text_DesignData_Item_Item_Maggots",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "深海行尸",
+        "translation_key": "Text_DesignData_Monster_Monster_SeaWalker",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

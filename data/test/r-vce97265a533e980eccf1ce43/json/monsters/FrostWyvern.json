@@ -1,0 +1,381 @@
+{
+  "name": "FrostWyvern",
+  "translation": "冰霜飞龙",
+  "translation_key": "Text_DesignData_Monster_Monster_FrostWyvern",
+  "coords": [
+    {
+      "x": -1600.0,
+      "y": 1600.0,
+      "z": 1000.0,
+      "yaw": 0.0,
+      "map": "IceAbyss_WyvernLair",
+      "file": "IceAbyss_WyvernLair_D.json",
+      "version": "(D)",
+      "label": "FrostWyvern",
+      "sub_group_parent": "BP_GameObjectLinker_C_1"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "consumable",
+      "kind": "consumable",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "FrozenIronKey",
+          "page": "FrozenIronKey",
+          "translation": "寒铁钥匙",
+          "translation_key": "Text_DesignData_Item_Item_FrozenIronKey",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_FrostWyvern",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_FrostWyvern",
+      "translation": "冰霜飞龙",
+      "translation_key": "Text_DesignData_Monster_Monster_FrostWyvern",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Glaive_2001",
+          "page": "Glaive",
+          "translation": "偃月刀",
+          "translation_key": "Text_DesignData_Item_Item_Glaive_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Crossbow_2001",
+          "page": "Crossbow",
+          "translation": "十字弩",
+          "translation_key": "Text_DesignData_Item_Item_Crossbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RecurveBow_2001",
+          "page": "RecurveBow",
+          "translation": "反曲弓",
+          "translation_key": "Text_DesignData_Item_Item_RecurveBow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LooseTrousers_2001",
+          "page": "LooseTrousers",
+          "translation": "宽松长裤",
+          "translation_key": "Text_DesignData_Item_Item_LooseTrousers_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "JesterPants_2001",
+          "page": "JesterPants",
+          "translation": "小丑裤子",
+          "translation_key": "Text_DesignData_Item_Item_JesterPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ClothPants_2001",
+          "page": "ClothPants",
+          "translation": "布裤",
+          "translation_key": "Text_DesignData_Item_Item_ClothPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HandCrossbow_2001",
+          "page": "HandCrossbow",
+          "translation": "手弩",
+          "translation_key": "Text_DesignData_Item_Item_HandCrossbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SleekHidePants_2001",
+          "page": "SleekHidePants",
+          "translation": "抛光兽皮裤",
+          "translation_key": "Text_DesignData_Item_Item_SleekHidePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bardiche_2001",
+          "page": "Bardiche",
+          "translation": "月刃斧",
+          "translation_key": "Text_DesignData_Item_Item_Bardiche_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OccultistPants_2001",
+          "page": "OccultistPants",
+          "translation": "术士长裤",
+          "translation_key": "Text_DesignData_Item_Item_OccultistPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlatePants_2001",
+          "page": "PlatePants",
+          "translation": "板甲裤",
+          "translation_key": "Text_DesignData_Item_Item_PlatePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrystalSword_2001",
+          "page": "CrystalSword",
+          "translation": "水晶剑",
+          "translation_key": "Text_DesignData_Item_Item_CrystalSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkPaddedHose_2001",
+          "page": "DarkPaddedHose",
+          "translation": "深色衬垫裤",
+          "translation_key": "Text_DesignData_Item_Item_DarkPaddedHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrunkHose_2001",
+          "page": "TrunkHose",
+          "translation": "灯笼裤",
+          "translation_key": "Text_DesignData_Item_Item_TrunkHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SurvivalBow_2001",
+          "page": "SurvivalBow",
+          "translation": "生存弓",
+          "translation_key": "Text_DesignData_Item_Item_SurvivalBow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherLeggings_2001",
+          "page": "LeatherLeggings",
+          "translation": "皮革护腿",
+          "translation_key": "Text_DesignData_Item_Item_LeatherLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherChausses_2001",
+          "page": "LeatherChausses",
+          "translation": "皮革马裤",
+          "translation_key": "Text_DesignData_Item_Item_LeatherChausses_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedLeggings_2001",
+          "page": "ButtonedLeggings",
+          "translation": "纽扣护腿",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Rapier_2001",
+          "page": "Rapier",
+          "translation": "细剑",
+          "translation_key": "Text_DesignData_Item_Item_Rapier_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WindlassCrossbow_2001",
+          "page": "WindlassCrossbow",
+          "translation": "绞盘弩",
+          "translation_key": "Text_DesignData_Item_Item_WindlassCrossbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PaddedLeggings_2001",
+          "page": "PaddedLeggings",
+          "translation": "衬垫护腿",
+          "translation_key": "Text_DesignData_Item_Item_PaddedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Plunderhosen_2001",
+          "page": "Plunderhosen",
+          "translation": "裂口裤",
+          "translation_key": "Text_DesignData_Item_Item_Plunderhosen_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BardicPants_2001",
+          "page": "BardicPants",
+          "translation": "诗人长裤",
+          "translation_key": "Text_DesignData_Item_Item_BardicPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyLeatherLeggings_2001",
+          "page": "HeavyLeatherLeggings",
+          "translation": "重皮护腿",
+          "translation_key": "Text_DesignData_Item_Item_HeavyLeatherLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longbow_2001",
+          "page": "Longbow",
+          "translation": "长弓",
+          "translation_key": "Text_DesignData_Item_Item_Longbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spellbook_2001",
+          "page": "Spellbook",
+          "translation": "魔法书",
+          "translation_key": "Text_DesignData_Item_Item_Spellbook_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkLeatherLeggings_2001",
+          "page": "DarkLeatherLeggings",
+          "translation": "黑暗皮革护腿",
+          "translation_key": "Text_DesignData_Item_Item_DarkLeatherLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_FrostWyvern_Unique",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_FrostWyvern_Unique",
+      "translation": "Frost Wyvern Unique",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RecurveBow_7001",
+          "page": "RecurveBow",
+          "translation": "反曲弓",
+          "translation_key": "Text_DesignData_Item_Item_RecurveBow_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bardiche_7001",
+          "page": "Bardiche",
+          "translation": "月刃斧",
+          "translation_key": "Text_DesignData_Item_Item_Bardiche_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrystalSword_7001",
+          "page": "CrystalSword",
+          "translation": "水晶剑",
+          "translation_key": "Text_DesignData_Item_Item_CrystalSword_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SurvivalBow_7001",
+          "page": "SurvivalBow",
+          "translation": "生存弓",
+          "translation_key": "Text_DesignData_Item_Item_SurvivalBow_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Rapier_7001",
+          "page": "Rapier",
+          "translation": "细剑",
+          "translation_key": "Text_DesignData_Item_Item_Rapier_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longbow_7001",
+          "page": "Longbow",
+          "translation": "长弓",
+          "translation_key": "Text_DesignData_Item_Item_Longbow_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spellbook_7001",
+          "page": "Spellbook",
+          "translation": "魔法书",
+          "translation_key": "Text_DesignData_Item_Item_Spellbook_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "FrostWyvernClaws",
+          "page": "FrostWyvernClaws",
+          "translation": "冰霜巨龙的利爪",
+          "translation_key": "Text_DesignData_Item_Item_FrostWyvernClaws",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FrostWyvernHeart",
+          "page": "FrostWyvernHeart",
+          "translation": "冰霜飞龙心脏",
+          "translation_key": "Text_DesignData_Item_Item_FrostWyvernHeart",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FrostWyvernsHide",
+          "page": "FrostWyvernsHide",
+          "translation": "冰霜飞龙皮",
+          "translation_key": "Text_DesignData_Item_Item_FrostWyvernsHide",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "FrostWyvernEgg",
+          "page": "FrostWyvernEgg",
+          "translation": "冰霜飞龙蛋",
+          "translation_key": "Text_DesignData_Item_Item_FrostWyvernEgg",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "IceAbyss": [
+      {
+        "translation": "冰霜飞龙",
+        "translation_key": "Text_DesignData_Monster_Monster_FrostWyvern",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

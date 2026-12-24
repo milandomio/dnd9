@@ -1,0 +1,381 @@
+{
+  "name": "DwarfKnight",
+  "translation": "矮人骑士",
+  "translation_key": "Text_DesignData_Monster_Monster_DwarfKnight",
+  "coords": [
+    {
+      "x": -132.0,
+      "y": 1216.0,
+      "z": 6.0,
+      "yaw": 180.0,
+      "map": "Firedeep_DwarvenGreatHall",
+      "file": "Firedeep_DwarvenGreatHall_D.json",
+      "version": "(D)",
+      "label": "DwarfKnight",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "df5.hardcoded.ifrit",
+          "name": "火元素"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DwarfKnight",
+          "name": "矮人骑士"
+        }
+      ]
+    },
+    {
+      "x": 660.0,
+      "y": -0.9999945,
+      "z": 1202.0,
+      "yaw": 180.0,
+      "map": "Firedeep_HighCauseway",
+      "file": "Firedeep_HighCauseway_D.json",
+      "version": "(D)",
+      "label": "DwarfKnight"
+    },
+    {
+      "x": 5.0,
+      "y": 0.0,
+      "z": 465.0,
+      "yaw": 0.0,
+      "map": "Firedeep_LavaCrossway",
+      "file": "Firedeep_LavaCrossway_D.json",
+      "version": "(D)",
+      "label": "DwarfKnight"
+    },
+    {
+      "x": -5.0,
+      "y": 52.0,
+      "z": -8.0,
+      "yaw": 85.0,
+      "map": "Firedeep_MoltenValley",
+      "file": "Firedeep_MoltenValley_D.json",
+      "version": "(D)",
+      "label": "DwarfKnight"
+    },
+    {
+      "x": -1212.0,
+      "y": -9.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SunderedPassage",
+      "file": "Firedeep_SunderedPassage_D.json",
+      "version": "(D)",
+      "label": "DwarfKnight",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 1162.0,
+      "y": -92.0,
+      "z": 8.9236765,
+      "yaw": 180.0,
+      "map": "Firedeep_SunderedPassage",
+      "file": "Firedeep_SunderedPassage_D.json",
+      "version": "(D)",
+      "label": "DwarfKnight",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": []
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_MinerPocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_MinerPocket",
+      "translation": "Bundle Miner Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "OilLantern_2001",
+          "page": "OilLantern",
+          "translation": "油灯笼",
+          "translation_key": "Text_DesignData_Item_Item_OilLantern_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CampfireKit_2001",
+          "page": "CampfireKit",
+          "translation": "营火工具",
+          "translation_key": "Text_DesignData_Item_Item_CampfireKit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_MineSupplies",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_MineSupplies",
+      "translation": "Bundle Mine Supplies",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CopperOres_3001",
+          "page": "CopperOres",
+          "translation": "铜矿",
+          "translation_key": "Text_DesignData_Item_Item_CopperOres_3001",
+          "suffix": "3001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TinOres_3001",
+          "page": "TinOres",
+          "translation": "锡矿石",
+          "translation_key": "Text_DesignData_Item_Item_TinOres_3001",
+          "suffix": "3001",
+          "luck_grade": 0
+        },
+        {
+          "name": "IronOres_2001",
+          "page": "IronOres",
+          "translation": "铁矿",
+          "translation_key": "Text_DesignData_Item_Item_IronOres_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "IronPowder_2001",
+          "page": "IronPowder",
+          "translation": "铁粉",
+          "translation_key": "Text_DesignData_Item_Item_IronPowder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Billet",
+          "page": "Billet",
+          "translation": "小木块",
+          "translation_key": "Text_DesignData_Item_Item_Billet",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Charcoal",
+          "page": "Charcoal",
+          "translation": "木炭",
+          "translation_key": "Text_DesignData_Item_Item_Charcoal",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Cloak_All",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Cloak_All",
+      "translation": "披风",
+      "translation_key": "df5.lootpool.Cloak_All",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RadiantCloak_4001",
+          "page": "RadiantCloak",
+          "translation": "光辉披风",
+          "translation_key": "Text_DesignData_Item_Item_RadiantCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "AdventurerCloak_4001",
+          "page": "AdventurerCloak",
+          "translation": "冒险者披风",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SplendidCloak_4001",
+          "page": "SplendidCloak",
+          "translation": "华丽披风",
+          "translation_key": "Text_DesignData_Item_Item_SplendidCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WatchmanCloak_4001",
+          "page": "WatchmanCloak",
+          "translation": "守望者披风",
+          "translation_key": "Text_DesignData_Item_Item_WatchmanCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MercurialCloak_4001",
+          "page": "MercurialCloak",
+          "translation": "水银披风",
+          "translation_key": "Text_DesignData_Item_Item_MercurialCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TatteredCloak_4001",
+          "page": "TatteredCloak",
+          "translation": "破旧披风",
+          "translation_key": "Text_DesignData_Item_Item_TatteredCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VigilantCloak_4001",
+          "page": "VigilantCloak",
+          "translation": "警惕披风",
+          "translation_key": "Text_DesignData_Item_Item_VigilantCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_DwarfKnight",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_DwarfKnight",
+      "translation": "矮人骑士",
+      "translation_key": "Text_DesignData_Monster_Monster_DwarfKnight",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "BarbutaHelm_2001",
+          "page": "BarbutaHelm",
+          "translation": "尖顶盔",
+          "translation_key": "Text_DesignData_Item_Item_BarbutaHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeaterShield_2001",
+          "page": "HeaterShield",
+          "translation": "斗盾",
+          "translation_key": "Text_DesignData_Item_Item_HeaterShield_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlatePants_2001",
+          "page": "PlatePants",
+          "translation": "板甲裤",
+          "translation_key": "Text_DesignData_Item_Item_PlatePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlateBoots_2001",
+          "page": "PlateBoots",
+          "translation": "板甲靴",
+          "translation_key": "Text_DesignData_Item_Item_PlateBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmingSword_2001",
+          "page": "ArmingSword",
+          "translation": "武装剑",
+          "translation_key": "Text_DesignData_Item_Item_ArmingSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FineCuirass_2001",
+          "page": "FineCuirass",
+          "translation": "精美胸甲",
+          "translation_key": "Text_DesignData_Item_Item_FineCuirass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingSword_2001",
+          "page": "VikingSword",
+          "translation": "维京剑",
+          "translation_key": "Text_DesignData_Item_Item_VikingSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RivetedGloves_2001",
+          "page": "RivetedGloves",
+          "translation": "铆接手套",
+          "translation_key": "Text_DesignData_Item_Item_RivetedGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "LavaMushroom_1001",
+          "page": "LavaMushroom",
+          "translation": "熔岩菇",
+          "translation_key": "Text_DesignData_Item_Item_LavaMushroom_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SootyBeardHair",
+          "page": "SootyBeardHair",
+          "translation": "煤灰胡须",
+          "translation_key": "Text_DesignData_Item_Item_SootyBeardHair",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MeltedPickaxeHead",
+          "page": "MeltedPickaxeHead",
+          "translation": "融化的十字镐头",
+          "translation_key": "Text_DesignData_Item_Item_MeltedPickaxeHead",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "FireDeep": [
+      {
+        "translation": "矮人骑士",
+        "translation_key": "Text_DesignData_Monster_Monster_DwarfKnight",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

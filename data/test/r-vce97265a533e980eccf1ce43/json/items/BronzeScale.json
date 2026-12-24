@@ -1,0 +1,71 @@
+{
+  "name": "BronzeScale",
+  "translation": "青铜天秤",
+  "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [
+    "FrostSkeletonArcher",
+    "FrostSkeletonAxeman",
+    "FrostSkeletonAxemanFromFakeDeath",
+    "FrostSkeletonCrossbowman",
+    "FrostSkeletonFootman",
+    "FrostSkeletonFootmanFromFakeDeath",
+    "FrostSkeletonGuardman",
+    "FrostSkeletonGuardmanFromFakeDeath",
+    "FrostSkeletonHalberdier",
+    "FrostSkeletonHalberdierFromFakeDeath",
+    "FrostSkeletonMaceman",
+    "FrostSkeletonMacemanFromFakeDeath",
+    "LavaSlime",
+    "LavaSlime_Hard",
+    "LavaSlime_VeryHard",
+    "LavaTurtle",
+    "LavaTurtle_Hard",
+    "LavaTurtle_VeryHard",
+    "LivingArmor",
+    "LivingArmor_Unique",
+    "SkeletonArcher",
+    "SkeletonArcher_Summoned",
+    "SkeletonAxeman",
+    "SkeletonAxemanFromFakeDeath",
+    "SkeletonChampion",
+    "SkeletonCrossbowman",
+    "SkeletonFootmanFromFakeDeath",
+    "SkeletonFootmanFromFakeDeath_Unique",
+    "SkeletonGuardmanFromFakeDeath",
+    "SkeletonGuardman_Summoned",
+    "SkeletonMage",
+    "SkeletonSpearman",
+    "SkeletonSpearmanFromFakeDeath",
+    "SkeletonSwordman",
+    "SkeletonSwordmanFromFakeDeath"
+  ],
+  "coords": [
+    {
+      "x": 421.0,
+      "y": -1028.0,
+      "z": 104.0,
+      "yaw": 70.0,
+      "map": "DarkMagicLibrary_Center",
+      "file": "DarkMagicLibrary_Center_D.json",
+      "version": "(D)",
+      "label": "BronzeScale"
+    }
+  ],
+  "group_drop_info": {
+    "Crypt": [
+      {
+        "translation": "青铜天秤",
+        "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

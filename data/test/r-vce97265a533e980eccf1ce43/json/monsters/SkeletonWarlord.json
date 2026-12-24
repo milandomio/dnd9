@@ -1,0 +1,366 @@
+{
+  "name": "SkeletonWarlord",
+  "translation": "骷髅督军",
+  "translation_key": "Text_DesignData_Monster_Monster_SkeletonWarlord",
+  "coords": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -25.0,
+      "yaw": 180.0,
+      "map": "Crypt_DarkRitualRoom_01",
+      "file": "Crypt_DarkRitualRoom_01_D.json",
+      "version": "(D)",
+      "label": "SkeletonWarlord",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "sub_group_parent": "BP_GameObjectLinker_C_0",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Lich",
+          "name": "巫妖"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_GhostKing",
+          "name": "鬼王"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonWarlord",
+          "name": "骷髅督军"
+        }
+      ],
+      "parent_pool_size": 1,
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Lich",
+          "name": "巫妖"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_GhostKing",
+          "name": "鬼王"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonWarlord",
+          "name": "骷髅督军"
+        }
+      ],
+      "point_pool_size": 3,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_GhostKing",
+          "name": "鬼王"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Lich",
+          "name": "巫妖"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonWarlord",
+          "name": "骷髅督军"
+        }
+      ]
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "consumable",
+      "kind": "consumable",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "SkullKey",
+          "page": "SkullKey",
+          "translation": "骷髅钥匙",
+          "translation_key": "Text_DesignData_Item_Item_SkullKey",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldenKey",
+          "page": "GoldenKey",
+          "translation": "黄金钥匙",
+          "translation_key": "Text_DesignData_Item_Item_GoldenKey",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Cloak_All",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Cloak_All",
+      "translation": "披风",
+      "translation_key": "df5.lootpool.Cloak_All",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RadiantCloak_4001",
+          "page": "RadiantCloak",
+          "translation": "光辉披风",
+          "translation_key": "Text_DesignData_Item_Item_RadiantCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "AdventurerCloak_4001",
+          "page": "AdventurerCloak",
+          "translation": "冒险者披风",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SplendidCloak_4001",
+          "page": "SplendidCloak",
+          "translation": "华丽披风",
+          "translation_key": "Text_DesignData_Item_Item_SplendidCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WatchmanCloak_4001",
+          "page": "WatchmanCloak",
+          "translation": "守望者披风",
+          "translation_key": "Text_DesignData_Item_Item_WatchmanCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MercurialCloak_4001",
+          "page": "MercurialCloak",
+          "translation": "水银披风",
+          "translation_key": "Text_DesignData_Item_Item_MercurialCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TatteredCloak_4001",
+          "page": "TatteredCloak",
+          "translation": "破旧披风",
+          "translation_key": "Text_DesignData_Item_Item_TatteredCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VigilantCloak_4001",
+          "page": "VigilantCloak",
+          "translation": "警惕披风",
+          "translation_key": "Text_DesignData_Item_Item_VigilantCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SkeletonWarlord_Unique",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SkeletonWarlord_Unique",
+      "translation": "Skeleton Warlord Unique",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Zweihander_7001",
+          "page": "Zweihander",
+          "translation": "巨剑",
+          "translation_key": "Text_DesignData_Item_Item_Zweihander_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Falchion_7001",
+          "page": "Falchion",
+          "translation": "弯刃大刀",
+          "translation_key": "Text_DesignData_Item_Item_Falchion_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RondelDagger_7001",
+          "page": "RondelDagger",
+          "translation": "朗德尔匕首",
+          "translation_key": "Text_DesignData_Item_Item_RondelDagger_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmingSword_7001",
+          "page": "ArmingSword",
+          "translation": "武装剑",
+          "translation_key": "Text_DesignData_Item_Item_ArmingSword_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Rapier_7001",
+          "page": "Rapier",
+          "translation": "细剑",
+          "translation_key": "Text_DesignData_Item_Item_Rapier_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longsword_7001",
+          "page": "Longsword",
+          "translation": "长剑",
+          "translation_key": "Text_DesignData_Item_Item_Longsword_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Warlord",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Warlord",
+      "translation": "骷髅督军",
+      "translation_key": "Text_DesignData_Monster_Monster_SkeletonWarlord",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Falchion_7001",
+          "page": "Falchion",
+          "translation": "弯刃大刀",
+          "translation_key": "Text_DesignData_Item_Item_Falchion_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RondelDagger_7001",
+          "page": "RondelDagger",
+          "translation": "朗德尔匕首",
+          "translation_key": "Text_DesignData_Item_Item_RondelDagger_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmingSword_7001",
+          "page": "ArmingSword",
+          "translation": "武装剑",
+          "translation_key": "Text_DesignData_Item_Item_ArmingSword_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Rapier_7001",
+          "page": "Rapier",
+          "translation": "细剑",
+          "translation_key": "Text_DesignData_Item_Item_Rapier_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longsword_7001",
+          "page": "Longsword",
+          "translation": "长剑",
+          "translation_key": "Text_DesignData_Item_Item_Longsword_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Zweihander_2001",
+          "page": "Zweihander",
+          "translation": "巨剑",
+          "translation_key": "Text_DesignData_Item_Item_Zweihander_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GreatHelm_2001",
+          "page": "GreatHelm",
+          "translation": "巨盔",
+          "translation_key": "Text_DesingData_Item_Item_GreatHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlatePants_2001",
+          "page": "PlatePants",
+          "translation": "板甲裤",
+          "translation_key": "Text_DesignData_Item_Item_PlatePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlateBoots_2001",
+          "page": "PlateBoots",
+          "translation": "板甲靴",
+          "translation_key": "Text_DesignData_Item_Item_PlateBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyGauntlet_2001",
+          "page": "HeavyGauntlet",
+          "translation": "重型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_HeavyGauntlet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkPlateArmor_2001",
+          "page": "DarkPlateArmor",
+          "translation": "黑暗板甲",
+          "translation_key": "Text_DesignData_Item_Item_DarkPlateArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "GraveEssence",
+          "page": "GraveEssence",
+          "translation": "坟墓精华",
+          "translation_key": "Text_DesignData_Item_Item_GraveEssence",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ManuscriptsoftheWarlord",
+          "page": "ManuscriptsoftheWarlord",
+          "translation": "督军文献",
+          "translation_key": "Text_DesignData_Item_Item_ManuscriptsoftheWarlord",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WarlordsBrokenSwordBlade",
+          "page": "WarlordsBrokenSwordBlade",
+          "translation": "督军的断剑",
+          "translation_key": "Text_DesignData_Item_Item_WarlordsBrokenSwordBlade",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "WarlordsArmorShard",
+          "page": "WarlordsArmorShard",
+          "translation": "督军的铠甲残片",
+          "translation_key": "Text_DesignData_Item_Item_WarlordsArmorShard",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Crypt": [
+      {
+        "translation": "骷髅督军",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonWarlord",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

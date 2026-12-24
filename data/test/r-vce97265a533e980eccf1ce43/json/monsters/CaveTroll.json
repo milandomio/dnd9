@@ -1,0 +1,229 @@
+{
+  "name": "CaveTroll",
+  "translation": "洞穴巨魔",
+  "translation_key": "Text_DesignData_Monster_Monster_CaveTroll",
+  "coords": [
+    {
+      "x": 387.47646,
+      "y": -7.702599999999961,
+      "z": -1667.9999,
+      "yaw": 85.0,
+      "map": "CaveTown_02",
+      "file": "CaveTown_02_D.json",
+      "version": "(D)",
+      "label": "CaveTroll",
+      "sub_group_parent": "BP_GameObjectLinker_C_0"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "consumable",
+      "kind": "consumable",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "MysticalGem",
+          "page": "MysticalGem",
+          "translation": "神秘宝石",
+          "translation_key": "Text_DesignData_Item_Item_MysticalGem",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_CaveTroll",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_CaveTroll",
+      "translation": "洞穴巨魔",
+      "translation_key": "Text_DesignData_Monster_Monster_CaveTroll",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RoundShield_7001",
+          "page": "RoundShield",
+          "translation": "圆盾",
+          "translation_key": "Text_DesignData_Item_Item_RoundShield_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WarMaul_7001",
+          "page": "WarMaul",
+          "translation": "大铁锤",
+          "translation_key": "Text_DesignData_Item_Item_WarMaul_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Buckler_7001",
+          "page": "Buckler",
+          "translation": "小圆盾",
+          "translation_key": "Text_DesignData_Item_Item_Buckler_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeaterShield_7001",
+          "page": "HeaterShield",
+          "translation": "斗盾",
+          "translation_key": "Text_DesignData_Item_Item_HeaterShield_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MorningStar_7001",
+          "page": "MorningStar",
+          "translation": "晨星",
+          "translation_key": "Text_DesignData_Item_Item_MorningStar_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GrandBrigandine_2001",
+          "page": "GrandBrigandine",
+          "translation": "华丽镶嵌甲",
+          "translation_key": "Text_DesignData_Item_Item_GrandBrigandine_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Club_2001",
+          "page": "Club",
+          "translation": "棍棒",
+          "translation_key": "Text_DesignData_Item_Item_Club_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherLamellar_2001",
+          "page": "LeatherLamellar",
+          "translation": "皮革札甲",
+          "translation_key": "Text_DesignData_Item_Item_LeatherLamellar_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StuddedLeather_2001",
+          "page": "StuddedLeather",
+          "translation": "镶钉皮甲",
+          "translation_key": "Text_DesignData_Item_Item_StuddedLeather_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ScaledArmor_2001",
+          "page": "ScaledArmor",
+          "translation": "鳞甲",
+          "translation_key": "Text_DesignData_Item_Item_ScaledArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_CaveTroll_Unique",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_CaveTroll_Unique",
+      "translation": "Cave Troll Unique",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RoundShield_7001",
+          "page": "RoundShield",
+          "translation": "圆盾",
+          "translation_key": "Text_DesignData_Item_Item_RoundShield_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WarMaul_7001",
+          "page": "WarMaul",
+          "translation": "大铁锤",
+          "translation_key": "Text_DesignData_Item_Item_WarMaul_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Buckler_7001",
+          "page": "Buckler",
+          "translation": "小圆盾",
+          "translation_key": "Text_DesignData_Item_Item_Buckler_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeaterShield_7001",
+          "page": "HeaterShield",
+          "translation": "斗盾",
+          "translation_key": "Text_DesignData_Item_Item_HeaterShield_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MorningStar_7001",
+          "page": "MorningStar",
+          "translation": "晨星",
+          "translation_key": "Text_DesignData_Item_Item_MorningStar_1001",
+          "suffix": "7001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "TrollBlood_5001",
+          "page": "TrollBlood",
+          "translation": "巨魔之血",
+          "translation_key": "Text_DesignData_Item_Item_TrollBlood_5001",
+          "suffix": "5001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrollsClub",
+          "page": "TrollsClub",
+          "translation": "巨魔之棒",
+          "translation_key": "Text_DesignData_Item_Item_TrollsClub",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TrollPelt",
+          "page": "TrollPelt",
+          "translation": "巨魔之皮",
+          "translation_key": "Text_DesignData_Item_Item_TrollPelt",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CaveTrollsPreciousRock",
+          "page": "CaveTrollsPreciousRock",
+          "translation": "洞穴巨魔的宝贝石头",
+          "translation_key": "Text_DesignData_Item_Item_CaveTrollsPreciousRock",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "洞穴巨魔",
+        "translation_key": "Text_DesignData_Monster_Monster_CaveTroll",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

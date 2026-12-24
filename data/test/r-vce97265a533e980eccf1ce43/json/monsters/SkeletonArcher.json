@@ -1,0 +1,2224 @@
+{
+  "name": "SkeletonArcher",
+  "translation": "骷髅弓箭手",
+  "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+  "coords": [
+    {
+      "x": -926.0,
+      "y": 177.0,
+      "z": 0.0,
+      "yaw": 325.0,
+      "map": "Armory",
+      "file": "Armory_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -511.0,
+      "y": 95.0,
+      "z": -399.0,
+      "yaw": 0.0,
+      "map": "Armory",
+      "file": "Armory_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -17.0,
+      "y": -628.0,
+      "z": -149.9999,
+      "yaw": 0.0,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_9",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -17.0,
+      "y": 200.0,
+      "z": 8.499999999855845e-05,
+      "yaw": 0.0,
+      "map": "Cave_Altar_02",
+      "file": "Cave_Altar_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_9",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -1049.0,
+      "y": -1051.0,
+      "z": 12.581922,
+      "yaw": 270.0,
+      "map": "Cave_Altar_Center",
+      "file": "Cave_Altar_Center_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Zombie",
+          "name": "僵尸"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Mummy",
+          "name": "木乃伊"
+        }
+      ]
+    },
+    {
+      "x": -140.0,
+      "y": -139.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Cave_BanditCamp_Center",
+      "file": "Cave_BanditCamp_Center_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_9",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Zombie",
+          "name": "僵尸"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Mummy",
+          "name": "木乃伊"
+        }
+      ]
+    },
+    {
+      "x": -3497.0,
+      "y": 4209.0,
+      "z": 0.0001,
+      "yaw": 270.0,
+      "map": "CenterTower",
+      "file": "CenterTower_A.json",
+      "version": "(A)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "SkeletonFootmanFromFakeDeath"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        }
+      ]
+    },
+    {
+      "x": 576.0,
+      "y": 715.0,
+      "z": -50.0,
+      "yaw": 180.0,
+      "map": "ComplexHall",
+      "file": "ComplexHall_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1090.0,
+      "y": -475.0,
+      "z": 0.0,
+      "yaw": 230.0,
+      "map": "ComplexHall",
+      "file": "ComplexHall_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -505.0,
+      "y": -75.0,
+      "z": 0.010094507,
+      "yaw": 270.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_4",
+      "sub_group_parent": "BP_SubGroup_C_3",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 200.0,
+      "y": -930.0,
+      "z": 220.0,
+      "yaw": 90.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_4",
+      "sub_group_parent": "BP_SubGroup_C_3",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 475.0,
+      "y": 79.0,
+      "z": 0.010094507,
+      "yaw": 90.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_4",
+      "sub_group_parent": "BP_SubGroup_C_1",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -200.0,
+      "y": 936.0,
+      "z": 230.0,
+      "yaw": 270.0,
+      "map": "ConectorDoubleBridge",
+      "file": "ConectorDoubleBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_4",
+      "sub_group_parent": "BP_SubGroup_C_1",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": 1047.0,
+      "y": 23.0,
+      "z": 200.0,
+      "yaw": 0.0,
+      "map": "Connector_Trap_01",
+      "file": "Connector_Trap_01_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1055.0,
+      "y": 5.0,
+      "z": 200.0,
+      "yaw": 0.0,
+      "map": "Connector_Trap_02",
+      "file": "Connector_Trap_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 970.0,
+      "y": 420.0,
+      "z": -400.0,
+      "yaw": 270.0,
+      "map": "Connector_Trap_02",
+      "file": "Connector_Trap_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 690.0,
+      "y": 600.0,
+      "z": 230.0,
+      "yaw": 180.0,
+      "map": "Crypt_AltarRoomAB",
+      "file": "Crypt_AltarRoomAB_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 690.0,
+      "y": 1120.0,
+      "z": 230.0,
+      "yaw": 180.0,
+      "map": "Crypt_AltarRoomAB",
+      "file": "Crypt_AltarRoomAB_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        }
+      ]
+    },
+    {
+      "x": 939.99994,
+      "y": -1115.0,
+      "z": -399.9999,
+      "yaw": 180.0,
+      "map": "Crypt_Atrium",
+      "file": "Crypt_Atrium_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -875.0,
+      "y": 990.0,
+      "z": -399.9999,
+      "yaw": 0.0,
+      "map": "Crypt_Atrium",
+      "file": "Crypt_Atrium_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -780.0,
+      "y": -780.0,
+      "z": 9.2e-05,
+      "yaw": 90.0,
+      "map": "Crypt_Atrium",
+      "file": "Crypt_Atrium_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 779.3934,
+      "y": 734.3934,
+      "z": 9.2e-05,
+      "yaw": 225.0,
+      "map": "Crypt_Atrium",
+      "file": "Crypt_Atrium_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 100.00002999999998,
+      "y": -490.0,
+      "z": -1600.0,
+      "yaw": 90.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": -495.0,
+      "y": 94.99996,
+      "z": -1600.0,
+      "yaw": 0.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": 85.0,
+      "y": 490.0,
+      "z": -1600.0,
+      "yaw": 270.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": 490.0,
+      "y": -94.99997000000002,
+      "z": -1600.0,
+      "yaw": 180.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_9",
+      "sub_pool_size": 3,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": -490.0,
+      "y": 100.0,
+      "z": -1600.0,
+      "yaw": 0.0,
+      "map": "Crypt_BlindfallPit",
+      "file": "Crypt_BlindfallPit_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_8",
+      "sub_group_parent": "BP_GameObjectLinker_C_11",
+      "sub_pool_size": 7,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "Text_DesignData_Item_Item_GrimveilCloak_5001",
+          "name": "阴森帷幕披风"
+        }
+      ],
+      "parent_pool_size": 6,
+      "variant_count": 11,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Props_Props_Hoard",
+          "name": "宝藏堆"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSpearman",
+          "name": "骷髅长枪兵"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonSwordman",
+          "name": "骷髅双手剑士"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "骷髅卫兵（装死）"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonAxeman",
+          "name": "骷髅斧兵"
+        },
+        {
+          "translation_key": "",
+          "name": "Ore_GradedPrecious"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonCrossbowman",
+          "name": "骷髅弩手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "",
+          "name": "GrimveilCloak"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Wraith",
+          "name": "幽鬼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonChampion",
+          "name": "骷髅冠军"
+        }
+      ]
+    },
+    {
+      "x": 986.0371,
+      "y": 610.9555,
+      "z": 412.6175,
+      "yaw": 270.0,
+      "map": "Crypt_Chapel",
+      "file": "Crypt_Chapel_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -354.1489,
+      "y": 45.634766,
+      "z": -100.00002,
+      "yaw": 80.0,
+      "map": "Crypt_Dungeon",
+      "file": "Crypt_Dungeon_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -434.76746,
+      "y": -563.22363,
+      "z": -76.89257,
+      "yaw": 0.0,
+      "map": "Crypt_Dungeon",
+      "file": "Crypt_Dungeon_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -779.2343,
+      "y": -1312.1016,
+      "z": -84.689964,
+      "yaw": 0.0,
+      "map": "Crypt_Dungeon",
+      "file": "Crypt_Dungeon_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 468.85632,
+      "y": -1206.8052,
+      "z": -100.00236,
+      "yaw": 0.0,
+      "map": "Crypt_Dungeon",
+      "file": "Crypt_Dungeon_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1385.0,
+      "y": 700.0,
+      "z": 600.0002,
+      "yaw": 180.0,
+      "map": "Crypt_GreatWalkway",
+      "file": "Crypt_GreatWalkway_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -635.9872,
+      "y": -1423.094,
+      "z": 600.0002,
+      "yaw": 90.0,
+      "map": "Crypt_GreatWalkway",
+      "file": "Crypt_GreatWalkway_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1280.0,
+      "y": -1175.0,
+      "z": 600.0002,
+      "yaw": 135.0,
+      "map": "Crypt_GreatWalkway",
+      "file": "Crypt_GreatWalkway_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1160.0,
+      "y": 1280.0,
+      "z": 600.0002,
+      "yaw": 0.0,
+      "map": "Crypt_GreatWalkway",
+      "file": "Crypt_GreatWalkway_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 503.7184,
+      "y": 537.9973,
+      "z": 590.0005,
+      "yaw": 90.0,
+      "map": "Crypt_Ramparts",
+      "file": "Crypt_Ramparts_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -25.0,
+      "y": -1401.0,
+      "z": 500.0,
+      "yaw": 100.0,
+      "map": "DarkMagicLibrary_Center",
+      "file": "DarkMagicLibrary_Center_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1260.0,
+      "y": -137.0,
+      "z": -400.0,
+      "yaw": 15.0,
+      "map": "DeathHall",
+      "file": "DeathHall_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_2",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_SpiderPot",
+          "name": "蜘蛛罐子"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "SkeletonFootmanFromFakeDeath"
+        }
+      ]
+    },
+    {
+      "x": -1260.0,
+      "y": 97.0,
+      "z": -400.0,
+      "yaw": 345.0,
+      "map": "DeathHall",
+      "file": "DeathHall_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "Text_DesignData_Props_Props_SpiderPot",
+          "name": "蜘蛛罐子"
+        },
+        {
+          "translation_key": "ui.pool.skeleton_guard_fake_death",
+          "name": "SkeletonFootmanFromFakeDeath"
+        }
+      ]
+    },
+    {
+      "x": 610.0,
+      "y": -297.0,
+      "z": 600.0001,
+      "yaw": 270.0,
+      "map": "DemonDen",
+      "file": "DemonDen_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -625.0,
+      "y": -297.0,
+      "z": 600.0001,
+      "yaw": 270.0,
+      "map": "DemonDen",
+      "file": "DemonDen_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 347.0,
+      "y": -271.00012,
+      "z": 0.35331044,
+      "yaw": 90.0,
+      "map": "EightToOne_02",
+      "file": "EightToOne_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -325.0,
+      "y": 280.99988,
+      "z": 0.64445615,
+      "yaw": 90.0,
+      "map": "EightToOne_02",
+      "file": "EightToOne_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 349.99597,
+      "y": 489.99356,
+      "z": 500.0,
+      "yaw": 90.0,
+      "map": "GuardPost",
+      "file": "GuardPost_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 369.99622,
+      "y": -479.99515,
+      "z": 500.0,
+      "yaw": 90.0,
+      "map": "GuardPost",
+      "file": "GuardPost_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -530.0,
+      "y": -810.0,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "HBridge",
+      "file": "HBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 545.0,
+      "y": -810.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "HBridge",
+      "file": "HBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1305.2584,
+      "y": -68.503136,
+      "z": 0.00010463256,
+      "yaw": 45.0,
+      "map": "InfernoCastleConner",
+      "file": "InfernoCastleConner_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1291.0,
+      "y": -1122.0,
+      "z": 500.0,
+      "yaw": 180.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1300.0,
+      "y": 1070.0,
+      "z": 500.0,
+      "yaw": 135.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -300.0,
+      "y": 1280.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "InfernoGate",
+      "file": "InfernoGate_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -35.0,
+      "y": -634.0,
+      "z": 250.0,
+      "yaw": 0.0,
+      "map": "InfernoRiver",
+      "file": "InfernoRiver_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -884.0,
+      "y": 289.0,
+      "z": 250.0,
+      "yaw": 0.0,
+      "map": "InfernoRiver",
+      "file": "InfernoRiver_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -5.0,
+      "y": -1290.0,
+      "z": -350.0,
+      "yaw": 90.0,
+      "map": "Inferno_Batroost",
+      "file": "Inferno_Batroost_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -5.0,
+      "y": 1290.0,
+      "z": -350.0,
+      "yaw": 270.0,
+      "map": "Inferno_Batroost",
+      "file": "Inferno_Batroost_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 605.0,
+      "y": 1100.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1140.0,
+      "y": -720.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1305.0,
+      "y": 750.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 700.0,
+      "y": -1075.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -170.0,
+      "y": -200.00002,
+      "z": 300.0,
+      "yaw": 250.0,
+      "map": "Inferno_DeathPlatforms",
+      "file": "Inferno_DeathPlatforms_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -173.6396,
+      "y": -253.63962,
+      "z": -190.0,
+      "yaw": 225.0,
+      "map": "Inferno_DeathPlatforms",
+      "file": "Inferno_DeathPlatforms_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -870.00006,
+      "y": 885.0,
+      "z": 200.0001,
+      "yaw": 315.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1085.0,
+      "y": 25.0,
+      "z": -500.0,
+      "yaw": 180.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1115.0,
+      "y": 10.0,
+      "z": -500.0,
+      "yaw": 0.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 890.0,
+      "y": -875.0,
+      "z": 200.0,
+      "yaw": 135.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1260.0,
+      "y": -295.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Inferno_Drain",
+      "file": "Inferno_Drain_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1415.0,
+      "y": -475.0,
+      "z": 0.0,
+      "yaw": 90.0,
+      "map": "Inferno_Drain",
+      "file": "Inferno_Drain_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -20.0,
+      "y": 0.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1325.0,
+      "y": -1345.0,
+      "z": 80.0,
+      "yaw": 40.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 10.0,
+      "y": -695.0,
+      "z": 450.0,
+      "yaw": 90.0,
+      "map": "Inferno_Hellwind",
+      "file": "Inferno_Hellwind_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 25.0,
+      "y": -1100.0,
+      "z": 0.0,
+      "yaw": 90.0,
+      "map": "Inferno_Hellwind",
+      "file": "Inferno_Hellwind_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -5.0000005,
+      "y": 1120.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Hellwind",
+      "file": "Inferno_Hellwind_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 850.0,
+      "y": 1205.0,
+      "z": 450.0,
+      "yaw": 180.0,
+      "map": "Inferno_Hellwind",
+      "file": "Inferno_Hellwind_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 5.0,
+      "y": -1265.0,
+      "z": 150.0,
+      "yaw": 90.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 5.0,
+      "y": 1280.0,
+      "z": 150.0,
+      "yaw": 270.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -770.0,
+      "y": 180.0,
+      "z": -250.0,
+      "yaw": 90.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -755.0,
+      "y": -155.0,
+      "z": -250.0,
+      "yaw": 270.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 620.0,
+      "y": 625.0,
+      "z": -150.0,
+      "yaw": 270.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 630.0,
+      "y": -640.0,
+      "z": -150.0,
+      "yaw": 90.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 0.0,
+      "y": 1070.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_LavaStairway",
+      "file": "Inferno_LavaStairway_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1325.0,
+      "y": -10.0,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "Inferno_Obelisk",
+      "file": "Inferno_Obelisk_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -20.0,
+      "y": -1330.0,
+      "z": 0.0,
+      "yaw": 90.0,
+      "map": "Inferno_Obelisk",
+      "file": "Inferno_Obelisk_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1300.0,
+      "y": 10.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Inferno_Obelisk",
+      "file": "Inferno_Obelisk_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 10.0,
+      "y": 1355.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Inferno_Obelisk",
+      "file": "Inferno_Obelisk_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 360.0,
+      "y": 460.00003,
+      "z": -400.0,
+      "yaw": 195.0,
+      "map": "OldTomb",
+      "file": "OldTomb_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 30.000017,
+      "y": -775.0,
+      "z": -360.0,
+      "yaw": 180.0,
+      "map": "OldTomb",
+      "file": "OldTomb_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 315.0,
+      "y": 510.0,
+      "z": 0.0,
+      "yaw": 90.0,
+      "map": "Prison_01",
+      "file": "Prison_01_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 320.0,
+      "y": -495.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Prison_01",
+      "file": "Prison_01_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -1098.0,
+      "y": 1118.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Prison_01",
+      "file": "Prison_01_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 200.0,
+      "y": 469.0,
+      "z": 0.0,
+      "yaw": 305.0,
+      "map": "Sanctum",
+      "file": "Sanctum_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -200.0,
+      "y": 470.0,
+      "z": 0.0,
+      "yaw": 215.0,
+      "map": "Sanctum",
+      "file": "Sanctum_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -10.0,
+      "y": 200.0,
+      "z": 200.0,
+      "yaw": 45.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_A.json",
+      "version": "(A)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -2475.0,
+      "y": 1785.0,
+      "z": 615.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -755.0,
+      "y": 1035.0,
+      "z": 615.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -427.0,
+      "y": -505.0,
+      "z": 700.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -2275.0,
+      "y": -270.0,
+      "z": 200.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_16"
+    },
+    {
+      "x": -3030.0,
+      "y": -180.0,
+      "z": 1200.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_20",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -2790.0,
+      "y": 370.0,
+      "z": 1200.0,
+      "yaw": 310.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_20",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -3030.0,
+      "y": -680.0,
+      "z": 1200.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_20",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -2515.0,
+      "y": 475.0,
+      "z": 615.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -285.0,
+      "y": 1325.0,
+      "z": 700.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_19"
+    },
+    {
+      "x": -2300.0,
+      "y": -465.0,
+      "z": 700.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_12",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 350.0,
+      "y": 1235.0,
+      "z": 700.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 45.0,
+      "y": 2315.0,
+      "z": 700.0,
+      "yaw": 275.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_21",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 490.0,
+      "y": 2315.0,
+      "z": 700.0,
+      "yaw": 275.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_21",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -2600.0,
+      "y": 2950.0,
+      "z": 200.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_24"
+    },
+    {
+      "x": -3550.0,
+      "y": 1250.0,
+      "z": 200.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -3495.0,
+      "y": 1725.0,
+      "z": 700.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_29",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -3490.0,
+      "y": 890.0,
+      "z": 700.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_29",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -2610.0,
+      "y": 3315.0,
+      "z": 700.0,
+      "yaw": 270.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -3400.0,
+      "y": 2660.0,
+      "z": 1200.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_33",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 320.0,
+      "y": 2614.99992,
+      "z": 1200.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_33",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 215.0,
+      "y": 3305.0,
+      "z": 1200.0,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_35",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -295.0,
+      "y": 2190.0,
+      "z": 1200.0,
+      "yaw": 110.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_35",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 0.0,
+      "y": -50.0,
+      "z": 200.0,
+      "yaw": 270.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -3479.0,
+      "y": 2264.0,
+      "z": -397.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 0.0,
+      "y": -650.0,
+      "z": 200.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -25.0,
+      "y": 1680.0,
+      "z": 200.0,
+      "yaw": 270.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_7"
+    },
+    {
+      "x": -3315.0,
+      "y": 135.0,
+      "z": 700.0,
+      "yaw": 315.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_12",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -615.0,
+      "y": 3100.0,
+      "z": 200.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_10"
+    },
+    {
+      "x": -755.0,
+      "y": 2135.0,
+      "z": 615.0,
+      "yaw": 210.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": []
+    },
+    {
+      "x": -980.0,
+      "y": 2975.0,
+      "z": 700.0000997283885,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_13",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 410.0,
+      "y": 2665.0,
+      "z": 700.0001016357371,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_13",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -765.0,
+      "y": -835.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "SingleLogBridge",
+      "file": "SingleLogBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 495.0,
+      "y": 1175.0,
+      "z": -729.9999,
+      "yaw": 0.0,
+      "map": "SingleLogBridge",
+      "file": "SingleLogBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1174.0,
+      "y": 606.0,
+      "z": -722.8057,
+      "yaw": 130.0,
+      "map": "SingleLogBridge",
+      "file": "SingleLogBridge_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -115.00007,
+      "y": 111.00005,
+      "z": 100.0,
+      "yaw": 270.0,
+      "map": "Storeroom",
+      "file": "Storeroom_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -342.00003,
+      "y": 880.00006,
+      "z": 100.0,
+      "yaw": 180.0,
+      "map": "Storeroom",
+      "file": "Storeroom_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -141.0,
+      "y": -377.0,
+      "z": -400.0,
+      "yaw": 330.0,
+      "map": "Swamp",
+      "file": "Swamp_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 778.0084,
+      "y": -534.9237,
+      "z": -400.0,
+      "yaw": 89.9,
+      "map": "Swamp",
+      "file": "Swamp_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": 1203.0,
+      "y": 1152.0,
+      "z": 0.0,
+      "yaw": 270.0,
+      "map": "Swamp",
+      "file": "Swamp_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher",
+      "group_parent": "BP_SingleGameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+          "name": "骷髅弓箭手"
+        },
+        {
+          "translation_key": "df5.hardcoded.ChestMedium",
+          "name": "中宝箱"
+        }
+      ]
+    },
+    {
+      "x": 1220.0,
+      "y": 1220.0,
+      "z": 530.0,
+      "yaw": 0.0,
+      "map": "TheCage",
+      "file": "TheCage_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -118.0,
+      "y": 430.0,
+      "z": 200.0,
+      "yaw": 90.0,
+      "map": "ThroneRoom_02",
+      "file": "ThroneRoom_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -108.0,
+      "y": -530.0,
+      "z": 200.0,
+      "yaw": 90.0,
+      "map": "ThroneRoom_02",
+      "file": "ThroneRoom_02_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    },
+    {
+      "x": -806.0,
+      "y": -19.0,
+      "z": 119.0,
+      "yaw": 250.0,
+      "map": "TreasureRoom_01",
+      "file": "TreasureRoom_01_D.json",
+      "version": "(D)",
+      "label": "SkeletonArcher"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "consumable",
+      "kind": "consumable",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "OldRustyKey",
+          "page": "OldRustyKey",
+          "translation": "生锈的旧钥匙",
+          "translation_key": "Text_DesignData_Item_Item_OldRustyKey",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_GraveGoods",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_GraveGoods",
+      "translation": "Bundle Grave Goods",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CeremonialDagger_2001",
+          "page": "CeremonialDagger",
+          "translation": "仪式匕首（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GemRing_2001",
+          "page": "GemRing",
+          "translation": "宝石戒指（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GemRing_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCandleHolder_2001",
+          "page": "GoldCandleHolder",
+          "translation": "金烛台（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldCandleHolder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_RustedKit",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_RustedKit",
+      "translation": "Bundle Rusted Kit",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IronPowder_2001",
+          "page": "IronPowder",
+          "translation": "铁粉",
+          "translation_key": "Text_DesignData_Item_Item_IronPowder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmorScrap",
+          "page": "ArmorScrap",
+          "translation": "盔甲碎片",
+          "translation_key": "Text_DesignData_Item_Item_ArmorScrap",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BronzeScale",
+          "page": "BronzeScale",
+          "translation": "青铜天秤",
+          "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_SkeletonArcher",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_SkeletonArcher",
+      "translation": "骷髅弓箭手",
+      "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RecurveBow_2001",
+          "page": "RecurveBow",
+          "translation": "反曲弓",
+          "translation_key": "Text_DesignData_Item_Item_RecurveBow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RangerHood_2001",
+          "page": "RangerHood",
+          "translation": "游侠兜帽",
+          "translation_key": "Text_DesignData_Item_Item_RangerHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherGloves_2001",
+          "page": "LeatherGloves",
+          "translation": "皮革手套",
+          "translation_key": "Text_DesignData_Item_Item_LeatherGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longbow_2001",
+          "page": "Longbow",
+          "translation": "长弓",
+          "translation_key": "Text_DesignData_Item_Item_Longbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "translation": "Broken Skull Intact Skull",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IntactSkull",
+          "page": "IntactSkull",
+          "translation": "完整头骨",
+          "translation_key": "Text_DesignData_Item_Item_IntactSkull",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenSkull",
+          "page": "BrokenSkull",
+          "translation": "破碎的头骨",
+          "translation_key": "Text_DesignData_Item_Item_BrokenSkull",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Arrow_2001",
+          "page": "Arrow",
+          "translation": "箭",
+          "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Quiver_2001",
+          "page": "Quiver",
+          "translation": "箭袋",
+          "translation_key": "Text_DesignData_Item_Item_Quiver_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bowstring",
+          "page": "Bowstring",
+          "translation": "弓弦",
+          "translation_key": "Text_DesignData_Item_Item_Bowstring",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CursedWater",
+          "page": "CursedWater",
+          "translation": "邪水",
+          "translation_key": "Text_DesignData_Item_Item_CursedWater",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldenTeeth",
+          "page": "GoldenTeeth",
+          "translation": "金牙",
+          "translation_key": "Text_DesignData_Item_Item_GoldenTeeth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "骷髅弓箭手",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "Crypt": [
+      {
+        "translation": "骷髅弓箭手",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "ShipGraveyard": [
+      {
+        "translation": "骷髅弓箭手",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ],
+    "Inferno": [
+      {
+        "translation": "骷髅弓箭手",
+        "translation_key": "Text_DesignData_Monster_Monster_SkeletonArcher",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "name": "DemonExecutioner",
+  "translation": "恶魔处刑者",
+  "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+  "coords": [
+    {
+      "x": 568.3833,
+      "y": 533.7097,
+      "z": 0.0,
+      "yaw": 41.2,
+      "map": "InfernoCastleConner",
+      "file": "InfernoCastleConner_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner"
+    },
+    {
+      "x": 1025.0,
+      "y": -482.0,
+      "z": 14.0,
+      "yaw": 0.0,
+      "map": "InfernoColumns",
+      "file": "InfernoColumns_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner"
+    },
+    {
+      "x": -665.0,
+      "y": -800.0,
+      "z": 500.0,
+      "yaw": 180.0,
+      "map": "InfernoRooms",
+      "file": "InfernoRooms_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner"
+    },
+    {
+      "x": 670.0,
+      "y": 660.0,
+      "z": 500.0,
+      "yaw": 220.0,
+      "map": "Inferno_DeathPlatforms",
+      "file": "Inferno_DeathPlatforms_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner"
+    },
+    {
+      "x": -5.0,
+      "y": -10.0,
+      "z": 150.0,
+      "yaw": 0.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 4,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Abomination",
+          "name": "憎恶"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cerberus",
+          "name": "地狱三头犬"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_HellHunter",
+          "name": "地狱猎手"
+        }
+      ],
+      "point_pool_size": 2,
+      "point_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_HellHunter",
+          "name": "地狱猎手"
+        }
+      ]
+    },
+    {
+      "x": 0.0,
+      "y": -375.0,
+      "z": 700.0,
+      "yaw": 90.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "sub_group_parent": "BP_SubGroup_C_2",
+      "sub_pool_size": 2,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ]
+    },
+    {
+      "x": 0.0,
+      "y": 357.0,
+      "z": 700.0,
+      "yaw": 90.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "DemonExecutioner",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "sub_group_parent": "BP_SubGroup_C_3",
+      "sub_pool_size": 2,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ]
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Brimstone",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Brimstone",
+      "translation": "Bundle Brimstone",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Charcoal",
+          "page": "Charcoal",
+          "translation": "木炭",
+          "translation_key": "Text_DesignData_Item_Item_Charcoal",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Coal",
+          "page": "Coal",
+          "translation": "煤炭",
+          "translation_key": "Text_DesignData_Item_Item_Coal",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Brimstone",
+          "page": "Brimstone",
+          "translation": "硫磺",
+          "translation_key": "Text_DesignData_Item_Item_Brimstone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Ritual",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Ritual",
+      "translation": "Bundle Ritual",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CeremonialDagger_2001",
+          "page": "CeremonialDagger",
+          "translation": "仪式匕首（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BlackRose_2001",
+          "page": "BlackRose",
+          "translation": "黑玫瑰",
+          "translation_key": "Text_DesignData_Item_Item_BlackRose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SpentCandle",
+          "page": "SpentCandle",
+          "translation": "燃尽的蜡烛",
+          "translation_key": "Text_DesignData_Item_Item_SpentCandle",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Cloak_All",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Cloak_All",
+      "translation": "披风",
+      "translation_key": "df5.lootpool.Cloak_All",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RadiantCloak_4001",
+          "page": "RadiantCloak",
+          "translation": "光辉披风",
+          "translation_key": "Text_DesignData_Item_Item_RadiantCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "AdventurerCloak_4001",
+          "page": "AdventurerCloak",
+          "translation": "冒险者披风",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SplendidCloak_4001",
+          "page": "SplendidCloak",
+          "translation": "华丽披风",
+          "translation_key": "Text_DesignData_Item_Item_SplendidCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WatchmanCloak_4001",
+          "page": "WatchmanCloak",
+          "translation": "守望者披风",
+          "translation_key": "Text_DesignData_Item_Item_WatchmanCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MercurialCloak_4001",
+          "page": "MercurialCloak",
+          "translation": "水银披风",
+          "translation_key": "Text_DesignData_Item_Item_MercurialCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TatteredCloak_4001",
+          "page": "TatteredCloak",
+          "translation": "破旧披风",
+          "translation_key": "Text_DesignData_Item_Item_TatteredCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VigilantCloak_4001",
+          "page": "VigilantCloak",
+          "translation": "警惕披风",
+          "translation_key": "Text_DesignData_Item_Item_VigilantCloak_2001",
+          "suffix": "4001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_DemonExecutioner",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_DemonExecutioner",
+      "translation": "恶魔处刑者",
+      "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CrusaderHelm_2001",
+          "page": "CrusaderHelm",
+          "translation": "十字军巨盔",
+          "translation_key": "Text_DesingData_Item_Item_CrusaderHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Topfhelm_2001",
+          "page": "Topfhelm",
+          "translation": "圣殿巨盔",
+          "translation_key": "Text_DesingData_Item_Item_Topfhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Zweihander_2001",
+          "page": "Zweihander",
+          "translation": "巨剑",
+          "translation_key": "Text_DesignData_Item_Item_Zweihander_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GreatHelm_2001",
+          "page": "GreatHelm",
+          "translation": "巨盔",
+          "translation_key": "Text_DesingData_Item_Item_GreatHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlatePants_2001",
+          "page": "PlatePants",
+          "translation": "板甲裤",
+          "translation_key": "Text_DesignData_Item_Item_PlatePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Armet_2001",
+          "page": "Armet",
+          "translation": "武装盔",
+          "translation_key": "Text_DesignData_Item_Item_Armet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hounskull_2001",
+          "page": "Hounskull",
+          "translation": "狗面盔",
+          "translation_key": "Text_DesignData_Item_Item_Hounskull_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RivetedGloves_2001",
+          "page": "RivetedGloves",
+          "translation": "铆接手套",
+          "translation_key": "Text_DesignData_Item_Item_RivetedGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BoneHelm_2001",
+          "page": "BoneHelm",
+          "translation": "骨盔",
+          "translation_key": "Text_DesignData_Item_Item_BoneHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "DemonBlood",
+          "page": "DemonBlood",
+          "translation": "恶魔之血",
+          "translation_key": "Text_DesignData_Item_Item_DemonBlood",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TwistedAbyssHorn",
+          "page": "TwistedAbyssHorn",
+          "translation": "扭曲的深渊巨角",
+          "translation_key": "Text_DesignData_Item_Item_TwistedAbyssHorn",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MisshapenBladeShard",
+          "page": "MisshapenBladeShard",
+          "translation": "畸形刃片",
+          "translation_key": "Text_DesignData_Item_Item_MisshapenBladeShard",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "恶魔处刑者",
+        "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "BrokenTelescopeHead",
+  "translation": "坏掉的望远镜",
+  "translation_key": "Text_DesignData_Item_Item_BrokenTelescopeHead",
+  "category": "",
+  "variant_count": 1,
+  "monsters": [
+    "SeaWalker",
+    "SeaWalker_Hard",
+    "SeaWalker_VeryHard",
+    "TidewalkerClubfighter",
+    "TidewalkerSlinger",
+    "TidewalkerSpearer"
+  ],
+  "coords": [
+    {
+      "x": -3337.6357,
+      "y": 1135.7839,
+      "z": 1380.1427,
+      "yaw": 282.0,
+      "map": "ShipGraveyard_ElephantIsland",
+      "file": "ShipGraveyard_ElephantIsland_D.json",
+      "version": "(D)",
+      "label": "BrokenTelescopeHead"
+    },
+    {
+      "x": -1104.4727,
+      "y": 1327.1262,
+      "z": 67.23683,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_FloatingVillage",
+      "file": "ShipGraveyard_FloatingVillage_D.json",
+      "version": "(D)",
+      "label": "BrokenTelescopeHead"
+    },
+    {
+      "x": -5.945887,
+      "y": 3611.5984,
+      "z": 1323.329,
+      "yaw": 282.0,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "BrokenTelescopeHead"
+    },
+    {
+      "x": -3170.5254,
+      "y": 584.5029,
+      "z": 1312.8424,
+      "yaw": 301.7,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "BrokenTelescopeHead"
+    },
+    {
+      "x": -224.38176,
+      "y": 1581.3733,
+      "z": -966.50415,
+      "yaw": 47.1,
+      "map": "ShipGraveyard_PiratePrison",
+      "file": "ShipGraveyard_PiratePrison_D.json",
+      "version": "(D)",
+      "label": "BrokenTelescopeHead"
+    },
+    {
+      "x": -365.10062,
+      "y": -52.77862,
+      "z": -1799.8156,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SpawningPool",
+      "file": "ShipGraveyard_SpawningPool_D.json",
+      "version": "(D)",
+      "label": "BrokenTelescopeHead"
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "坏掉的望远镜",
+        "translation_key": "Text_DesignData_Item_Item_BrokenTelescopeHead",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

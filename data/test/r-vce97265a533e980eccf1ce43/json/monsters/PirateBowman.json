@@ -1,0 +1,367 @@
+{
+  "name": "PirateBowman",
+  "translation": "海盗弓手",
+  "translation_key": "Text_DesignData_Monster_Monster_PirateBowman",
+  "coords": [
+    {
+      "x": -132.42445,
+      "y": 2503.0576,
+      "z": 654.35693,
+      "yaw": 310.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": 255.2453,
+      "y": 2818.9893,
+      "z": 292.87253,
+      "yaw": 45.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": -315.0,
+      "y": 723.0,
+      "z": 1003.0002,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_HangingShip",
+      "file": "ShipGraveyard_HangingShip_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": -1005.0,
+      "y": 629.0,
+      "z": 1726.2009,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_HangingShip",
+      "file": "ShipGraveyard_HangingShip_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": -676.0,
+      "y": -61.0,
+      "z": 271.00226,
+      "yaw": 180.0,
+      "map": "ShipGraveyard_HangingShip",
+      "file": "ShipGraveyard_HangingShip_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": -143.1149,
+      "y": 2664.23,
+      "z": 385.0,
+      "yaw": 115.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": -3314.10254,
+      "y": 1170.3109,
+      "z": 400.0,
+      "yaw": 150.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "PirateBowman",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -3508.95825,
+      "y": 1282.8109,
+      "z": 400.0,
+      "yaw": 330.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "PirateBowman",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -2835.0,
+      "y": 3085.0,
+      "z": 995.0,
+      "yaw": 130.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    },
+    {
+      "x": -3695.0,
+      "y": 4195.0,
+      "z": 2070.0,
+      "yaw": 230.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "PirateBowman"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Plunder",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Plunder",
+      "translation": "Bundle Plunder",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "PearlNecklace_2001",
+          "page": "PearlNecklace",
+          "translation": "珍珠项链（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_PearlNecklace_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldChaliceA_2001",
+          "page": "GoldChaliceA",
+          "translation": "金圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldChaliceA_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCandleHolder_2001",
+          "page": "GoldCandleHolder",
+          "translation": "金烛台（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldCandleHolder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_SailorPocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_SailorPocket",
+      "translation": "Bundle Sailor Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RedApple",
+          "page": "RedApple",
+          "translation": "红苹果",
+          "translation_key": "Text_DesignData_Item_Item_RedApple",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_PirateBowman",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_PirateBowman",
+      "translation": "海盗弓手",
+      "translation_key": "Text_DesignData_Monster_Monster_PirateBowman",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "LooseTrousers_2001",
+          "page": "LooseTrousers",
+          "translation": "宽松长裤",
+          "translation_key": "Text_DesignData_Item_Item_LooseTrousers_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Coif_2001",
+          "page": "Coif",
+          "translation": "巫师帽",
+          "translation_key": "Text_DesignData_Item_Item_Coif_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ClothPants_2001",
+          "page": "ClothPants",
+          "translation": "布裤",
+          "translation_key": "Text_DesignData_Item_Item_ClothPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkgroveHood_2001",
+          "page": "DarkgroveHood",
+          "translation": "暗林兜帽",
+          "translation_key": "Text_DesignData_Item_Item_DarkgroveHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ForestHood_2001",
+          "page": "ForestHood",
+          "translation": "林地兜帽",
+          "translation_key": "Text_DesignData_Item_Item_ForestHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RangerHood_2001",
+          "page": "RangerHood",
+          "translation": "游侠兜帽",
+          "translation_key": "Text_DesignData_Item_Item_RangerHood_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrunkHose_2001",
+          "page": "TrunkHose",
+          "translation": "灯笼裤",
+          "translation_key": "Text_DesignData_Item_Item_TrunkHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherCap_2001",
+          "page": "LeatherCap",
+          "translation": "皮帽",
+          "translation_key": "Text_DesignData_Item_Item_LeatherCap_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedLeggings_2001",
+          "page": "ButtonedLeggings",
+          "translation": "纽扣护腿",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longbow_2001",
+          "page": "Longbow",
+          "translation": "长弓",
+          "translation_key": "Text_DesignData_Item_Item_Longbow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Arrow_2001",
+          "page": "Arrow",
+          "translation": "箭",
+          "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Quiver_2001",
+          "page": "Quiver",
+          "translation": "箭袋",
+          "translation_key": "Text_DesignData_Item_Item_Quiver_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_1001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldNauticalChartFragment",
+          "page": "OldNauticalChartFragment",
+          "translation": "旧航海图残页",
+          "translation_key": "Text_DesignData_Item_Item_OldNauticalChartFragment",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "NavigationalCompass",
+          "page": "NavigationalCompass",
+          "translation": "航海罗盘",
+          "translation_key": "Text_DesignData_Item_Item_NavigationalCompass",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "海盗弓手",
+        "translation_key": "Text_DesignData_Monster_Monster_PirateBowman",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

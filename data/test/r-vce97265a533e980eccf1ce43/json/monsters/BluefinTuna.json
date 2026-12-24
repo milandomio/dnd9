@@ -1,0 +1,155 @@
+{
+  "name": "BluefinTuna",
+  "translation": "蓝鳍金枪鱼",
+  "translation_key": "Text_DesignData_Monster_Monster_BluefinTuna",
+  "coords": [
+    {
+      "x": -1055.0,
+      "y": 185.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_05",
+      "file": "ShipGraveyard_Empty_05_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -1055.0,
+      "y": 290.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_05",
+      "file": "ShipGraveyard_Empty_05_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -1055.0,
+      "y": 395.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_05",
+      "file": "ShipGraveyard_Empty_05_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -1055.0,
+      "y": 495.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_05",
+      "file": "ShipGraveyard_Empty_05_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -1055.0,
+      "y": 595.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_05",
+      "file": "ShipGraveyard_Empty_05_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -295.0,
+      "y": -565.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_08",
+      "file": "ShipGraveyard_Empty_08_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -295.0,
+      "y": -460.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_08",
+      "file": "ShipGraveyard_Empty_08_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -295.0,
+      "y": -355.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_08",
+      "file": "ShipGraveyard_Empty_08_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -295.0,
+      "y": -255.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_08",
+      "file": "ShipGraveyard_Empty_08_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    },
+    {
+      "x": -295.0,
+      "y": -155.0,
+      "z": -385.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_08",
+      "file": "ShipGraveyard_Empty_08_D.json",
+      "version": "(D)",
+      "label": "BluefinTuna"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Emerald_1001",
+          "page": "Emerald",
+          "translation": "翡翠",
+          "translation_key": "Text_DesignData_Item_Item_Emerald_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Seashell",
+          "page": "Seashell",
+          "translation": "贝壳",
+          "translation_key": "Text_DesignData_Item_Item_Seashell",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Murex",
+          "page": "Murex",
+          "translation": "骨螺",
+          "translation_key": "Text_DesignData_Item_Item_Murex",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "蓝鳍金枪鱼",
+        "translation_key": "Text_DesignData_Monster_Monster_BluefinTuna",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

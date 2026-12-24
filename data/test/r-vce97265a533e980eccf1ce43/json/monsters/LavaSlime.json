@@ -1,0 +1,886 @@
+{
+  "name": "LavaSlime",
+  "translation": "熔岩史莱姆",
+  "translation_key": "Text_DesignData_Monster_Monster_LavaSlime",
+  "coords": [
+    {
+      "x": 150.0,
+      "y": 1190.0,
+      "z": 205.0,
+      "yaw": 60.0,
+      "map": "Firedeep_BurningCourt",
+      "file": "Firedeep_BurningCourt_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": -1325.0,
+      "y": 175.0,
+      "z": 205.0,
+      "yaw": 60.0,
+      "map": "Firedeep_BurningCourt",
+      "file": "Firedeep_BurningCourt_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": -790.0,
+      "y": -630.0,
+      "z": -455.0,
+      "yaw": 0.0,
+      "map": "Firedeep_BurningPond",
+      "file": "Firedeep_BurningPond_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": 75.0,
+      "y": -85.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "Firedeep_BurningPond",
+      "file": "Firedeep_BurningPond_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": -105.0,
+      "y": 40.0,
+      "z": 10.0,
+      "yaw": 0.0,
+      "map": "Firedeep_BurningPond",
+      "file": "Firedeep_BurningPond_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": -50.0,
+      "y": -50.0,
+      "z": 0.31406483,
+      "yaw": 0.0,
+      "map": "Firedeep_DripstoneHollow",
+      "file": "Firedeep_DripstoneHollow_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": 400.0,
+      "y": -1370.0,
+      "z": 900.0,
+      "yaw": 0.0,
+      "map": "Firedeep_DripstoneHollow",
+      "file": "Firedeep_DripstoneHollow_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": -805.0,
+      "y": 320.0,
+      "z": 2.5069892,
+      "yaw": 0.0,
+      "map": "Firedeep_DwarvenLockWay",
+      "file": "Firedeep_DwarvenLockWay_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": -5.0,
+      "y": 125.0,
+      "z": 410.0,
+      "yaw": 0.0,
+      "map": "Firedeep_FallenRampart",
+      "file": "Firedeep_FallenRampart_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": 495.0,
+      "y": 445.0,
+      "z": -19.626620000000003,
+      "yaw": 0.0,
+      "map": "Firedeep_FallenRampart",
+      "file": "Firedeep_FallenRampart_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -475.0,
+      "y": 445.0,
+      "z": -15.957625999999998,
+      "yaw": 0.0,
+      "map": "Firedeep_FallenRampart",
+      "file": "Firedeep_FallenRampart_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 5.0,
+      "y": 1035.0,
+      "z": -26.975525,
+      "yaw": 0.0,
+      "map": "Firedeep_MagmaFalls",
+      "file": "Firedeep_MagmaFalls_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": 1250.0,
+      "y": 1200.0,
+      "z": 450.0,
+      "yaw": 0.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -2.3654439999999965,
+      "y": -19.43651,
+      "z": 59.3698281,
+      "yaw": 225.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -1300.0,
+      "y": -1200.0,
+      "z": 450.0,
+      "yaw": 0.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -730.0,
+      "y": 745.0,
+      "z": -50.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SinkingPlaza",
+      "file": "Firedeep_SinkingPlaza_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": 685.0,
+      "y": -785.0,
+      "z": -50.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SinkingPlaza",
+      "file": "Firedeep_SinkingPlaza_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "sub_group_parent": "BP_SubGroup_C_1",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LavaSlime",
+          "name": "熔岩史莱姆"
+        }
+      ],
+      "parent_pool_size": 1,
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -685.0,
+      "y": 790.0,
+      "z": -50.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SinkingPlaza",
+      "file": "Firedeep_SinkingPlaza_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "sub_group_parent": "BP_SubGroup_C_2",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LavaSlime",
+          "name": "熔岩史莱姆"
+        }
+      ],
+      "parent_pool_size": 1,
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -790.0,
+      "y": 680.0,
+      "z": -50.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SinkingPlaza",
+      "file": "Firedeep_SinkingPlaza_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "sub_group_parent": "BP_SubGroup_C_2",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LavaSlime",
+          "name": "熔岩史莱姆"
+        }
+      ],
+      "parent_pool_size": 1,
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": 745.0,
+      "y": -730.0,
+      "z": -50.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SinkingPlaza",
+      "file": "Firedeep_SinkingPlaza_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": 805.0,
+      "y": -585.0,
+      "z": -50.0,
+      "yaw": 0.0,
+      "map": "Firedeep_SinkingPlaza",
+      "file": "Firedeep_SinkingPlaza_D.json",
+      "version": "(D)",
+      "label": "LavaSlime",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "sub_group_parent": "BP_SubGroup_C_1",
+      "sub_pool_size": 1,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_LavaSlime",
+          "name": "熔岩史莱姆"
+        }
+      ],
+      "parent_pool_size": 1,
+      "variant_count": 3,
+      "variant_names": []
+    },
+    {
+      "x": -740.0,
+      "y": -508.0,
+      "z": -94.0,
+      "yaw": 0.0,
+      "map": "Firedeep_StonepillarHall",
+      "file": "Firedeep_StonepillarHall_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    },
+    {
+      "x": 691.0,
+      "y": 553.0,
+      "z": -94.0,
+      "yaw": 0.0,
+      "map": "Firedeep_StonepillarHall",
+      "file": "Firedeep_StonepillarHall_D.json",
+      "version": "(D)",
+      "label": "LavaSlime"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_UnmeltedScrap",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_UnmeltedScrap",
+      "translation": "Bundle Unmelted Scrap",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IronPowder_2001",
+          "page": "IronPowder",
+          "translation": "铁粉",
+          "translation_key": "Text_DesignData_Item_Item_IronPowder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RustyBrokenSword",
+          "page": "RustyBrokenSword",
+          "translation": "生锈的断剑",
+          "translation_key": "Text_DesignData_Item_Item_RustyBrokenSword",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmorScrap",
+          "page": "ArmorScrap",
+          "translation": "盔甲碎片",
+          "translation_key": "Text_DesignData_Item_Item_ArmorScrap",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BronzeScale",
+          "page": "BronzeScale",
+          "translation": "青铜天秤",
+          "translation_key": "Text_DesignData_Item_Item_BronzeScale",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Swallowed_IronGear",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Swallowed_IronGear",
+      "translation": "Swallowed Iron Gear",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "FellingAxe_2001",
+          "page": "FellingAxe",
+          "translation": "伐木斧",
+          "translation_key": "Text_DesignData_Item_Item_FellingAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Glaive_2001",
+          "page": "Glaive",
+          "translation": "偃月刀",
+          "translation_key": "Text_DesignData_Item_Item_Glaive_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "KrisDagger_2001",
+          "page": "KrisDagger",
+          "translation": "克里斯匕首",
+          "translation_key": "Text_DesignData_Item_Item_KrisDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ChampionArmor_2001",
+          "page": "ChampionArmor",
+          "translation": "冠军铠甲",
+          "translation_key": "Text_DesignData_Item_Item_ChampionArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Gjermundbu_2001",
+          "page": "Gjermundbu",
+          "translation": "北境战盔",
+          "translation_key": "Text_DesignData_Item_Item_Gjermundbu_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "NormanNasalHelm_2001",
+          "page": "NormanNasalHelm",
+          "translation": "北境护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_NormanNasalHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrusaderHelm_2001",
+          "page": "CrusaderHelm",
+          "translation": "十字军巨盔",
+          "translation_key": "Text_DesingData_Item_Item_CrusaderHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrusaderArmor_2001",
+          "page": "CrusaderArmor",
+          "translation": "十字军铠甲",
+          "translation_key": "Text_DesignData_Item_Item_CrusaderArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VisoredSallet_2001",
+          "page": "VisoredSallet",
+          "translation": "半遮面轻盔",
+          "translation_key": "Text_DesingData_Item_Item_VisoredSallet_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CastillonDagger_2001",
+          "page": "CastillonDagger",
+          "translation": "卡斯蒂永匕首",
+          "translation_key": "Text_DesignData_Item_Item_CastillonDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DoubleAxe_2001",
+          "page": "DoubleAxe",
+          "translation": "双刃斧",
+          "translation_key": "Text_DesignData_Item_Item_DoubleAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Topfhelm_2001",
+          "page": "Topfhelm",
+          "translation": "圣殿巨盔",
+          "translation_key": "Text_DesingData_Item_Item_Topfhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TemplarArmor_2001",
+          "page": "TemplarArmor",
+          "translation": "圣殿铠甲",
+          "translation_key": "Text_DesignData_Item_Item_TemplarArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "KettleHat_2001",
+          "page": "KettleHat",
+          "translation": "壶盔",
+          "translation_key": "Text_DesignData_Item_Item_KettleHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WarMaul_2001",
+          "page": "WarMaul",
+          "translation": "大铁锤",
+          "translation_key": "Text_DesignData_Item_Item_WarMaul_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Buckler_2001",
+          "page": "Buckler",
+          "translation": "小圆盾",
+          "translation_key": "Text_DesignData_Item_Item_Buckler_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BarbutaHelm_2001",
+          "page": "BarbutaHelm",
+          "translation": "尖顶盔",
+          "translation_key": "Text_DesignData_Item_Item_BarbutaHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Zweihander_2001",
+          "page": "Zweihander",
+          "translation": "巨剑",
+          "translation_key": "Text_DesignData_Item_Item_Zweihander_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GreatHelm_2001",
+          "page": "GreatHelm",
+          "translation": "巨盔",
+          "translation_key": "Text_DesingData_Item_Item_GreatHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OpenSallet_2001",
+          "page": "OpenSallet",
+          "translation": "开面轻盔",
+          "translation_key": "Text_DesingData_Item_Item_OpenSallet_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Falchion_2001",
+          "page": "Falchion",
+          "translation": "弯刃大刀",
+          "translation_key": "Text_DesignData_Item_Item_Falchion_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BattleAxe_2001",
+          "page": "BattleAxe",
+          "translation": "战斗斧",
+          "translation_key": "Text_DesignData_Item_Item_BattleAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "WarHammer_2001",
+          "page": "WarHammer",
+          "translation": "战锤",
+          "translation_key": "Text_DesignData_Item_Item_WarHammer_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HandCannon_2001",
+          "page": "HandCannon",
+          "translation": "手铳",
+          "translation_key": "Text_DesignData_Item_Item_HandCannon_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeaterShield_2001",
+          "page": "HeaterShield",
+          "translation": "斗盾",
+          "translation_key": "Text_DesignData_Item_Item_HeaterShield_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MorningStar_2001",
+          "page": "MorningStar",
+          "translation": "晨星",
+          "translation_key": "Text_DesignData_Item_Item_MorningStar_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bardiche_2001",
+          "page": "Bardiche",
+          "translation": "月刃斧",
+          "translation_key": "Text_DesignData_Item_Item_Bardiche_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RondelDagger_2001",
+          "page": "RondelDagger",
+          "translation": "朗德尔匕首",
+          "translation_key": "Text_DesignData_Item_Item_RondelDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LanternShield_2001",
+          "page": "LanternShield",
+          "translation": "机关盾",
+          "translation_key": "Text_DesignData_Item_Item_LanternShield_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlatePants_2001",
+          "page": "PlatePants",
+          "translation": "板甲裤",
+          "translation_key": "Text_DesignData_Item_Item_PlatePants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "PlateBoots_2001",
+          "page": "PlateBoots",
+          "translation": "板甲靴",
+          "translation_key": "Text_DesignData_Item_Item_PlateBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ArmingSword_2001",
+          "page": "ArmingSword",
+          "translation": "武装剑",
+          "translation_key": "Text_DesignData_Item_Item_ArmingSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Armet_2001",
+          "page": "Armet",
+          "translation": "武装盔",
+          "translation_key": "Text_DesignData_Item_Item_Armet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FlangedMace_2001",
+          "page": "FlangedMace",
+          "translation": "法兰锤",
+          "translation_key": "Text_DesignData_Item_Item_FlangedMace_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Cutlass_2001",
+          "page": "Cutlass",
+          "translation": "海盗弯刀",
+          "translation_key": "Text_DesignData_Item_Item_Cutlass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hounskull_2001",
+          "page": "Hounskull",
+          "translation": "狗面盔",
+          "translation_key": "Text_DesignData_Item_Item_Hounskull_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ShortSword_2001",
+          "page": "ShortSword",
+          "translation": "短剑",
+          "translation_key": "Text_DesignData_Item_Item_ShortSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hatchet_2001",
+          "page": "Hatchet",
+          "translation": "短柄斧",
+          "translation_key": "Text_DesignData_Item_Item_Hatchet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FineCuirass_2001",
+          "page": "FineCuirass",
+          "translation": "精美胸甲",
+          "translation_key": "Text_DesignData_Item_Item_FineCuirass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Rapier_2001",
+          "page": "Rapier",
+          "translation": "细剑",
+          "translation_key": "Text_DesignData_Item_Item_Rapier_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingSword_2001",
+          "page": "VikingSword",
+          "translation": "维京剑",
+          "translation_key": "Text_DesignData_Item_Item_VikingSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingHelm_2001",
+          "page": "VikingHelm",
+          "translation": "维京战盔",
+          "translation_key": "Text_DesignData_Item_Item_VikingHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VisoredBarbutaHelm_2001",
+          "page": "VisoredBarbutaHelm",
+          "translation": "覆面尖顶盔",
+          "translation_key": "Text_DesignData_Item_Item_VisoredBarbutaHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightGauntlets_2001",
+          "page": "LightGauntlets",
+          "translation": "轻型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_LightGauntlets_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Sallet_2001",
+          "page": "Sallet",
+          "translation": "轻盔",
+          "translation_key": "Text_DesingData_Item_Item_Sallet_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyGauntlet_2001",
+          "page": "HeavyGauntlet",
+          "translation": "重型板甲护手",
+          "translation_key": "Text_DesignData_Item_Item_HeavyGauntlet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyBoots_2001",
+          "page": "HeavyBoots",
+          "translation": "重型长靴",
+          "translation_key": "Text_DesignData_Item_Item_HeavyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RivetedGloves_2001",
+          "page": "RivetedGloves",
+          "translation": "铆接手套",
+          "translation_key": "Text_DesignData_Item_Item_RivetedGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spangenhelm_2001",
+          "page": "Spangenhelm",
+          "translation": "铆钉护鼻盔",
+          "translation_key": "Text_DesingData_Item_Item_Spangenhelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ChapelDeFer_2001",
+          "page": "ChapelDeFer",
+          "translation": "锅盔",
+          "translation_key": "Text_DesignData_Item_Item_ChapelDeFer_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StilettoDagger_2001",
+          "page": "StilettoDagger",
+          "translation": "锥刺匕首",
+          "translation_key": "Text_DesignData_Item_Item_StilettoDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Longsword_2001",
+          "page": "Longsword",
+          "translation": "长剑",
+          "translation_key": "Text_DesignData_Item_Item_Longsword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Halberd_2001",
+          "page": "Halberd",
+          "translation": "长戟",
+          "translation_key": "Text_DesignData_Item_Item_Halberd_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Spear_2001",
+          "page": "Spear",
+          "translation": "长矛",
+          "translation_key": "Text_DesignData_Item_Item_Spear_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HorsemansAxe_2001",
+          "page": "HorsemansAxe",
+          "translation": "骑士斧",
+          "translation_key": "Text_DesignData_Item_Item_HorsemansAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ScaledArmor_2001",
+          "page": "ScaledArmor",
+          "translation": "鳞甲",
+          "translation_key": "Text_DesignData_Item_Item_ScaledArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkPlateArmor_2001",
+          "page": "DarkPlateArmor",
+          "translation": "黑暗板甲",
+          "translation_key": "Text_DesignData_Item_Item_DarkPlateArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkCuirass_2001",
+          "page": "DarkCuirass",
+          "translation": "黑暗胸甲",
+          "translation_key": "Text_DesignData_Item_Item_DarkCuirass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Bolt_2001",
+          "page": "Bolt",
+          "translation": "弩矢",
+          "translation_key": "Text_DesignData_Item_Item_Bolt_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Arrow_2001",
+          "page": "Arrow",
+          "translation": "箭",
+          "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StoneFragment",
+          "page": "StoneFragment",
+          "translation": "小碎石",
+          "translation_key": "Text_DesignData_Item_Item_StoneFragment",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "MagmaEssence",
+          "page": "MagmaEssence",
+          "translation": "岩浆精华",
+          "translation_key": "Text_DesignData_Item_Item_MagmaEssence",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SulfurSaliva",
+          "page": "SulfurSaliva",
+          "translation": "硫磺唾液",
+          "translation_key": "Text_DesignData_Item_Item_SulfurSaliva",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "FireDeep": [
+      {
+        "translation": "熔岩史莱姆",
+        "translation_key": "Text_DesignData_Monster_Monster_LavaSlime",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

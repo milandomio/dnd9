@@ -1,0 +1,385 @@
+{
+  "name": "GoblinArcher",
+  "translation": "哥布林弓手",
+  "translation_key": "Text_DesignData_Monster_Monster_GoblinArcher",
+  "coords": [
+    {
+      "x": 641.72485,
+      "y": -342.25842,
+      "z": 0.0,
+      "yaw": 80.0,
+      "map": "Cave_Valley",
+      "file": "Cave_Valley_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    },
+    {
+      "x": 38.99999799999998,
+      "y": -191.0,
+      "z": -11.767966000000001,
+      "yaw": 180.0,
+      "map": "CavernLake_02",
+      "file": "CavernLake_02_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher",
+      "group_parent": "BP_GameSpawnerGroup_C_3",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_GoblinArcher",
+          "name": "哥布林弓手"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_GoblinWarrior",
+          "name": "哥布林战士"
+        }
+      ]
+    },
+    {
+      "x": 640.6413,
+      "y": -349.9334,
+      "z": -400.0,
+      "yaw": 70.0,
+      "map": "GoblinJail_Center",
+      "file": "GoblinJail_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    },
+    {
+      "x": 1228.2703,
+      "y": -393.05533,
+      "z": -400.0,
+      "yaw": 70.0,
+      "map": "GoblinJail_Center",
+      "file": "GoblinJail_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    },
+    {
+      "x": 1360.0,
+      "y": 252.85301,
+      "z": -384.10046,
+      "yaw": 160.0,
+      "map": "GoblinJail_Center",
+      "file": "GoblinJail_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    },
+    {
+      "x": -803.068,
+      "y": -703.3091,
+      "z": -539.9999,
+      "yaw": 65.0,
+      "map": "GoblinMineCenter_01",
+      "file": "GoblinMineCenter_01_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    },
+    {
+      "x": 120.0,
+      "y": 1040.0,
+      "z": 200.0001,
+      "yaw": 350.0,
+      "map": "HideoutCave_Center",
+      "file": "HideoutCave_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    },
+    {
+      "x": 1379.1334,
+      "y": 159.2963,
+      "z": -399.9999,
+      "yaw": 230.0,
+      "map": "StoneGrave_Center",
+      "file": "StoneGrave_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinArcher"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Pocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Pocket",
+      "translation": "Bundle Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CampfireKit_2001",
+          "page": "CampfireKit",
+          "translation": "营火工具",
+          "translation_key": "Text_DesignData_Item_Item_CampfireKit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RedApple",
+          "page": "RedApple",
+          "translation": "红苹果",
+          "translation_key": "Text_DesignData_Item_Item_RedApple",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Stolen",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Stolen",
+      "translation": "Bundle Stolen",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBangle1B_2001",
+          "page": "GoldBangle1B",
+          "translation": "简约金手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1B_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2D_2001",
+          "page": "GoldBangle2D",
+          "translation": "细长手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2D_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_GoblinArcher",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_GoblinArcher",
+      "translation": "哥布林弓手",
+      "translation_key": "Text_DesignData_Monster_Monster_GoblinArcher",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RuggedBoots_2001",
+          "page": "RuggedBoots",
+          "translation": "加固长靴",
+          "translation_key": "Text_DesignData_Item_Item_RuggedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DashingBoots_2001",
+          "page": "DashingBoots",
+          "translation": "华丽长靴",
+          "translation_key": "Text_DesignData_Item_Item_DashingBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Chaperon_2001",
+          "page": "Chaperon",
+          "translation": "头巾帽",
+          "translation_key": "Text_DesignData_Item_Item_Chaperon_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherBonnet_2001",
+          "page": "LeatherBonnet",
+          "translation": "无檐羽毛帽",
+          "translation_key": "Text_DesignData_Item_Item_LeatherBonnet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "DarkleafBoots_2001",
+          "page": "DarkleafBoots",
+          "translation": "暗叶靴子",
+          "translation_key": "Text_DesignData_Item_Item_DarkleafBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ForestBoots_2001",
+          "page": "ForestBoots",
+          "translation": "林地靴子",
+          "translation_key": "Text_DesignData_Item_Item_ForestBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrapperHat_2001",
+          "page": "TrapperHat",
+          "translation": "猎人帽",
+          "translation_key": "Text_DesignData_Item_Item_TrapperHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SurvivalBow_2001",
+          "page": "SurvivalBow",
+          "translation": "生存弓",
+          "translation_key": "Text_DesignData_Item_Item_SurvivalBow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "StitchedTurnshoe_2001",
+          "page": "StitchedTurnshoe",
+          "translation": "缝合翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_StitchedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FeatheredHat_2001",
+          "page": "FeatheredHat",
+          "translation": "羽毛帽",
+          "translation_key": "Text_DesignData_Item_Item_FeatheredHat_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Pigache_2001",
+          "page": "Pigache",
+          "translation": "翘头鞋",
+          "translation_key": "Text_DesignData_Item_Item_Pigache_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LightfootBoots_2001",
+          "page": "LightfootBoots",
+          "translation": "轻便长靴",
+          "translation_key": "Text_DesignData_Item_Item_LightfootBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bycocket_2001",
+          "page": "Bycocket",
+          "translation": "鸟嘴帽",
+          "translation_key": "Text_DesignData_Item_Item_Bycocket_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Arrow_2001",
+          "page": "Arrow",
+          "translation": "箭",
+          "translation_key": "Text_DesignData_Item_Item_Arrow_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Quiver_2001",
+          "page": "Quiver",
+          "translation": "箭袋",
+          "translation_key": "Text_DesignData_Item_Item_Quiver_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MoldyBread",
+          "page": "MoldyBread",
+          "translation": "发霉的面包",
+          "translation_key": "Text_DesignData_Item_Item_MoldyBread",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoblinEars",
+          "page": "GoblinEars",
+          "translation": "哥布林耳朵",
+          "translation_key": "Text_DesignData_Item_Item_GoblinEars",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bowstring",
+          "page": "Bowstring",
+          "translation": "弓弦",
+          "translation_key": "Text_DesignData_Item_Item_Bowstring",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "哥布林弓手",
+        "translation_key": "Text_DesignData_Monster_Monster_GoblinArcher",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

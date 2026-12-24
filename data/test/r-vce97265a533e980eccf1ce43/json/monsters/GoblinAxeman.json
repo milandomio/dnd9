@@ -1,0 +1,426 @@
+{
+  "name": "GoblinAxeman",
+  "translation": "哥布林斧手",
+  "translation_key": "Text_DesignData_Monster_Monster_GoblinAxeman",
+  "coords": [
+    {
+      "x": 836.10675,
+      "y": -1206.6754,
+      "z": -959.9999,
+      "yaw": 125.0,
+      "map": "CaveTown",
+      "file": "CaveTown_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 635.0,
+      "y": 1095.0,
+      "z": -959.9999,
+      "yaw": 270.0,
+      "map": "CaveTown",
+      "file": "CaveTown_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": -1034.7546,
+      "y": -683.12,
+      "z": 9.366531e-05,
+      "yaw": 240.0,
+      "map": "Cave_PitHall",
+      "file": "Cave_PitHall_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": -963.75464,
+      "y": 587.88,
+      "z": 9.4e-05,
+      "yaw": 240.0,
+      "map": "Cave_PitHall",
+      "file": "Cave_PitHall_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": -544.75464,
+      "y": 963.88,
+      "z": 9.4e-05,
+      "yaw": 240.0,
+      "map": "Cave_PitHall",
+      "file": "Cave_PitHall_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 1180.6477399999999,
+      "y": -303.49335,
+      "z": -510.0,
+      "yaw": 160.0,
+      "map": "CavernLake_02",
+      "file": "CavernLake_02_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman",
+      "group_parent": "BP_GameSpawnerGroup_C_1"
+    },
+    {
+      "x": 126.50655,
+      "y": -25.33064,
+      "z": 0.0001,
+      "yaw": 210.0,
+      "map": "GoblinCaveCorner_01",
+      "file": "GoblinCaveCorner_01_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 1207.6614,
+      "y": -141.2083,
+      "z": -399.9999,
+      "yaw": 230.0,
+      "map": "GoblinCaveCorner_01",
+      "file": "GoblinCaveCorner_01_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 738.0,
+      "y": -159.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "GoblinJail_Center",
+      "file": "GoblinJail_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": -1108.7546,
+      "y": -1243.12,
+      "z": -6.761496,
+      "yaw": 240.0,
+      "map": "GoblinMineCenter_01",
+      "file": "GoblinMineCenter_01_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 465.74533,
+      "y": -977.2873,
+      "z": -539.9999,
+      "yaw": 240.0,
+      "map": "GoblinMineCenter_01",
+      "file": "GoblinMineCenter_01_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 1140.7454,
+      "y": 191.84702,
+      "z": -539.9999,
+      "yaw": 305.0,
+      "map": "GoblinMineCenter_01",
+      "file": "GoblinMineCenter_01_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 495.0,
+      "y": 175.0,
+      "z": -400.0,
+      "yaw": 205.0,
+      "map": "HideoutCave_Center",
+      "file": "HideoutCave_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    },
+    {
+      "x": 1160.0,
+      "y": -320.0,
+      "z": 0.0,
+      "yaw": 180.0,
+      "map": "HideoutCave_Center",
+      "file": "HideoutCave_Center_D.json",
+      "version": "(D)",
+      "label": "GoblinAxeman"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Pocket",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Pocket",
+      "translation": "Bundle Pocket",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CampfireKit_2001",
+          "page": "CampfireKit",
+          "translation": "营火工具",
+          "translation_key": "Text_DesignData_Item_Item_CampfireKit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ale_2001",
+          "page": "Ale",
+          "translation": "麦酒",
+          "translation_key": "Text_DesignData_Item_Item_Ale_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RedApple",
+          "page": "RedApple",
+          "translation": "红苹果",
+          "translation_key": "Text_DesignData_Item_Item_RedApple",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_Stolen",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Stolen",
+      "translation": "Bundle Stolen",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBangle1B_2001",
+          "page": "GoldBangle1B",
+          "translation": "简约金手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1B_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2D_2001",
+          "page": "GoldBangle2D",
+          "translation": "细长手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2D_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_GoblinAxeman",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_GoblinAxeman",
+      "translation": "哥布林斧手",
+      "translation_key": "Text_DesignData_Monster_Monster_GoblinAxeman",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "FellingAxe_2001",
+          "page": "FellingAxe",
+          "translation": "伐木斧",
+          "translation_key": "Text_DesignData_Item_Item_FellingAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "AdventurerBoots_2001",
+          "page": "AdventurerBoots",
+          "translation": "冒险者长靴",
+          "translation_key": "Text_DesignData_Item_Item_AdventurerBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GlovesOfUtility_2001",
+          "page": "GlovesOfUtility",
+          "translation": "实用手套",
+          "translation_key": "Text_DesignData_Item_Item_GlovesOfUtility_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "RawhideGloves_2001",
+          "page": "RawhideGloves",
+          "translation": "生皮手套",
+          "translation_key": "Text_DesignData_Item_Item_RawhideGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherCap_2001",
+          "page": "LeatherCap",
+          "translation": "皮帽",
+          "translation_key": "Text_DesignData_Item_Item_LeatherCap_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherGloves_2001",
+          "page": "LeatherGloves",
+          "translation": "皮革手套",
+          "translation_key": "Text_DesignData_Item_Item_LeatherGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Hatchet_2001",
+          "page": "Hatchet",
+          "translation": "短柄斧",
+          "translation_key": "Text_DesignData_Item_Item_Hatchet_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LowBoots_2001",
+          "page": "LowBoots",
+          "translation": "短靴",
+          "translation_key": "Text_DesignData_Item_Item_LowBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SturdyBoots_2001",
+          "page": "SturdyBoots",
+          "translation": "粗厚皮靴",
+          "translation_key": "Text_DesignData_Item_Item_SturdyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LacedTurnshoe_2001",
+          "page": "LacedTurnshoe",
+          "translation": "系带翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_LacedTurnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedBoots_2001",
+          "page": "ButtonedBoots",
+          "translation": "纽扣长靴",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CuffedBoots_2001",
+          "page": "CuffedBoots",
+          "translation": "翻边皮靴",
+          "translation_key": "Text_DesignData_Item_Item_CuffedBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Turnshoe_2001",
+          "page": "Turnshoe",
+          "translation": "翻面鞋",
+          "translation_key": "Text_DesignData_Item_Item_Turnshoe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HorsemansAxe_2001",
+          "page": "HorsemansAxe",
+          "translation": "骑士斧",
+          "translation_key": "Text_DesignData_Item_Item_HorsemansAxe_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ElkwoodGloves_2001",
+          "page": "ElkwoodGloves",
+          "translation": "鹿角木手套",
+          "translation_key": "Text_DesignData_Item_Item_ElkwoodGloves_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "MoldyBread",
+          "page": "MoldyBread",
+          "translation": "发霉的面包",
+          "translation_key": "Text_DesignData_Item_Item_MoldyBread",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "GoblinEars",
+          "page": "GoblinEars",
+          "translation": "哥布林耳朵",
+          "translation_key": "Text_DesignData_Item_Item_GoblinEars",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "GoblinCave": [
+      {
+        "translation": "哥布林斧手",
+        "translation_key": "Text_DesignData_Monster_Monster_GoblinAxeman",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

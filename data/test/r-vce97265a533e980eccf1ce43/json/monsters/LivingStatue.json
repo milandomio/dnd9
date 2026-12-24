@@ -1,0 +1,169 @@
+{
+  "name": "LivingStatue",
+  "translation": "石像鬼",
+  "translation_key": "Text_DesignData_Monster_Monster_LivingStatue",
+  "coords": [
+    {
+      "x": 200.00000000000009,
+      "y": 0.0,
+      "z": -200.0,
+      "yaw": 185.0,
+      "map": "Inferno_Drain",
+      "file": "Inferno_Drain_D.json",
+      "version": "(D)",
+      "label": "LivingStatue",
+      "group_parent": "BP_GameSpawnerGroup_C_2"
+    },
+    {
+      "x": -205.0,
+      "y": 10.0,
+      "z": -200.0,
+      "yaw": 0.0,
+      "map": "Inferno_Drain",
+      "file": "Inferno_Drain_D.json",
+      "version": "(D)",
+      "label": "LivingStatue",
+      "group_parent": "BP_GameSpawnerGroup_C_1"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_OreVein",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_OreVein",
+      "translation": "Bundle Ore Vein",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CopperOres_3001",
+          "page": "CopperOres",
+          "translation": "铜矿",
+          "translation_key": "Text_DesignData_Item_Item_CopperOres_3001",
+          "suffix": "3001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TinOres_3001",
+          "page": "TinOres",
+          "translation": "锡矿石",
+          "translation_key": "Text_DesignData_Item_Item_TinOres_3001",
+          "suffix": "3001",
+          "luck_grade": 0
+        },
+        {
+          "name": "IronOres_2001",
+          "page": "IronOres",
+          "translation": "铁矿",
+          "translation_key": "Text_DesignData_Item_Item_IronOres_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "IronPowder_2001",
+          "page": "IronPowder",
+          "translation": "铁粉",
+          "translation_key": "Text_DesignData_Item_Item_IronPowder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_LivingStatue",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_LivingStatue",
+      "translation": "石像鬼",
+      "translation_key": "Text_DesignData_Monster_Monster_LivingStatue",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Glaive_2001",
+          "page": "Glaive",
+          "translation": "偃月刀",
+          "translation_key": "Text_DesignData_Item_Item_Glaive_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrusaderHelm_2001",
+          "page": "CrusaderHelm",
+          "translation": "十字军巨盔",
+          "translation_key": "Text_DesingData_Item_Item_CrusaderHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CrusaderArmor_2001",
+          "page": "CrusaderArmor",
+          "translation": "十字军铠甲",
+          "translation_key": "Text_DesignData_Item_Item_CrusaderArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TemplarArmor_2001",
+          "page": "TemplarArmor",
+          "translation": "圣殿铠甲",
+          "translation_key": "Text_DesignData_Item_Item_TemplarArmor_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GreatHelm_2001",
+          "page": "GreatHelm",
+          "translation": "巨盔",
+          "translation_key": "Text_DesingData_Item_Item_GreatHelm_1001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Halberd_2001",
+          "page": "Halberd",
+          "translation": "长戟",
+          "translation_key": "Text_DesignData_Item_Item_Halberd_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "StoneFragment",
+          "page": "StoneFragment",
+          "translation": "小碎石",
+          "translation_key": "Text_DesignData_Item_Item_StoneFragment",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Pebble",
+          "page": "Pebble",
+          "translation": "鹅卵石",
+          "translation_key": "Text_DesignData_Item_Item_Pebble",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "石像鬼",
+        "translation_key": "Text_DesignData_Monster_Monster_LivingStatue",
+        "spawn_rate": 85.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

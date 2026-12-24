@@ -1,0 +1,274 @@
+{
+  "name": "Yeti",
+  "translation": "冰雪巨猿",
+  "translation_key": "Text_DesignData_Monster_Monster_Yeti",
+  "coords": [
+    {
+      "x": -14.99999,
+      "y": 279.0,
+      "z": 8.5e-05,
+      "yaw": 90.0,
+      "map": "IceCave_Altar",
+      "file": "IceCave_Altar_D.json",
+      "version": "(D)",
+      "label": "Yeti"
+    },
+    {
+      "x": -783.0,
+      "y": 9.0,
+      "z": -599.9999,
+      "yaw": 0.0,
+      "map": "IceCave_FourRoute",
+      "file": "IceCave_FourRoute_D.json",
+      "version": "(D)",
+      "label": "Yeti"
+    },
+    {
+      "x": 215.46568,
+      "y": -331.4847,
+      "z": 0.0,
+      "yaw": 60.0,
+      "map": "IceCave_IcicleCave",
+      "file": "IceCave_IcicleCave_D.json",
+      "version": "(D)",
+      "label": "Yeti"
+    },
+    {
+      "x": -1040.72147,
+      "y": -1093.3187,
+      "z": 605.21774,
+      "yaw": 45.0,
+      "map": "IceCave_MountainPass",
+      "file": "IceCave_MountainPass_D.json",
+      "version": "(D)",
+      "label": "Yeti",
+      "sub_group_parent": "BP_GameObjectLinker_C_2"
+    },
+    {
+      "x": -486.0,
+      "y": 661.0,
+      "z": -415.68594,
+      "yaw": 270.0,
+      "map": "IceCave_Turnnel_01",
+      "file": "IceCave_Turnnel_01_D.json",
+      "version": "(D)",
+      "label": "Yeti"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Leftovers",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Leftovers",
+      "translation": "Bundle Leftovers",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TatteredHide",
+          "page": "TatteredHide",
+          "translation": "破损毛皮",
+          "translation_key": "Text_DesignData_Item_Item_TatteredHide",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenSkull",
+          "page": "BrokenSkull",
+          "translation": "破碎的头骨",
+          "translation_key": "Text_DesignData_Item_Item_BrokenSkull",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_VictimThings",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_VictimThings",
+      "translation": "Bundle Victim Things",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherBoot",
+          "page": "LeatherBoot",
+          "translation": "皮靴子",
+          "translation_key": "Text_DesignData_Item_Item_LeatherBoot",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Yeti_Gear",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Yeti_Gear",
+      "translation": "冰雪巨猿",
+      "translation_key": "Text_DesignData_Monster_Monster_Yeti",
+      "sub_label": "df5.lootpool.Gear",
+      "items": [
+        {
+          "name": "NorthernFullTunic_2001",
+          "page": "NorthernFullTunic",
+          "translation": "北境战袍",
+          "translation_key": "Text_DesignData_Item_Item_NorthernFullTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "NorthernHalfTunic_2001",
+          "page": "NorthernHalfTunic",
+          "translation": "北境短战袍",
+          "translation_key": "Text_DesignData_Item_Item_NorthernHalfTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingSword_2001",
+          "page": "VikingSword",
+          "translation": "维京剑",
+          "translation_key": "Text_DesignData_Item_Item_VikingSword_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "VikingHelm_2001",
+          "page": "VikingHelm",
+          "translation": "维京战盔",
+          "translation_key": "Text_DesignData_Item_Item_VikingHelm_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HeavyBoots_2001",
+          "page": "HeavyBoots",
+          "translation": "重型长靴",
+          "translation_key": "Text_DesignData_Item_Item_HeavyBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Monster_BrokenSkull_IntactSkull",
+      "translation": "Broken Skull Intact Skull",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "IntactSkull",
+          "page": "IntactSkull",
+          "translation": "完整头骨",
+          "translation_key": "Text_DesignData_Item_Item_IntactSkull",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenSkull",
+          "page": "BrokenSkull",
+          "translation": "破碎的头骨",
+          "translation_key": "Text_DesignData_Item_Item_BrokenSkull",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "ExtraThickPelts",
+          "page": "ExtraThickPelts",
+          "translation": "超厚毛皮",
+          "translation_key": "Text_DesignData_Item_Item_ExtraThickPelts",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "YetisTeeth",
+          "page": "YetisTeeth",
+          "translation": "雪猿的牙齿",
+          "translation_key": "Text_DesignData_Item_Item_YetisTeeth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "IceCavern": [
+      {
+        "translation": "冰雪巨猿",
+        "translation_key": "Text_DesignData_Monster_Monster_Yeti",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

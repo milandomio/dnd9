@@ -1,0 +1,375 @@
+{
+  "name": "DemonImp",
+  "translation": "恶魔鬼童",
+  "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+  "coords": [
+    {
+      "x": 53.0,
+      "y": -25.0,
+      "z": 98.0,
+      "yaw": 0.0,
+      "map": "DeathAltar",
+      "file": "DeathAltar_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -33.0,
+      "y": -610.0,
+      "z": 410.0,
+      "yaw": 0.0,
+      "map": "DemonDen",
+      "file": "DemonDen_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": 526.0,
+      "y": 681.0,
+      "z": -3.0,
+      "yaw": 0.0,
+      "map": "InfernoCastleConner",
+      "file": "InfernoCastleConner_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -823.0,
+      "y": -646.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "InfernoColumns",
+      "file": "InfernoColumns_D.json",
+      "version": "(D)",
+      "label": "DemonImp",
+      "group_parent": "BP_GameSpawnerGroup_C_0",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": 1039.0,
+      "y": -265.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "map": "InfernoColumns",
+      "file": "InfernoColumns_D.json",
+      "version": "(D)",
+      "label": "DemonImp",
+      "group_parent": "BP_GameSpawnerGroup_C_0",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -919.0,
+      "y": -1068.0,
+      "z": -1.0,
+      "yaw": 0.0,
+      "map": "InfernoRiver",
+      "file": "InfernoRiver_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": 260.0,
+      "y": -5.0,
+      "z": 400.0,
+      "yaw": 0.0,
+      "map": "Inferno_Bloodyfalls",
+      "file": "Inferno_Bloodyfalls_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": 785.0,
+      "y": 779.0,
+      "z": 496.0,
+      "yaw": 0.0,
+      "map": "Inferno_DeathPlatforms",
+      "file": "Inferno_DeathPlatforms_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -211.0,
+      "y": -58.0,
+      "z": 149.0,
+      "yaw": 0.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -468.0,
+      "y": 1059.0,
+      "z": -3.0,
+      "yaw": 0.0,
+      "map": "Inferno_DownStair",
+      "file": "Inferno_DownStair_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -165.0,
+      "y": -1133.0,
+      "z": -3.0,
+      "yaw": 0.0,
+      "map": "Inferno_DownStair",
+      "file": "Inferno_DownStair_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -48.0,
+      "y": 104.0,
+      "z": -500.0,
+      "yaw": 0.0,
+      "map": "Inferno_Hellcrossbridge",
+      "file": "Inferno_Hellcrossbridge_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": 88.0,
+      "y": -390.0,
+      "z": 700.0,
+      "yaw": 0.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "DemonImp",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "sub_group_parent": "BP_SubGroup_C_2",
+      "sub_pool_size": 2,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ]
+    },
+    {
+      "x": 88.0,
+      "y": 342.0,
+      "z": 700.0,
+      "yaw": 0.0,
+      "map": "Inferno_Judgementroad",
+      "file": "Inferno_Judgementroad_D.json",
+      "version": "(D)",
+      "label": "DemonImp",
+      "group_parent": "BP_GameSpawnerGroup_C_5",
+      "sub_group_parent": "BP_SubGroup_C_3",
+      "sub_pool_size": 2,
+      "sub_pool_entries": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ],
+      "parent_pool_size": 2,
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonExecutioner",
+          "name": "恶魔处刑者"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+          "name": "恶魔鬼童"
+        }
+      ]
+    },
+    {
+      "x": 1068.0,
+      "y": 120.0,
+      "z": -200.0,
+      "yaw": 0.0,
+      "map": "Inferno_LavaStairway",
+      "file": "Inferno_LavaStairway_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -10.0,
+      "y": 208.0,
+      "z": 100.0,
+      "yaw": 275.0,
+      "map": "Inferno_Painfulsteps",
+      "file": "Inferno_Painfulsteps_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": 227.0,
+      "y": 670.0,
+      "z": -670.0,
+      "yaw": 0.0,
+      "map": "Skull",
+      "file": "Skull_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    },
+    {
+      "x": -683.0,
+      "y": 190.0,
+      "z": 397.0,
+      "yaw": 0.0,
+      "map": "ThroneRoom_02",
+      "file": "ThroneRoom_02_D.json",
+      "version": "(D)",
+      "label": "DemonImp"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Stolen",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Stolen",
+      "translation": "Bundle Stolen",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "GoldBangle1B_2001",
+          "page": "GoldBangle1B",
+          "translation": "简约金手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle1B_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBangle2D_2001",
+          "page": "GoldBangle2D",
+          "translation": "细长手镯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBangle2D_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBowl_2001",
+          "page": "GoldBowl",
+          "translation": "金碗（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBowl_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_DemonImp",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_DemonImp",
+      "translation": "恶魔鬼童",
+      "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "ProtectionPotion_2001",
+          "page": "ProtectionPotion",
+          "translation": "保护药水",
+          "translation_key": "Text_DesignData_Item_Item_ProtectionPotion_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "HealingPotion_1001",
+          "page": "HealingPotion",
+          "translation": "治疗药水",
+          "translation_key": "Text_DesignData_Item_Item_HealingPotion_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ExplosiveBottle_1001",
+          "page": "ExplosiveBottle",
+          "translation": "炸药瓶",
+          "translation_key": "Text_DesignData_Item_Item_ExplosiveBottle_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "BrokenGlasses",
+          "page": "BrokenGlasses",
+          "translation": "坏眼镜",
+          "translation_key": "Text_DesignData_Item_Item_BrokenGlasses",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "DemonBlood",
+          "page": "DemonBlood",
+          "translation": "恶魔之血",
+          "translation_key": "Text_DesignData_Item_Item_DemonBlood",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CapturedEnergyFlakes",
+          "page": "CapturedEnergyFlakes",
+          "translation": "捕获的能量碎片",
+          "translation_key": "Text_DesignData_Item_Item_CapturedEnergyFlakes",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "恶魔鬼童",
+        "translation_key": "Text_DesignData_Monster_Monster_DemonImp",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

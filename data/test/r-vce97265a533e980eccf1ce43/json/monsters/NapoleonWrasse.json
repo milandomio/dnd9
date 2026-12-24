@@ -1,0 +1,75 @@
+{
+  "name": "NapoleonWrasse",
+  "translation": "纹唇鱼",
+  "translation_key": "Text_DesignData_Monster_Monster_NapoleonWrasse",
+  "coords": [
+    {
+      "x": 240.0,
+      "y": 235.0,
+      "z": -370.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_11",
+      "file": "ShipGraveyard_Empty_11_D.json",
+      "version": "(D)",
+      "label": "NapoleonWrasse"
+    },
+    {
+      "x": 240.0,
+      "y": 95.0,
+      "z": -370.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_11",
+      "file": "ShipGraveyard_Empty_11_D.json",
+      "version": "(D)",
+      "label": "NapoleonWrasse"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Emerald_1001",
+          "page": "Emerald",
+          "translation": "翡翠",
+          "translation_key": "Text_DesignData_Item_Item_Emerald_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Seashell",
+          "page": "Seashell",
+          "translation": "贝壳",
+          "translation_key": "Text_DesignData_Item_Item_Seashell",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Murex",
+          "page": "Murex",
+          "translation": "骨螺",
+          "translation_key": "Text_DesignData_Item_Item_Murex",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "纹唇鱼",
+        "translation_key": "Text_DesignData_Monster_Monster_NapoleonWrasse",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

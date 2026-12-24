@@ -1,0 +1,111 @@
+{
+  "name": "HermitCrab",
+  "translation": "寄居蟹",
+  "translation_key": "Text_DesignData_Monster_Monster_HermitCrab",
+  "coords": [
+    {
+      "x": -3322.0,
+      "y": 69.0,
+      "z": 566.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_AbandonedShip_01",
+      "file": "ShipGraveyard_AbandonedShip_01_D.json",
+      "version": "(D)",
+      "label": "HermitCrab"
+    },
+    {
+      "x": -482.0,
+      "y": 769.0,
+      "z": 106.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_RockIsland",
+      "file": "ShipGraveyard_RockIsland_D.json",
+      "version": "(D)",
+      "label": "HermitCrab"
+    },
+    {
+      "x": 525.0,
+      "y": 666.0,
+      "z": 148.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_RockIsland",
+      "file": "ShipGraveyard_RockIsland_D.json",
+      "version": "(D)",
+      "label": "HermitCrab"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Monster_Seashell_ConchShell",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Monster_Seashell_ConchShell",
+      "translation": "Seashell Conch Shell",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "ConchShell",
+          "page": "ConchShell",
+          "translation": "海螺壳",
+          "translation_key": "Text_DesignData_Item_Item_ConchShell",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Seashell",
+          "page": "Seashell",
+          "translation": "贝壳",
+          "translation_key": "Text_DesignData_Item_Item_Seashell",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "HardCrabShell",
+          "page": "HardCrabShell",
+          "translation": "坚硬的蟹壳",
+          "translation_key": "Text_DesignData_Item_Item_HardCrabShell",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Starfish",
+          "page": "Starfish",
+          "translation": "海星",
+          "translation_key": "Text_DesignData_Item_Item_Starfish",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CoralFragment",
+          "page": "CoralFragment",
+          "translation": "珊瑚碎块",
+          "translation_key": "Text_DesignData_Item_Item_CoralFragment",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "寄居蟹",
+        "translation_key": "Text_DesignData_Monster_Monster_HermitCrab",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "name": "Cuttlefish",
+  "translation": "乌贼",
+  "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+  "coords": [
+    {
+      "x": 510.0,
+      "y": 35.0,
+      "z": -780.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_02",
+      "file": "ShipGraveyard_Empty_02_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish"
+    },
+    {
+      "x": -400.0,
+      "y": 1100.0,
+      "z": -500.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_04",
+      "file": "ShipGraveyard_Empty_04_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish"
+    },
+    {
+      "x": -600.0,
+      "y": 500.0,
+      "z": -700.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Empty_11",
+      "file": "ShipGraveyard_Empty_11_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish"
+    },
+    {
+      "x": 914.0,
+      "y": 1009.0,
+      "z": -556.90904,
+      "yaw": 270.0,
+      "map": "ShipGraveyard_FlippedShip",
+      "file": "ShipGraveyard_FlippedShip_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish",
+      "group_parent": "BP_GameSpawnerGroup_C_2",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+          "name": "乌贼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Mermaid",
+          "name": "人鱼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Octopus",
+          "name": "章鱼"
+        }
+      ]
+    },
+    {
+      "x": -3100.0,
+      "y": -700.0,
+      "z": -600.0,
+      "yaw": 90.0,
+      "map": "ShipGraveyard_FloatingVillage",
+      "file": "ShipGraveyard_FloatingVillage_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish"
+    },
+    {
+      "x": -19.0,
+      "y": 111.0,
+      "z": -1155.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_MermaidTomb",
+      "file": "ShipGraveyard_MermaidTomb_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+          "name": "乌贼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Octopus",
+          "name": "章鱼"
+        }
+      ]
+    },
+    {
+      "x": 0.0,
+      "y": 400.0,
+      "z": -1000.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Oceanvolcano",
+      "file": "ShipGraveyard_Oceanvolcano_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish"
+    },
+    {
+      "x": -1009.0,
+      "y": 38.0,
+      "z": -1637.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Trench",
+      "file": "ShipGraveyard_Trench_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish",
+      "group_parent": "BP_GameSpawnerGroup_C_9",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Octopus",
+          "name": "章鱼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+          "name": "乌贼"
+        }
+      ]
+    },
+    {
+      "x": 555.0,
+      "y": -746.0,
+      "z": -2413.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Trench",
+      "file": "ShipGraveyard_Trench_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish",
+      "group_parent": "BP_GameSpawnerGroup_C_10",
+      "variant_count": 3,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_WhiteShark",
+          "name": "大白鲨"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Octopus",
+          "name": "章鱼"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+          "name": "乌贼"
+        }
+      ]
+    },
+    {
+      "x": 400.0,
+      "y": -200.0,
+      "z": -1000.0,
+      "yaw": 0.0,
+      "map": "Shipgraveyard_TwinChamber",
+      "file": "Shipgraveyard_TwinChamber_D.json",
+      "version": "(D)",
+      "label": "Cuttlefish"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "Emerald_1001",
+          "page": "Emerald",
+          "translation": "翡翠",
+          "translation_key": "Text_DesignData_Item_Item_Emerald_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "CuttlefishInkSac",
+          "page": "CuttlefishInkSac",
+          "translation": "乌贼墨汁袋",
+          "translation_key": "Text_DesignData_Item_Item_CuttlefishInkSac",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "ConchShell",
+          "page": "ConchShell",
+          "translation": "海螺壳",
+          "translation_key": "Text_DesignData_Item_Item_ConchShell",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Murex",
+          "page": "Murex",
+          "translation": "骨螺",
+          "translation_key": "Text_DesignData_Item_Item_Murex",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "乌贼",
+        "translation_key": "Text_DesignData_Monster_Monster_Cuttlefish",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": "FireElemental",
+  "translation": "火元素",
+  "translation_key": "Text_DesignData_Monster_Monster_FireElemental",
+  "coords": [
+    {
+      "x": -75.0,
+      "y": 155.0,
+      "z": -110.0,
+      "yaw": 0.0,
+      "map": "Firedeep_BrokenStonebridge",
+      "file": "Firedeep_BrokenStonebridge_D.json",
+      "version": "(D)",
+      "label": "FireElemental"
+    },
+    {
+      "x": 455.0,
+      "y": -405.0,
+      "z": -149.9999,
+      "yaw": 0.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "FireElemental",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "variant_count": 2,
+      "variant_names": []
+    },
+    {
+      "x": -470.0,
+      "y": 480.0,
+      "z": -149.9999,
+      "yaw": 0.0,
+      "map": "Firedeep_MoltenPit",
+      "file": "Firedeep_MoltenPit_D.json",
+      "version": "(D)",
+      "label": "FireElemental",
+      "group_parent": "BP_GameSpawnerGroup_C_6",
+      "variant_count": 2,
+      "variant_names": []
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Ashes",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Ashes",
+      "translation": "Bundle Ashes",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Charcoal",
+          "page": "Charcoal",
+          "translation": "木炭",
+          "translation_key": "Text_DesignData_Item_Item_Charcoal",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Brimstone",
+          "page": "Brimstone",
+          "translation": "硫磺",
+          "translation_key": "Text_DesignData_Item_Item_Brimstone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "ArcaneEssence_1001",
+          "page": "ArcaneEssence",
+          "translation": "奥术精华",
+          "translation_key": "Text_DesignData_Item_Item_ArcaneEssence_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Ruby_1001",
+          "page": "Ruby",
+          "translation": "红宝石",
+          "translation_key": "Text_DesignData_Item_Item_Ruby_1001",
+          "suffix": "1001",
+          "luck_grade": 0
+        },
+        {
+          "name": "FlickeringEmber",
+          "page": "FlickeringEmber",
+          "translation": "摇曳的余烬",
+          "translation_key": "Text_DesignData_Item_Item_FlickeringEmber",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "CoreofCinder",
+          "page": "CoreofCinder",
+          "translation": "灰烬之核",
+          "translation_key": "Text_DesignData_Item_Item_CoreofCinder",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "FireDeep": [
+      {
+        "translation": "火元素",
+        "translation_key": "Text_DesignData_Monster_Monster_FireElemental",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

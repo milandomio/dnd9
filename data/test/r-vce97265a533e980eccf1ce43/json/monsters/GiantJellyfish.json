@@ -1,0 +1,231 @@
+{
+  "name": "GiantJellyfish",
+  "translation": "巨型水母",
+  "translation_key": "Text_DesignData_Monster_Monster_GiantJellyfish",
+  "coords": [
+    {
+      "x": -3242.661,
+      "y": -184.62463,
+      "z": -871.3096,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_BladehandRefuge",
+      "file": "ShipGraveyard_BladehandRefuge_D.json",
+      "version": "(D)",
+      "label": "GiantJellyfish"
+    },
+    {
+      "x": -300.0,
+      "y": 65.0,
+      "z": -380.0,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_Hole",
+      "file": "ShipGraveyard_Hole_D.json",
+      "version": "(D)",
+      "label": "GiantJellyfish",
+      "group_parent": "BP_GameSpawnerGroup_C_1",
+      "variant_count": 2,
+      "variant_names": [
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_GiantJellyfish",
+          "name": "巨型水母"
+        },
+        {
+          "translation_key": "Text_DesignData_Monster_Monster_WhiteShark",
+          "name": "大白鲨"
+        }
+      ]
+    },
+    {
+      "x": -2431.4604,
+      "y": 1180.8943,
+      "z": -653.9147,
+      "yaw": 0.0,
+      "map": "ShipGraveyard_SkullIsland",
+      "file": "ShipGraveyard_SkullIsland_D.json",
+      "version": "(D)",
+      "label": "GiantJellyfish"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_Leftovers",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_Leftovers",
+      "translation": "Bundle Leftovers",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "TatteredHide",
+          "page": "TatteredHide",
+          "translation": "破损毛皮",
+          "translation_key": "Text_DesignData_Item_Item_TatteredHide",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "BrokenSkull",
+          "page": "BrokenSkull",
+          "translation": "破碎的头骨",
+          "translation_key": "Text_DesignData_Item_Item_BrokenSkull",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Bone",
+          "page": "Bone",
+          "translation": "骨头棒",
+          "translation_key": "Text_DesignData_Item_Item_Bone",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_VictimThings",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_VictimThings",
+      "translation": "Bundle Victim Things",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "Torch_2001",
+          "page": "Torch",
+          "translation": "火把",
+          "translation_key": "Text_DesignData_Item_Item_Torch_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bandage_2001",
+          "page": "Bandage",
+          "translation": "绷带",
+          "translation_key": "Text_DesignData_Item_Item_Bandage_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LeatherBoot",
+          "page": "LeatherBoot",
+          "translation": "皮靴子",
+          "translation_key": "Text_DesignData_Item_Item_LeatherBoot",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverCoin",
+          "page": "SilverCoin",
+          "translation": "银币",
+          "translation_key": "Text_DesignData_Item_Item_SilverCoin",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_WhiteShark_Gear",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_WhiteShark_Gear",
+      "translation": "大白鲨",
+      "translation_key": "Text_DesignData_Monster_Monster_WhiteShark",
+      "sub_label": "df5.lootpool.Gear",
+      "items": [
+        {
+          "name": "MarauderOutfit_2001",
+          "page": "MarauderOutfit",
+          "translation": "强盗外套",
+          "translation_key": "Text_DesignData_Item_Item_MarauderOutfit_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BuckledBoots_2001",
+          "page": "BuckledBoots",
+          "translation": "扣带皮靴",
+          "translation_key": "Text_DesignData_Item_Item_BuckledBoots_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Cutlass_2001",
+          "page": "Cutlass",
+          "translation": "海盗弯刀",
+          "translation_key": "Text_DesignData_Item_Item_Cutlass_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Plunderhosen_2001",
+          "page": "Plunderhosen",
+          "translation": "裂口裤",
+          "translation_key": "Text_DesignData_Item_Item_Plunderhosen_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "Bycocket_2001",
+          "page": "Bycocket",
+          "translation": "鸟嘴帽",
+          "translation_key": "Text_DesignData_Item_Item_Bycocket_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "JellyfishGlowEssence",
+          "page": "JellyfishGlowEssence",
+          "translation": "水母萤光精华",
+          "translation_key": "Text_DesignData_Item_Item_JellyfishGlowEssence",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "HumanRemains",
+          "page": "HumanRemains",
+          "translation": "类人尸骸",
+          "translation_key": "Text_DesignData_Item_Item_HumanRemains",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "ShipGraveyard": [
+      {
+        "translation": "巨型水母",
+        "translation_key": "Text_DesignData_Monster_Monster_GiantJellyfish",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}

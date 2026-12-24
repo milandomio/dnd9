@@ -1,0 +1,291 @@
+{
+  "name": "Ghoul",
+  "translation": "食尸鬼",
+  "translation_key": "Text_DesignData_Monster_Monster_Ghoul",
+  "coords": [
+    {
+      "x": -595.7538,
+      "y": 601.4645,
+      "z": 0.0,
+      "yaw": 315.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    },
+    {
+      "x": 600.0,
+      "y": -585.0,
+      "z": 0.0,
+      "yaw": 135.0,
+      "map": "Inferno_Doomcage",
+      "file": "Inferno_Doomcage_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    },
+    {
+      "x": 1355.0,
+      "y": 1310.0,
+      "z": 450.0,
+      "yaw": 180.0,
+      "map": "Inferno_Hellwind",
+      "file": "Inferno_Hellwind_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    },
+    {
+      "x": 810.0,
+      "y": -891.60254,
+      "z": 0.0,
+      "yaw": 120.0,
+      "map": "Inferno_Obelisk",
+      "file": "Inferno_Obelisk_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    },
+    {
+      "x": -1170.0,
+      "y": -89.0,
+      "z": 0.010099139,
+      "yaw": 0.0,
+      "map": "Skull",
+      "file": "Skull_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    },
+    {
+      "x": -539.0,
+      "y": 349.0,
+      "z": 9.0,
+      "yaw": 0.0,
+      "map": "Skull",
+      "file": "Skull_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    },
+    {
+      "x": -989.48193,
+      "y": 963.9551,
+      "z": 0.0001,
+      "yaw": 280.0,
+      "map": "ThroneRoom_02",
+      "file": "ThroneRoom_02_D.json",
+      "version": "(D)",
+      "label": "Ghoul"
+    }
+  ],
+  "loot_pools": [
+    {
+      "id": "ID_Lootdrop_Bundle_GraveDirt",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_GraveDirt",
+      "translation": "Bundle Grave Dirt",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "PhantomFlower_2001",
+          "page": "PhantomFlower",
+          "translation": "幻影花",
+          "translation_key": "Text_DesignData_Item_Item_PhantomFlower_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "BlackRose_2001",
+          "page": "BlackRose",
+          "translation": "黑玫瑰",
+          "translation_key": "Text_DesignData_Item_Item_BlackRose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldCloth",
+          "page": "OldCloth",
+          "translation": "旧布",
+          "translation_key": "Text_DesignData_Item_Item_OldCloth",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "OldRope",
+          "page": "OldRope",
+          "translation": "旧绳索",
+          "translation_key": "Text_DesignData_Item_Item_OldRope",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "SpentCandle",
+          "page": "SpentCandle",
+          "translation": "燃尽的蜡烛",
+          "translation_key": "Text_DesignData_Item_Item_SpentCandle",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Bundle_GraveGoods",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Bundle_GraveGoods",
+      "translation": "Bundle Grave Goods",
+      "translation_key": "",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "CeremonialDagger_2001",
+          "page": "CeremonialDagger",
+          "translation": "仪式匕首（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_CeremonialDagger_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GemRing_2001",
+          "page": "GemRing",
+          "translation": "宝石戒指（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GemRing_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldCandleHolder_2001",
+          "page": "GoldCandleHolder",
+          "translation": "金烛台（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldCandleHolder_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "GoldBand_2001",
+          "page": "GoldBand",
+          "translation": "金环（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_GoldBand_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "MetalCup_2001",
+          "page": "MetalCup",
+          "translation": "银圣杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_MetalCup_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "SilverChalice_2001",
+          "page": "SilverChalice",
+          "translation": "银酒杯（瑕疵）",
+          "translation_key": "Text_DesignData_Item_Item_SilverChalice_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "ID_Lootdrop_Drop_Ghoul",
+      "kind": "pool",
+      "lootdrop_id": "ID_Lootdrop_Drop_Ghoul",
+      "translation": "食尸鬼",
+      "translation_key": "Text_DesignData_Monster_Monster_Ghoul",
+      "sub_label": "",
+      "items": [
+        {
+          "name": "RusticTunic_2001",
+          "page": "RusticTunic",
+          "translation": "乡村束腰外衣",
+          "translation_key": "Text_DesignData_Item_Item_RusticTunic_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "LooseTrousers_2001",
+          "page": "LooseTrousers",
+          "translation": "宽松长裤",
+          "translation_key": "Text_DesignData_Item_Item_LooseTrousers_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ClothPants_2001",
+          "page": "ClothPants",
+          "translation": "布裤",
+          "translation_key": "Text_DesignData_Item_Item_ClothPants_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "OldShoes_2001",
+          "page": "OldShoes",
+          "translation": "旧鞋",
+          "translation_key": "Text_DesignData_Item_Item_OldShoes_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "TrunkHose_2001",
+          "page": "TrunkHose",
+          "translation": "灯笼裤",
+          "translation_key": "Text_DesignData_Item_Item_TrunkHose_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        },
+        {
+          "name": "ButtonedLeggings_2001",
+          "page": "ButtonedLeggings",
+          "translation": "纽扣护腿",
+          "translation_key": "Text_DesignData_Item_Item_ButtonedLeggings_2001",
+          "suffix": "2001",
+          "luck_grade": 0
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "kind": "misc",
+      "lootdrop_id": null,
+      "items": [
+        {
+          "name": "SkinnyFinger",
+          "page": "SkinnyFinger",
+          "translation": "干枯的手指",
+          "translation_key": "Text_DesignData_Item_Item_SkinnyFinger",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "InfectedFlesh",
+          "page": "InfectedFlesh",
+          "translation": "染疫血肉",
+          "translation_key": "Text_DesignData_Item_Item_InfectedFlesh",
+          "suffix": null,
+          "luck_grade": 0
+        },
+        {
+          "name": "Maggots",
+          "page": "Maggots",
+          "translation": "蛆虫",
+          "translation_key": "Text_DesignData_Item_Item_Maggots",
+          "suffix": null,
+          "luck_grade": 0
+        }
+      ]
+    }
+  ],
+  "group_drop_info": {
+    "Inferno": [
+      {
+        "translation": "食尸鬼",
+        "translation_key": "Text_DesignData_Monster_Monster_Ghoul",
+        "spawn_rate": 100.0,
+        "drop_rates": {
+          "PVE": 0.0,
+          "普通": 0.0,
+          "豪客赛": 0.0,
+          "逆袭赛": 0.0
+        }
+      }
+    ]
+  }
+}
