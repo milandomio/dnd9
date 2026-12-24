@@ -24,7 +24,7 @@ from .._helpers import (
     ue_to_fs_path,
 )
 
-# 收录入口：只接受 5x5 随机地牢引用的关卡尺寸
+# 正式服收录 5x5 随机地牢，测试服也收录回归的 7x7 沉船墓场。
 ENTRY_LAYOUT_SIZE = 5
 _LAYOUT_SIZE_RE = re.compile(r"_(\d)x(\d)_")
 
@@ -70,12 +70,10 @@ def _layout_size(level_asset: str) -> int | None:
     return int(match.group(1))
 
 
-def load_entry_groups(dungeon_dir: Path = DUNGEON_DIR) -> dict[str, int]:
-    """Return module_group -> layout size for every random dungeon using ENTRY_LAYOUT_SIZE.
-
-    Only groups whose random dungeons are built on a 5x5 level are collected;
-    larger levels (e.g. the legacy ShipGraveyard 7x7) are excluded entirely.
-    """
+def load_entry_groups(dungeon_dir: Path = DUNGEON_DIR, *, profile: str | None = None) -> dict[str, int]:
+    """Return eligible random dungeon groups and their layout sizes."""
+    if profile is None:
+        profile = os.environ.get("DARKFIND_PROFILE", "live").strip().lower()
     groups: dict[str, int] = {}
     if not dungeon_dir.exists():
         return groups
@@ -103,6 +101,8 @@ def load_entry_groups(dungeon_dir: Path = DUNGEON_DIR) -> dict[str, int]:
             size = _layout_size(asset)
             if size == ENTRY_LAYOUT_SIZE:
                 groups[group] = size
+            elif profile == "test" and group == "ShipGraveyard" and size == 7:
+                groups.setdefault(group, size)
     return groups
 
 

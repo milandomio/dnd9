@@ -67,8 +67,17 @@ class LoadEntryGroupsTest(unittest.TestCase):
                 module_type="ShipGraveyard",
                 level_asset="ShipGraveyard_7x7_01_HR_P.ShipGraveyard_7x7_01_HR_P",
             )
-            groups = load_entry_groups(root)
-            self.assertEqual(groups, {"Crypt": ENTRY_LAYOUT_SIZE})
+            _write_dungeon(
+                root,
+                "Id_Dungeon_RandomRuins_N_Solo",
+                module_type="Ruins",
+                level_asset="Ruins_7x7_01_N_P.Ruins_7x7_01_N_P",
+            )
+            self.assertEqual(load_entry_groups(root, profile="live"), {"Crypt": ENTRY_LAYOUT_SIZE})
+            self.assertEqual(
+                load_entry_groups(root, profile="test"),
+                {"Crypt": ENTRY_LAYOUT_SIZE, "ShipGraveyard": 7},
+            )
 
     def test_s2r_dungeons_are_skipped(self):
         with tempfile.TemporaryDirectory() as tmp:
