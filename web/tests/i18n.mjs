@@ -627,7 +627,7 @@ async function main() {
     ...LANGS.flatMap((lang) => [
       `/test/${lang}/* /${lang}/test/:splat 301`,
       `/${lang}/test /${lang}/test/ 301`,
-      `/${lang}/test/* /${lang}/test-shell.html 200`,
+      `/${lang}/test/* /${lang}/test-shell 200`,
     ]),
   ];
   for (const rule of requiredRedirects) {
