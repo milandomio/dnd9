@@ -4,7 +4,13 @@
 /data/r-*
   Cache-Control: public, max-age=31536000, immutable
 
+/data/test/r-*
+  Cache-Control: public, max-age=31536000, immutable
+
 /data/json/meta.json
+  Cache-Control: no-store
+
+/data/test/json/meta.json
   Cache-Control: no-store
 
 /data/img/*

@@ -40,7 +40,16 @@ class QuestExtractor:
     DEFAULT_PROPS_PATH = os.path.join(BASE_DATA_PATH, "Props", "Props")
     DEFAULT_REWARD_PATH = os.path.join(BASE_DATA_PATH, "Quest", "QuestReward")
 
-    def __init__(self, quest_directory=None, translator=None, content_directory=None, db=None):
+    def __init__(
+        self,
+        quest_directory=None,
+        translator=None,
+        content_directory=None,
+        db=None,
+        reward_directory=None,
+        props_directory=None,
+        export_root=None,
+    ):
         """
         初始化任务提取器
 
@@ -53,7 +62,9 @@ class QuestExtractor:
         self.translator = translator or Translator(db=db)
         self.quest_directory = quest_directory or self.DEFAULT_QUEST_PATH
         self.content_directory = content_directory or self.DEFAULT_CONTENT_PATH
-        self.reward_directory = self.DEFAULT_REWARD_PATH
+        self.reward_directory = reward_directory or self.DEFAULT_REWARD_PATH
+        self.props_directory = props_directory or self.DEFAULT_PROPS_PATH
+        self.export_root = export_root or self.DEFAULT_EXPORT_ROOT
 
         # 初始化子组件
         self.file_indexer = FileIndexer(self.quest_directory, self.content_directory)
@@ -264,8 +275,7 @@ class QuestExtractor:
         return translated or module_name
 
     # 路径转换方法（保持不变）
-    @staticmethod
-    def AssetPathName_to_json(asset_path):  # noqa: N802
+    def AssetPathName_to_json(self, asset_path):  # noqa: N802
         """将AssetPathName转换为JSON文件路径"""
         if not asset_path:
             return None
@@ -276,7 +286,7 @@ class QuestExtractor:
             relative_path = relative_path.rsplit(".", 1)[0]
         if relative_path.startswith("DungeonCrawler/"):
             relative_path = relative_path[len("DungeonCrawler/") :]
-        json_path = f"{QuestExtractor.DEFAULT_EXPORT_ROOT}/{relative_path}.json"
+        json_path = os.path.join(self.export_root, f"{relative_path}.json")
         return json_path
 
     def match_asset_path_to_module(self, asset_path, content_data=None):
@@ -666,7 +676,7 @@ class QuestExtractor:
     def _build_props_tag_index(self) -> dict[str, tuple[str, str]]:
         """预建 Props IdTag → (translation_key, source_string) 索引。"""
         index: dict[str, tuple[str, str]] = {}
-        props_path = self.DEFAULT_PROPS_PATH
+        props_path = self.props_directory
         if not os.path.exists(props_path):
             return index
 

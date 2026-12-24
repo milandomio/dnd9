@@ -12,6 +12,7 @@ import { useCrafts } from '../hooks/useCrafts';
 import { useSearchTargetSignal } from '../hooks/useSearchTargetSignal';
 import { useSSRData } from '../context/SSRDataContext';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import { localizedSeoDescription } from '../i18n/seo';
 import type {
@@ -97,7 +98,10 @@ export default function CraftsPage() {
       const target = data.merchants.find((m) => m.name === hit.merchant);
       if (target) {
         navigate(
-          `/${lang}/crafts/${target.slug}/?item=${encodeURIComponent(focusItem)}`,
+          withLangPrefix(
+            `/${lang}/crafts/${target.slug}/?item=${encodeURIComponent(focusItem)}`,
+            lang
+          ),
           { replace: true }
         );
         return;
@@ -214,7 +218,7 @@ export default function CraftsPage() {
           return (
             <Link
               key={merchant.name}
-              to={`/${lang}/crafts/${merchant.slug}/`}
+              to={withLangPrefix(`/${lang}/crafts/${merchant.slug}/`, lang)}
               aria-current={active ? 'page' : undefined}
               style={{
                 padding: '7px 18px',

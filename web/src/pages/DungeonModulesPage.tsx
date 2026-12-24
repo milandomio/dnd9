@@ -5,6 +5,7 @@ import { useTheme } from '../hooks/useTheme';
 import { useDungeonModules } from '../hooks/useDungeonModules';
 import { useSSRData } from '../context/SSRDataContext';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { formatGroupLabel } from '../utils/formatGroupLabel';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import { localizedSeoDescription } from '../i18n/seo';
@@ -148,7 +149,7 @@ export default function DungeonModulesPage() {
           return (
             <Link
               key={g.group}
-              to={`/${lang}/dungeon_modules/${g.group}`}
+              to={withLangPrefix(`/${lang}/dungeon_modules/${g.group}`, lang)}
               style={{ textDecoration: 'none' }}
             >
               <div

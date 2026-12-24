@@ -6,7 +6,7 @@ import { useDebug } from '../hooks/useDebug';
 import { useTheme } from '../hooks/useTheme';
 import { dataUrl } from '../utils/dataUrl';
 import { formatGroupLabel } from '../utils/formatGroupLabel';
-import { mapImageUrl, modulePlacementSuffix } from '../utils/mapImage';
+import { modulePlacementSuffix, useMapImageUrl } from '../utils/mapImage';
 import DebugPanel from '../components/DebugPanel';
 import { useDungeonModules } from '../hooks/useDungeonModules';
 import { useSSRData } from '../context/SSRDataContext';
@@ -44,6 +44,7 @@ interface ModuleCoordsData {
 }
 
 export default function DungeonModuleDetailPage() {
+  const mapImageUrl = useMapImageUrl();
   const { group, name } = useParams<{ group: string; name: string }>();
   const { modules } = useDungeonModules();
   const dataKey =

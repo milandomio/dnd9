@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocale } from '../i18n/useLocale';
+import { getSiteProfile } from '../utils/dataUrl';
 
 type Release = { version: string };
 type BannerState = null | 'offline';
@@ -69,6 +70,10 @@ async function prepareRelease(release: Release) {
     throw new Error('release HTML version mismatch');
 
   const resources = new Set<string>();
+  const versionedDataRoot =
+    getSiteProfile() === 'test'
+      ? `/data/test/r-${release.version}`
+      : `/data/r-${release.version}`;
   document
     .querySelectorAll('script[src], link[rel="stylesheet"]')
     .forEach((node) => {
@@ -78,8 +83,8 @@ async function prepareRelease(release: Release) {
   document.querySelectorAll('link[rel="preload"][href]').forEach((node) => {
     const source = node.getAttribute('href') ?? '';
     if (
-      source.startsWith(`/data/r-${release.version}/json/`) ||
-      source.startsWith(`/data/r-${release.version}/img/`)
+      source.startsWith(`${versionedDataRoot}/json/`) ||
+      source.startsWith(`${versionedDataRoot}/img/`)
     )
       resources.add(new URL(source, window.location.href).href);
   });

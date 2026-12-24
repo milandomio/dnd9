@@ -1,11 +1,16 @@
 import { useEffect, useState, useRef, useCallback, useMemo } from 'react';
-import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
+import {
+  useLocation,
+  useParams,
+  useNavigate,
+  useSearchParams,
+} from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useDataVersion } from '../hooks/useDataVersion';
 import { useDungeonModules } from '../hooks/useDungeonModules';
 import { useDebug } from '../hooks/useDebug';
 import { useTheme } from '../hooks/useTheme';
-import { dataUrl } from '../utils/dataUrl';
+import { dataUrl, getSiteProfile } from '../utils/dataUrl';
 import {
   dropRateModeLabel,
   filterDropRates,
@@ -38,6 +43,7 @@ import CompositeRate from '../components/CompositeRate';
 import MapPanel from '../components/MapPanel';
 import MapImageRecognition from '../components/MapImageRecognition';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import {
   applyModuleSpawnRate,
@@ -45,7 +51,7 @@ import {
 } from '../utils/moduleSpawnRate';
 import { defaultVariantSuffix } from '../utils/variant';
 import { localizedSeoDescription } from '../i18n/seo';
-import { isRecognizableMapImage, mapImageUrl } from '../utils/mapImage';
+import { isRecognizableMapImage, useMapImageUrl } from '../utils/mapImage';
 import type { MapImageTemplate } from '../utils/mapImageRecognition';
 
 interface LootdropSsrData {
@@ -186,7 +192,8 @@ function stripTrailingParenthetical(value: string): string {
 
 function selectLootdropVariant(
   item: LootdropItem,
-  requestedSuffix: string | null
+  requestedSuffix: string | null,
+  spawnOnly: boolean
 ): LootdropItem {
   if (!item.sources || !item.variants) return item;
   const availableSuffixes = Object.keys(item.variants);
@@ -224,9 +231,11 @@ function selectLootdropVariant(
   const maxScores = new Map<string, number>();
   for (const entries of Object.values(groupDropInfo)) {
     for (const entry of entries) {
-      const score =
-        Math.round(entry.spawn_rate * (entry.drop_rates['豪客赛'] ?? 0) * 100) /
-        10000;
+      const score = spawnOnly
+        ? entry.spawn_rate
+        : Math.round(
+            entry.spawn_rate * (entry.drop_rates['豪客赛'] ?? 0) * 100
+          ) / 10000;
       maxScores.set(
         entry.source_id!,
         Math.max(maxScores.get(entry.source_id!) ?? -1, score)
@@ -259,6 +268,8 @@ function resetGlobalCaches(dataVersion: string) {
 }
 
 export default function LootdropDetailPage() {
+  const mapImageUrl = useMapImageUrl();
+  const spawnOnly = getSiteProfile(useLocation().pathname) === 'test';
   const { name } = useParams<{ name: string }>();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -293,7 +304,7 @@ export default function LootdropDetailPage() {
   );
   const [data, setData] = useState<LootdropItem | null>(
     hasLootdropDetail(effectiveSsrData?.item)
-      ? selectLootdropVariant(effectiveSsrData!.item, currentSuffix)
+      ? selectLootdropVariant(effectiveSsrData!.item, currentSuffix, spawnOnly)
       : effectiveSsrData?.item?.name
         ? (effectiveSsrData.item as LootdropItem)
         : null
@@ -326,11 +337,11 @@ export default function LootdropDetailPage() {
   }
   const modules = globalModules;
   const isArtifact = baseName.endsWith('_8001');
-  const defaultThreshold = isArtifact ? 0.03 : 2.5;
+  const defaultThreshold = spawnOnly ? 0 : isArtifact ? 0.03 : 2.5;
   const initialThreshold = hasLootdropDetail(effectiveSsrData?.item)
     ? getDisplayThreshold(
-        selectLootdropVariant(effectiveSsrData!.item, currentSuffix).monsters ??
-          [],
+        selectLootdropVariant(effectiveSsrData!.item, currentSuffix, spawnOnly)
+          .monsters ?? [],
         defaultThreshold
       )
     : defaultThreshold;
@@ -370,8 +381,8 @@ export default function LootdropDetailPage() {
   const [hidden, setHidden] = useState<Set<string>>(() => {
     if (!hasLootdropDetail(effectiveSsrData?.item)) return new Set();
     return defaultHidden(
-      selectLootdropVariant(effectiveSsrData!.item, currentSuffix).monsters ??
-        [],
+      selectLootdropVariant(effectiveSsrData!.item, currentSuffix, spawnOnly)
+        .monsters ?? [],
       initialThreshold
     );
   });
@@ -395,7 +406,8 @@ export default function LootdropDetailPage() {
     if (hasLootdropDetail(effectiveSsrData?.item)) {
       const selected = selectLootdropVariant(
         effectiveSsrData!.item,
-        currentSuffix
+        currentSuffix,
+        spawnOnly
       );
       _globalLootCache.set(baseName, effectiveSsrData!.item);
       setData(selected);
@@ -433,7 +445,7 @@ export default function LootdropDetailPage() {
     request
       .then((item) => {
         if (cancelled) return;
-        const selected = selectLootdropVariant(item, currentSuffix);
+        const selected = selectLootdropVariant(item, currentSuffix, spawnOnly);
         setData(selected);
         const nextThreshold = getDisplayThreshold(
           selected.monsters ?? [],
@@ -449,7 +461,14 @@ export default function LootdropDetailPage() {
     return () => {
       cancelled = true;
     };
-  }, [baseName, currentSuffix, dataVersion, decodedName, effectiveSsrData]);
+  }, [
+    baseName,
+    currentSuffix,
+    dataVersion,
+    decodedName,
+    effectiveSsrData,
+    spawnOnly,
+  ]);
 
   // Base URLs redirect to a real variant; explicit unavailable variants stay at 0%.
   useEffect(() => {
@@ -458,10 +477,17 @@ export default function LootdropDetailPage() {
     if (currentSuffix) return;
     const defaultSuffix = defaultVariantSuffix(suffixes);
     if (!defaultSuffix) return;
-    navigate(`/${lang}/lootdrops/${itemName}_${defaultSuffix}/`, {
-      replace: true,
-    });
-  }, [data, currentSuffix, itemName, lang, navigate]);
+    navigate(
+      withLangPrefix(
+        `/lootdrops/${itemName}_${defaultSuffix}/`,
+        lang,
+        spawnOnly
+      ),
+      {
+        replace: true,
+      }
+    );
+  }, [data, currentSuffix, itemName, lang, navigate, spawnOnly]);
 
   const [visibleMaps, setVisibleMaps] = useState<Set<string>>(new Set());
   const observerRef = useRef<IntersectionObserver | null>(null);
@@ -623,17 +649,18 @@ export default function LootdropDetailPage() {
               {
                 ...coord,
                 spawn_rate: rate.spawn_rate,
-                score:
-                  Math.round(
-                    rate.spawn_rate * (rate.drop_rates['豪客赛'] ?? 0) * 100
-                  ) / 10000,
+                score: spawnOnly
+                  ? (coord.spawn_rate ?? rate.spawn_rate)
+                  : Math.round(
+                      rate.spawn_rate * (rate.drop_rates['豪客赛'] ?? 0) * 100
+                    ) / 10000,
               },
             ];
           }
         );
         return { ...m, coords };
       }),
-    [monsters, refCoords, modules, variantRatesBySource]
+    [monsters, refCoords, modules, variantRatesBySource, spawnOnly]
   );
 
   // Write the current source selection back to the shareable URL.
@@ -862,94 +889,100 @@ export default function LootdropDetailPage() {
     return grouped;
   }, [items]);
 
-  const computeModuleScore = useCallback(function computeModuleScore(
-    item: {
-      mapName?: string;
-      mod?: DungeonModule;
-      dots: {
-        monster: LootdropMonster;
-        x: number;
-        y: number;
-        z: number;
-        variant_count?: number;
-        variant_names?: VariantNameEntry[];
-        score?: number;
-        file: string;
-        group_parent?: string;
-        sub_group_parent?: string;
-        parent_pool_size?: number;
-        quality?: string;
-      }[];
-    },
-    _rateLookup: Map<string, { sr: number; dr: number }>
-  ): number {
-    let total = 0;
-    const varGroups = new Map<
-      string,
-      { sourceKey: string; positions: Set<string>; vc: number }
-    >();
-    const regPositions = new Map<string, number>();
-    const sharedPoolScores = new Map<
-      string,
-      { size: number; scores: Map<string, number> }
-    >();
-    for (const d of item.dots) {
-      const sourceKey = lootdropSourceKey(d.monster);
-      const posKey = `${d.x},${d.y},${d.z}`;
-      let s = d.score ?? 0;
-      if (s === 0) {
-        const rate = _rateLookup.get(sourceKey);
-        if (rate) s = (rate.sr * rate.dr) / 100;
-      }
-      if (
-        d.group_parent &&
-        d.sub_group_parent &&
-        d.parent_pool_size &&
-        d.parent_pool_size > 0
-      ) {
-        const poolKey = `${d.file}::${d.group_parent}`;
-        const pool = sharedPoolScores.get(poolKey) ?? {
-          size: d.parent_pool_size,
-          scores: new Map<string, number>(),
-        };
-        const scoreKey = `${sourceKey}::${posKey}`;
-        pool.scores.set(scoreKey, Math.max(pool.scores.get(scoreKey) ?? 0, s));
-        sharedPoolScores.set(poolKey, pool);
-        continue;
-      }
-      const vc = d.variant_count ?? 1;
-      if (vc > 1) {
-        const key = d.group_parent || `${d.file}::${vc}`;
-        const existing = varGroups.get(key);
-        if (existing) {
-          existing.positions.add(posKey);
-        } else {
-          varGroups.set(key, {
-            sourceKey,
-            positions: new Set([posKey]),
-            vc,
-          });
+  const computeModuleScore = useCallback(
+    function computeModuleScore(
+      item: {
+        mapName?: string;
+        mod?: DungeonModule;
+        dots: {
+          monster: LootdropMonster;
+          x: number;
+          y: number;
+          z: number;
+          variant_count?: number;
+          variant_names?: VariantNameEntry[];
+          score?: number;
+          file: string;
+          group_parent?: string;
+          sub_group_parent?: string;
+          parent_pool_size?: number;
+          quality?: string;
+        }[];
+      },
+      _rateLookup: Map<string, { sr: number; dr: number }>
+    ): number {
+      let total = 0;
+      const varGroups = new Map<
+        string,
+        { sourceKey: string; positions: Set<string>; vc: number }
+      >();
+      const regPositions = new Map<string, number>();
+      const sharedPoolScores = new Map<
+        string,
+        { size: number; scores: Map<string, number> }
+      >();
+      for (const d of item.dots) {
+        const sourceKey = lootdropSourceKey(d.monster);
+        const posKey = `${d.x},${d.y},${d.z}`;
+        let s = d.score ?? 0;
+        if (s === 0) {
+          const rate = _rateLookup.get(sourceKey);
+          if (rate) s = spawnOnly ? rate.sr : (rate.sr * rate.dr) / 100;
         }
-      } else {
-        const mKey = `${sourceKey}::${posKey}`;
-        const prev = regPositions.get(mKey) ?? 0;
-        if (s > prev) regPositions.set(mKey, s);
+        if (
+          d.group_parent &&
+          d.sub_group_parent &&
+          d.parent_pool_size &&
+          d.parent_pool_size > 0
+        ) {
+          const poolKey = `${d.file}::${d.group_parent}`;
+          const pool = sharedPoolScores.get(poolKey) ?? {
+            size: d.parent_pool_size,
+            scores: new Map<string, number>(),
+          };
+          const scoreKey = `${sourceKey}::${posKey}`;
+          pool.scores.set(
+            scoreKey,
+            Math.max(pool.scores.get(scoreKey) ?? 0, s)
+          );
+          sharedPoolScores.set(poolKey, pool);
+          continue;
+        }
+        const vc = d.variant_count ?? 1;
+        if (vc > 1) {
+          const key = d.group_parent || `${d.file}::${vc}`;
+          const existing = varGroups.get(key);
+          if (existing) {
+            existing.positions.add(posKey);
+          } else {
+            varGroups.set(key, {
+              sourceKey,
+              positions: new Set([posKey]),
+              vc,
+            });
+          }
+        } else {
+          const mKey = `${sourceKey}::${posKey}`;
+          const prev = regPositions.get(mKey) ?? 0;
+          if (s > prev) regPositions.set(mKey, s);
+        }
       }
-    }
-    for (const s of regPositions.values()) total += s;
-    for (const pool of sharedPoolScores.values()) {
-      for (const s of pool.scores.values()) total += s / pool.size;
-    }
-    for (const [, g] of varGroups) {
-      const rate = _rateLookup.get(g.sourceKey);
-      if (rate) {
-        const baseScore = (rate.sr * rate.dr) / 100;
-        total +=
-          Math.round(((baseScore * g.positions.size) / g.vc) * 10000) / 10000;
+      for (const s of regPositions.values()) total += s;
+      for (const pool of sharedPoolScores.values()) {
+        for (const s of pool.scores.values()) total += s / pool.size;
       }
-    }
-    return applyModuleSpawnRate(total, item.mod);
-  }, []);
+      for (const [, g] of varGroups) {
+        const rate = _rateLookup.get(g.sourceKey);
+        if (rate) {
+          const baseScore = spawnOnly ? rate.sr : (rate.sr * rate.dr) / 100;
+          total +=
+            Math.round(((baseScore * g.positions.size) / g.vc) * 10000) / 10000;
+        }
+      }
+      return applyModuleSpawnRate(total, item.mod);
+    },
+    [spawnOnly]
+  );
 
   const sortedGroups = useMemo(() => {
     for (const group of groupedByType.values()) {
@@ -1040,7 +1073,9 @@ export default function LootdropDetailPage() {
               );
               if (!entry) return true;
               if (modeFilter) return (entry.drop_rates[modeFilter] ?? 0) > 0;
-              return hasVisibleDropRate(entry.drop_rates, modeFilter);
+              return spawnOnly
+                ? entry.spawn_rate > 0
+                : hasVisibleDropRate(entry.drop_rates, modeFilter);
             })
           : item.dots;
         const module = item.mod;
@@ -1064,6 +1099,8 @@ export default function LootdropDetailPage() {
     return templates;
   }, [
     mapRecognitionEnabled,
+    mapImageUrl,
+    spawnOnly,
     displayGroups,
     hideZeroRate,
     data?.group_drop_info,
@@ -1087,7 +1124,12 @@ export default function LootdropDetailPage() {
             if (modeFilter) {
               if ((entry.drop_rates[modeFilter] ?? 0) === 0) continue;
             } else {
-              if (!hasVisibleDropRate(entry.drop_rates, modeFilter)) continue;
+              if (
+                !(spawnOnly
+                  ? entry.spawn_rate > 0
+                  : hasVisibleDropRate(entry.drop_rates, modeFilter))
+              )
+                continue;
             }
           }
         }
@@ -1126,7 +1168,12 @@ export default function LootdropDetailPage() {
               if (modeFilter) {
                 if ((entry.drop_rates[modeFilter] ?? 0) === 0) continue;
               } else {
-                if (!hasVisibleDropRate(entry.drop_rates, modeFilter)) continue;
+                if (
+                  !(spawnOnly
+                    ? entry.spawn_rate > 0
+                    : hasVisibleDropRate(entry.drop_rates, modeFilter))
+                )
+                  continue;
               }
             }
           }
@@ -1139,7 +1186,13 @@ export default function LootdropDetailPage() {
       }
     }
     return { bottomCount: count, visibleMapsSet: maps };
-  }, [displayGroups, hideZeroRate, data?.group_drop_info, modeFilter]);
+  }, [
+    displayGroups,
+    hideZeroRate,
+    data?.group_drop_info,
+    modeFilter,
+    spawnOnly,
+  ]);
   const visibleCount = useMemo(
     () =>
       resolvedMonsters.filter((m) => !hidden.has(monsterVisibilityKey(m)))
@@ -1305,28 +1358,32 @@ export default function LootdropDetailPage() {
             alignItems: 'center',
           }}
         >
-          <span style={{ color: tokens.muted }}>
-            {ut('ui.filter.drop_rate')}：
-          </span>
-          <select
-            value={modeFilter}
-            onChange={(e) => setModeFilter(e.target.value)}
-            style={{
-              background: tokens.bg,
-              color: tokens.text,
-              border: `1px solid ${tokens.border}`,
-              borderRadius: 4,
-              padding: '2px 6px',
-              fontSize: 13,
-              cursor: 'pointer',
-            }}
-          >
-            <option value="">{ut('ui.filter.all')}</option>
-            <option value="PVE">{ut('ui.filter.pve')}</option>
-            <option value="普通">{ut('ui.filter.normal')}</option>
-            <option value="豪客赛">{ut('ui.filter.high_roller')}</option>
-            <option value="逆袭赛">{ut('ui.filter.counter_raid')}</option>
-          </select>
+          {!spawnOnly && (
+            <>
+              <span style={{ color: tokens.muted }}>
+                {ut('ui.filter.drop_rate')}：
+              </span>
+              <select
+                value={modeFilter}
+                onChange={(e) => setModeFilter(e.target.value)}
+                style={{
+                  background: tokens.bg,
+                  color: tokens.text,
+                  border: `1px solid ${tokens.border}`,
+                  borderRadius: 4,
+                  padding: '2px 6px',
+                  fontSize: 13,
+                  cursor: 'pointer',
+                }}
+              >
+                <option value="">{ut('ui.filter.all')}</option>
+                <option value="PVE">{ut('ui.filter.pve')}</option>
+                <option value="普通">{ut('ui.filter.normal')}</option>
+                <option value="豪客赛">{ut('ui.filter.high_roller')}</option>
+                <option value="逆袭赛">{ut('ui.filter.counter_raid')}</option>
+              </select>
+            </>
+          )}
           <label style={{ cursor: 'pointer', userSelect: 'none' }}>
             <input
               type="checkbox"
@@ -1334,7 +1391,11 @@ export default function LootdropDetailPage() {
               onChange={(e) => setHideZeroRate(e.target.checked)}
               style={{ marginRight: 3, cursor: 'pointer' }}
             />
-            {ut('ui.filter.hide_zero_rate')}
+            {ut(
+              spawnOnly
+                ? 'ui.filter.hide_zero_spawn_rate'
+                : 'ui.filter.hide_zero_rate'
+            )}
           </label>
           <MapImageRecognition
             templates={recognitionTemplates}
@@ -1581,7 +1642,9 @@ export default function LootdropDetailPage() {
                       if (!entry) return true;
                       if (modeFilter)
                         return (entry.drop_rates[modeFilter] ?? 0) > 0;
-                      return hasVisibleDropRate(entry.drop_rates, modeFilter);
+                      return spawnOnly
+                        ? entry.spawn_rate > 0
+                        : hasVisibleDropRate(entry.drop_rates, modeFilter);
                     })
                   )
                 : groupItems.length > 0
@@ -1619,6 +1682,7 @@ export default function LootdropDetailPage() {
                   </span>
                   {data?.group_drop_info?.[groupName] && (
                     <ReferenceDropRates
+                      spawnOnly={spawnOnly}
                       entries={data.group_drop_info[groupName]!.filter(
                         (info) => {
                           const m = resolvedMonsters.find((source) =>
@@ -1648,7 +1712,9 @@ export default function LootdropDetailPage() {
                     if (!entry) return true;
                     if (modeFilter)
                       return (entry.drop_rates[modeFilter] ?? 0) > 0;
-                    return hasVisibleDropRate(entry.drop_rates, modeFilter);
+                    return spawnOnly
+                      ? entry.spawn_rate > 0
+                      : hasVisibleDropRate(entry.drop_rates, modeFilter);
                   })
                 : rawDots;
               if (dots.length === 0) return null;
@@ -1988,7 +2054,9 @@ export default function LootdropDetailPage() {
                         const entry = gdi?.find((e) => matchesGroupEntry(e, m));
                         if (
                           entry &&
-                          !hasVisibleDropRate(entry.drop_rates, modeFilter)
+                          !(spawnOnly
+                            ? entry.spawn_rate > 0
+                            : hasVisibleDropRate(entry.drop_rates, modeFilter))
                         )
                           return null;
                       }
@@ -2001,7 +2069,7 @@ export default function LootdropDetailPage() {
                         m.drop_rates ?? {},
                         modeFilter
                       );
-                      const hasRates = visibleRates.length > 0;
+                      const hasRates = !spawnOnly && visibleRates.length > 0;
                       return (
                         <span
                           key={sourceId}
@@ -2027,7 +2095,7 @@ export default function LootdropDetailPage() {
                           >
                             {t(lootdropSourceTranslationKey(m), m.translation)}
                           </span>
-                          {sr != null && sr !== 100 && (
+                          {sr != null && (spawnOnly || sr !== 100) && (
                             <span
                               style={{ color: tokens.accent, fontSize: 12 }}
                             >
@@ -2228,6 +2296,9 @@ export default function LootdropDetailPage() {
                     })}
                   </div>
                   <CompositeRate
+                    labelKey={
+                      spawnOnly ? 'ui.detail.composite_spawn_rate' : undefined
+                    }
                     rate={computeModuleScore(
                       { mod, dots },
                       groupDropRateLookup.get(groupName) ?? new Map()

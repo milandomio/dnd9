@@ -4,6 +4,7 @@ import { useTheme } from '../hooks/useTheme';
 import { useShopIndex } from '../hooks/useDungeonShops';
 import { useSSRData } from '../context/SSRDataContext';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import { localizedSeoDescription } from '../i18n/seo';
 import type { ShopIndex } from '../types/data';
@@ -109,7 +110,7 @@ export default function DungeonShopsPage() {
           return (
             <Link
               key={r.region}
-              to={`/${lang}/dungeon_shops/${r.region}`}
+              to={withLangPrefix(`/${lang}/dungeon_shops/${r.region}`, lang)}
               style={{ textDecoration: 'none' }}
             >
               <div

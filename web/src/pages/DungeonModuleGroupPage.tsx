@@ -7,13 +7,15 @@ import { useTheme } from '../hooks/useTheme';
 import { useDungeonModules } from '../hooks/useDungeonModules';
 import { useSSRData } from '../context/SSRDataContext';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { formatGroupLabel } from '../utils/formatGroupLabel';
-import { mapImageUrl, modulePlacementSuffix } from '../utils/mapImage';
+import { modulePlacementSuffix, useMapImageUrl } from '../utils/mapImage';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import type { DungeonModule } from '../types/data';
 import { localizedSeoDescription } from '../i18n/seo';
 
 export default function DungeonModuleGroupPage() {
+  const mapImageUrl = useMapImageUrl();
   const { group } = useParams<{ group: string }>();
   const { debug, toggle } = useDebug();
   const ssrModules = useSSRData<DungeonModule[]>(`dungeon_modules/${group}`);
@@ -125,7 +127,10 @@ export default function DungeonModuleGroupPage() {
           return (
             <Link
               key={mod.name}
-              to={`/${lang}/dungeon_modules/${group}/${mod.name}`}
+              to={withLangPrefix(
+                `/${lang}/dungeon_modules/${group}/${mod.name}`,
+                lang
+              )}
               style={{
                 textDecoration: 'none',
                 minWidth: 0,

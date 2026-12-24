@@ -1,8 +1,21 @@
 import { useEffect } from 'react';
+import { dataMetaUrl, getSiteProfile } from '../utils/dataUrl';
 
-const BUILD_VERSION = import.meta.env.VITE_DATA_VERSION || 'dev';
-const BUILD_DATA_DATE = import.meta.env.VITE_DATA_DATE || '';
+const LIVE_BUILD_VERSION = import.meta.env.VITE_DATA_VERSION || 'dev';
+const TEST_BUILD_VERSION = import.meta.env.VITE_TEST_DATA_VERSION || '';
+const LIVE_BUILD_DATA_DATE = import.meta.env.VITE_DATA_DATE || '';
+const TEST_BUILD_DATA_DATE = import.meta.env.VITE_TEST_DATA_DATE || '';
 const BUILD_SEASON_VERSION = Number(import.meta.env.VITE_SEASON_VERSION || 11);
+
+function getBuildVersion() {
+  return getSiteProfile() === 'test' ? TEST_BUILD_VERSION : LIVE_BUILD_VERSION;
+}
+
+function getBuildDataDate() {
+  return getSiteProfile() === 'test'
+    ? TEST_BUILD_DATA_DATE
+    : LIVE_BUILD_DATA_DATE;
+}
 let lastCheckAt = 0;
 let checkPromise: Promise<void> | null = null;
 let scheduled = false;
@@ -13,7 +26,7 @@ async function checkRelease() {
   lastCheckAt = Date.now();
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 5000);
-  checkPromise = fetch('/data/json/meta.json', {
+  checkPromise = fetch(dataMetaUrl(), {
     cache: 'no-store',
     signal: controller.signal,
   })
@@ -27,7 +40,7 @@ async function checkRelease() {
       }>;
     })
     .then((release) => {
-      if (release.version && release.version !== BUILD_VERSION) {
+      if (release.version && release.version !== getBuildVersion()) {
         window.dispatchEvent(
           new CustomEvent('df5:update-available', { detail: release })
         );
@@ -75,11 +88,11 @@ export function DataVersionLoader() {
 }
 
 export function useDataVersion(): string {
-  return BUILD_VERSION;
+  return getBuildVersion();
 }
 
 export function useDataDate(): string {
-  return BUILD_DATA_DATE;
+  return getBuildDataDate();
 }
 
 export function useSeasonVersion(): number {

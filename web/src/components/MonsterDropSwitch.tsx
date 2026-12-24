@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTheme } from '../hooks/useTheme';
-import { useLanguage } from '../i18n/LanguageContext';
+import { useLanguage, withLangPrefix } from '../i18n/LanguageContext';
 import { useLocale } from '../i18n/useLocale';
 import type { MonsterLootItem, MonsterLootPool } from '../types/data';
 
@@ -167,7 +167,7 @@ export default function MonsterDropSwitch({ pools }: MonsterDropSwitchProps) {
           return (
             <Link
               key={`${item.page}-${item.suffix ?? 'base'}`}
-              to={`/${lang}/lootdrops/${item.page}/`}
+              to={withLangPrefix(`/${lang}/lootdrops/${item.page}/`, lang)}
               style={{
                 padding: '8px 15px',
                 border: `2px solid ${color}`,

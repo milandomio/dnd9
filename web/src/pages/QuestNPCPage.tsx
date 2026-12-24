@@ -6,6 +6,7 @@ import { useSSRData } from '../context/SSRDataContext';
 import { useDataVersion, useSeasonVersion } from '../hooks/useDataVersion';
 import { useTheme } from '../hooks/useTheme';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { dataUrl } from '../utils/dataUrl';
 import {
   isQuestSeasonCurrent,
@@ -154,12 +155,15 @@ export default function QuestNPCPage() {
           <QuestSearchBar
             allNpcs={data}
             onSelect={(r: QuestSearchResult) =>
-              navigate(`/${lang}/quest_npc/${r.npc.npc_name}`, {
-                state: {
-                  questNumber: r.quest.quest_number,
-                  searchText: r.quest.title,
-                },
-              })
+              navigate(
+                withLangPrefix(`/${lang}/quest_npc/${r.npc.npc_name}`, lang),
+                {
+                  state: {
+                    questNumber: r.quest.quest_number,
+                    searchText: r.quest.title,
+                  },
+                }
+              )
             }
           />
         </div>
@@ -280,7 +284,10 @@ export default function QuestNPCPage() {
                       }}
                     />
                     <Link
-                      to={`/${lang}/quest_npc/${npc.npc_name}`}
+                      to={withLangPrefix(
+                        `/${lang}/quest_npc/${npc.npc_name}`,
+                        lang
+                      )}
                       style={{
                         flex: 1,
                         minWidth: 0,

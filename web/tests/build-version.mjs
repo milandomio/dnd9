@@ -15,6 +15,8 @@ try {
     'web/public',
     'data/json',
     'data/img',
+    'data/test/json',
+    'data/test/img',
   ])
     mkdirSync(join(root, dir), { recursive: true });
   writeFileSync(join(root, 'web/src/app.tsx'), 'export const value = 1;');
@@ -33,6 +35,18 @@ try {
     join(root, 'data/img/map.webp'),
     Buffer.from([0x52, 0x49, 0x46, 0x46])
   );
+  writeFileSync(
+    join(root, 'data/test/json/items.json'),
+    JSON.stringify({ items: ['test'] })
+  );
+  writeFileSync(
+    join(root, 'data/test/json/meta.json'),
+    JSON.stringify({ generated: true })
+  );
+  writeFileSync(
+    join(root, 'data/test/img/map.webp'),
+    Buffer.from([0x52, 0x49, 0x46, 0x46, 0x54])
+  );
   writeFileSync(join(root, 'web/package-lock.json'), 'lock');
 
   const options = { base: '/', dataDate: '1700000000' };
@@ -46,6 +60,29 @@ try {
 
   const version = createBuildVersion(inputs);
   assert.match(version, /^v[0-9a-f]{24}$/);
+
+  const testOptions = { ...options, dataRoot: 'data/test' };
+  const testInputs = collectBuildInputs(root, true, testOptions);
+  const testPaths = testInputs.map(({ path }) => path);
+  assert(testPaths.includes('data/test/json/items.json'));
+  assert(testPaths.includes('data/test/img/map.webp'));
+  assert(!testPaths.includes('data/test/json/meta.json'));
+  assert(!testPaths.includes('data/json/items.json'));
+  const testVersion = createBuildVersion(testInputs);
+  assert.notEqual(testVersion, version);
+  writeFileSync(
+    join(root, 'data/test/json/items.json'),
+    JSON.stringify({ items: ['different'] })
+  );
+  assert.notEqual(
+    createBuildVersion(collectBuildInputs(root, true, testOptions)),
+    testVersion,
+    'test JSON must invalidate the test release'
+  );
+  writeFileSync(
+    join(root, 'data/test/json/items.json'),
+    JSON.stringify({ items: ['test'] })
+  );
   assert.equal(createBuildVersion([...inputs].reverse()), version);
   for (const [path, replacement] of [
     ['web/src/app.tsx', 'export const value = 2;'],

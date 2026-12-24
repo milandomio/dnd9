@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useMemo, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import type {
   ItemEntity,
@@ -33,7 +33,7 @@ import ReferenceDropRates from '../components/ReferenceDropRates';
 import CompositeRate from '../components/CompositeRate';
 import MapPanel from '../components/MapPanel';
 import MapImageRecognition from '../components/MapImageRecognition';
-import { dataUrl } from '../utils/dataUrl';
+import { dataUrl, getSiteProfile } from '../utils/dataUrl';
 import { formatGroupLabel } from '../utils/formatGroupLabel';
 import { HIDDEN_DROP_RATE_MODES, hasVisibleDropRate } from '../utils/dropRate';
 import { useLocale } from '../i18n/useLocale';
@@ -43,7 +43,7 @@ import {
   getRareModuleSpawnRate,
 } from '../utils/moduleSpawnRate';
 import { localizedSeoDescription } from '../i18n/seo';
-import { isRecognizableMapImage, mapImageUrl } from '../utils/mapImage';
+import { isRecognizableMapImage, useMapImageUrl } from '../utils/mapImage';
 import type { MapImageTemplate } from '../utils/mapImageRecognition';
 
 const GROUP_ORDER = [
@@ -92,6 +92,8 @@ function subPoolGenerationRate(coords: Coord[]): number {
 }
 
 export default function DetailPage() {
+  const mapImageUrl = useMapImageUrl();
+  const spawnOnly = getSiteProfile(useLocation().pathname) === 'test';
   const { page, name } = useParams<{ page: string; name: string }>();
   const dataKey = `${page}/${name ? decodeURIComponent(name) : ''}`;
   const ssrData = useSSRData<{
@@ -495,10 +497,12 @@ export default function DetailPage() {
         .sort(([, a], [, b]) => a.entry.spawn_rate - b.entry.spawn_rate);
       for (const [, { items, entry }] of sorted) {
         const rateStr = `${entry.spawn_rate}%`;
-        const dropStr = Object.entries(entry.drop_rates)
-          .filter(([m]) => !HIDDEN_DROP_RATE_MODES.has(m))
-          .map(([m, r]) => `[${m}:${r}%]`)
-          .join('');
+        const dropStr = spawnOnly
+          ? ''
+          : Object.entries(entry.drop_rates)
+              .filter(([m]) => !HIDDEN_DROP_RATE_MODES.has(m))
+              .map(([m, r]) => `[${m}:${r}%]`)
+              .join('');
         sections.push({
           sectionKey: `${groupName}__${entry.translation}`,
           groupName,
@@ -526,7 +530,7 @@ export default function DetailPage() {
       if (!match) continue;
       const sr = match.spawn_rate;
       const dr = match.drop_rates['豪客赛'] ?? 0;
-      const s = (sr * dr) / 100;
+      const s = spawnOnly ? (c.spawn_rate ?? sr) : (sr * dr) / 100;
       if (vc > 1) {
         const key = c.group_parent || `${c.file}::${vc}`;
         const group = varGroups.get(key);
@@ -628,7 +632,9 @@ export default function DetailPage() {
                 labelMatch(coord.label || '', entry.translation)
               );
               if (!match) return true;
-              return hasVisibleDropRate(match.drop_rates, modeFilter);
+              return spawnOnly
+                ? match.spawn_rate > 0
+                : hasVisibleDropRate(match.drop_rates, modeFilter);
             })
           : item.coords;
         const module = item.mod;
@@ -668,7 +674,12 @@ export default function DetailPage() {
             labelMatch(c.label || '', e.translation)
           );
           if (match) {
-            if (!hasVisibleDropRate(match.drop_rates, modeFilter)) continue;
+            if (
+              !(spawnOnly
+                ? match.spawn_rate > 0
+                : hasVisibleDropRate(match.drop_rates, modeFilter))
+            )
+              continue;
           }
           bottomCount++;
           bottomMapsSet.add(item.mapName);
@@ -786,28 +797,32 @@ export default function DetailPage() {
             alignItems: 'center',
           }}
         >
-          <span style={{ color: tokens.muted }}>
-            {ut('ui.filter.drop_rate')}：
-          </span>
-          <select
-            value={modeFilter}
-            onChange={(e) => setModeFilter(e.target.value)}
-            style={{
-              background: tokens.bg,
-              color: tokens.text,
-              border: `1px solid ${tokens.border}`,
-              borderRadius: 4,
-              padding: '2px 6px',
-              fontSize: 13,
-              cursor: 'pointer',
-            }}
-          >
-            <option value="">{ut('ui.filter.all')}</option>
-            <option value="PVE">{ut('ui.filter.pve')}</option>
-            <option value="普通">{ut('ui.filter.normal')}</option>
-            <option value="豪客赛">{ut('ui.filter.high_roller')}</option>
-            <option value="逆袭赛">{ut('ui.filter.counter_raid')}</option>
-          </select>
+          {!spawnOnly && (
+            <>
+              <span style={{ color: tokens.muted }}>
+                {ut('ui.filter.drop_rate')}：
+              </span>
+              <select
+                value={modeFilter}
+                onChange={(e) => setModeFilter(e.target.value)}
+                style={{
+                  background: tokens.bg,
+                  color: tokens.text,
+                  border: `1px solid ${tokens.border}`,
+                  borderRadius: 4,
+                  padding: '2px 6px',
+                  fontSize: 13,
+                  cursor: 'pointer',
+                }}
+              >
+                <option value="">{ut('ui.filter.all')}</option>
+                <option value="PVE">{ut('ui.filter.pve')}</option>
+                <option value="普通">{ut('ui.filter.normal')}</option>
+                <option value="豪客赛">{ut('ui.filter.high_roller')}</option>
+                <option value="逆袭赛">{ut('ui.filter.counter_raid')}</option>
+              </select>
+            </>
+          )}
           <label style={{ cursor: 'pointer', userSelect: 'none' }}>
             <input
               type="checkbox"
@@ -815,7 +830,11 @@ export default function DetailPage() {
               onChange={(e) => setHideZeroRate(e.target.checked)}
               style={{ marginRight: 3, cursor: 'pointer' }}
             />
-            {ut('ui.filter.hide_zero_rate')}
+            {ut(
+              spawnOnly
+                ? 'ui.filter.hide_zero_spawn_rate'
+                : 'ui.filter.hide_zero_rate'
+            )}
           </label>
           <MapImageRecognition
             templates={recognitionTemplates}
@@ -859,7 +878,9 @@ export default function DetailPage() {
                         labelMatch(c.label || '', e.translation)
                       );
                       if (!match) return true;
-                      return hasVisibleDropRate(match.drop_rates, modeFilter);
+                      return spawnOnly
+                        ? match.spawn_rate > 0
+                        : hasVisibleDropRate(match.drop_rates, modeFilter);
                     })
                   )
             }
@@ -907,6 +928,7 @@ export default function DetailPage() {
                   ) : (
                     sec.gdi.length > 0 && (
                       <ReferenceDropRates
+                        spawnOnly={spawnOnly}
                         entries={sec.gdi}
                         modeFilter={modeFilter}
                         style={{
@@ -927,7 +949,9 @@ export default function DetailPage() {
                       labelMatch(c.label || '', e.translation)
                     );
                     if (!match) return true;
-                    return hasVisibleDropRate(match.drop_rates, modeFilter);
+                    return spawnOnly
+                      ? match.spawn_rate > 0
+                      : hasVisibleDropRate(match.drop_rates, modeFilter);
                   })
                 : rawCoords;
               const subPoolRate = subPoolGenerationRate(mapCoords);
@@ -938,11 +962,13 @@ export default function DetailPage() {
               );
               const rareModuleSpawnRate = getRareModuleSpawnRate(mod);
               const baseModuleCompositeRate =
-                subPoolRate > 0 && matchedDropRate
-                  ? (subPoolRate *
-                      (matchedDropRate.drop_rates['豪客赛'] ?? 0)) /
-                    100
-                  : itemScore({ coords: mapCoords }, sec.gdi);
+                spawnOnly && subPoolRate > 0
+                  ? subPoolRate
+                  : subPoolRate > 0 && matchedDropRate
+                    ? (subPoolRate *
+                        (matchedDropRate.drop_rates['豪客赛'] ?? 0)) /
+                      100
+                    : itemScore({ coords: mapCoords }, sec.gdi);
               const moduleCompositeRate = applyModuleSpawnRate(
                 baseModuleCompositeRate,
                 mod
@@ -1202,6 +1228,7 @@ export default function DetailPage() {
                       >
                         {filteredGdi.length > 0 && (
                           <ReferenceDropRates
+                            spawnOnly={spawnOnly}
                             entries={filteredGdi}
                             modeFilter={modeFilter}
                             adjSpawnRate={adjRate}
@@ -1342,8 +1369,11 @@ export default function DetailPage() {
                     );
                   })()}
                   <CompositeRate
+                    labelKey={
+                      spawnOnly ? 'ui.detail.composite_spawn_rate' : undefined
+                    }
                     rate={moduleCompositeRate}
-                    spawnRate={subPoolRate}
+                    spawnRate={spawnOnly ? undefined : subPoolRate}
                   />
                   {debug && (
                     <div

@@ -17,6 +17,7 @@ import {
 import { useTheme } from '../hooks/useTheme';
 import { useSearchTargetSignal } from '../hooks/useSearchTargetSignal';
 import { useLocale } from '../i18n/useLocale';
+import { withLangPrefix } from '../i18n/LanguageContext';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import { dataUrl } from '../utils/dataUrl';
 import QuestSearchBar from '../components/QuestSearchBar';
@@ -286,12 +287,15 @@ export default function QuestNPCDetailPage() {
                   el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 });
               } else {
-                navigate(`/${lang}/quest_npc/${r.npc.npc_name}`, {
-                  state: {
-                    questNumber: r.quest.quest_number,
-                    searchText: r.quest.title,
-                  },
-                });
+                navigate(
+                  withLangPrefix(`/${lang}/quest_npc/${r.npc.npc_name}`, lang),
+                  {
+                    state: {
+                      questNumber: r.quest.quest_number,
+                      searchText: r.quest.title,
+                    },
+                  }
+                );
               }
             }}
           />
@@ -957,7 +961,10 @@ export default function QuestNPCDetailPage() {
                             <span>{ut('ui.quest_detail.prev_quest')}</span>
                           ) : req.npcName ? (
                             <Link
-                              to={`/${lang}/quest_npc/${req.npcName}`}
+                              to={withLangPrefix(
+                                `/${lang}/quest_npc/${req.npcName}`,
+                                lang
+                              )}
                               style={{
                                 color: tokens.accent,
                                 textDecoration: 'none',

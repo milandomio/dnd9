@@ -6,6 +6,7 @@ from config import (
     DB_PATH,
     LOG_DIR,
     OUTPUT_DIR,
+    PROFILE,
 )
 from craft_builder import build_and_save_crafts
 from db_freshness import has_usable_database
@@ -601,6 +602,7 @@ def run(
             used_translation_keys,
             lootdrop_group_info_by_item,
             _point_pools,
+            spawn_only=PROFILE == "test",
         )
         pipe.log(f"[PERF] lootdrops details: {time.perf_counter() - _lootdrop_details_started:.3f}s")
         pipe.log("[JSON] lootdrops detail files DONE")
@@ -616,7 +618,7 @@ def run(
             entity_data_by_type["monsters"],
             db,
             translations,
-            drop_engine,
+            None if PROFILE == "test" else drop_engine,
             rows=loot_pool_rows,
         )
         pipe.log(
@@ -629,7 +631,7 @@ def run(
             entity_data_by_type["props"],
             db,
             translations,
-            drop_engine,
+            None if PROFILE == "test" else drop_engine,
             fold_quality=False,
             rows=loot_pool_rows,
         )

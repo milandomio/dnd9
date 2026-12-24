@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTheme } from '../hooks/useTheme';
-import { useLanguage } from '../i18n/LanguageContext';
+import { useLanguage, withLangPrefix } from '../i18n/LanguageContext';
 import { useLocale } from '../i18n/useLocale';
 import { defaultVariantSuffix } from '../utils/variant';
 
@@ -71,9 +71,14 @@ export default function VariantSwitch({
           <Link
             aria-current={isActive ? 'page' : undefined}
             key={suffix}
-            to={`/${lang}/lootdrops/${itemName}_${suffix}/${
-              sources ? `?sources=${encodeURIComponent(sources.join(','))}` : ''
-            }`}
+            to={withLangPrefix(
+              `/${lang}/lootdrops/${itemName}_${suffix}/${
+                sources
+                  ? `?sources=${encodeURIComponent(sources.join(','))}`
+                  : ''
+              }`,
+              lang
+            )}
             style={{
               padding: '8px 15px',
               minHeight: 44,

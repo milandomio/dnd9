@@ -14,6 +14,7 @@ from config import (
     RARE_MODULE_TRANSLATIONS,
     SUPERHOARD_I18N_KEY,
 )
+from image_utils import module_image_sources
 from translator import (
     DEBUG_VARIANT_RE,
     DUMMY_AS_MONSTER,
@@ -43,7 +44,7 @@ def _save(output_dir: Path, filename: str, data: list | dict):
 
 def _match_in_dir(directory: Path, sl: str):
     """Match sl against webp/png files in a flat directory using the same logic as _resolve_img."""
-    files = _list_dir_files(directory)
+    files = [Path(name) for name in module_image_sources()] if directory == IMG_SRC else _list_dir_files(directory)
     stems_lower = {p.stem.lower(): p.stem for p in files}
     sl_lower = sl.lower()
     # exact
@@ -130,9 +131,9 @@ def build_modules_map(db, resolve_name, module_rotations: dict | None = None) ->
 
         # Fallback: strip variant suffixes (_D, _A, _S) from module_name and check IMG_SRC for .webp
         if art_status in ("not_found", "no_art") and img_name not in PLACEHOLDERS:  # noqa: SIM102
-            if not (IMG_SRC / f"{img_name}.webp").exists() and module_name:
+            if f"{img_name}.webp" not in module_image_sources() and module_name:
                 stripped = re.sub(r"_[A-Z]$", "", module_name)
-                if stripped != module_name and (IMG_SRC / f"{stripped}.webp").exists():
+                if stripped != module_name and f"{stripped}.webp" in module_image_sources():
                     img_name = stripped
 
         # Final fallback: if nothing matched and the only candidate was a placeholder,
@@ -142,7 +143,7 @@ def build_modules_map(db, resolve_name, module_rotations: dict | None = None) ->
             img_name = module_name or ""
         elif art_status == "not_found" and img_name == module_name == sl and map_image in PLACEHOLDERS:
             img_name = map_image
-        has_img = (IMG_SRC / f"{img_name}.webp").exists()
+        has_img = f"{img_name}.webp" in module_image_sources()
         # Final fallback: no image found → use placeholder so frontend shows a fallback
         if not has_img:
             img_name = "RareModule_1x1"
@@ -189,7 +190,7 @@ def build_modules_map(db, resolve_name, module_rotations: dict | None = None) ->
                 "size_y": 1,
                 "sl_base_name": override_name,
                 "img_name": resolved_name,
-                "has_img": (IMG_SRC / f"{resolved_name}.webp").exists(),
+                "has_img": f"{resolved_name}.webp" in module_image_sources(),
                 "offset_x": 0,
                 "offset_y": 0,
                 "rotate": 270,

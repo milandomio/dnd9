@@ -4,7 +4,16 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from config import HARDCODED_TRANSLATIONS, OUTPUT_DIR, hardcoded_translation_key
+from config import (
+    HARDCODED_TRANSLATIONS,
+    OUTPUT_DIR,
+    QUEST_CONTENT_DIR,
+    QUEST_DATA_DIR,
+    QUEST_EXPORT_ROOT,
+    QUEST_PROPS_DIR,
+    QUEST_REWARD_DIR,
+    hardcoded_translation_key,
+)
 from quest_extractor.quest_extractor import QuestExtractor
 from quest_extractor.translator import Translator
 
@@ -85,7 +94,15 @@ def run_quest_extraction(db, entity_classification=None):
         _get_entity_key_map(entity_classification)
 
     translator = Translator(language="zh-Hans", db=db)
-    extractor = QuestExtractor(translator=translator, db=db)
+    extractor = QuestExtractor(
+        translator=translator,
+        db=db,
+        quest_directory=str(QUEST_DATA_DIR),
+        content_directory=str(QUEST_CONTENT_DIR),
+        reward_directory=str(QUEST_REWARD_DIR),
+        props_directory=str(QUEST_PROPS_DIR),
+        export_root=str(QUEST_EXPORT_ROOT),
+    )
     quests = extractor.load_all_quests()
     print(f"  loaded {len(quests)} quests")
 

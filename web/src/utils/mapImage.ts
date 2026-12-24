@@ -1,16 +1,22 @@
+import { useCallback } from 'react';
+import { useLocation } from 'react-router-dom';
 import type { DungeonModule } from '../types/data';
-import { dataUrl } from './dataUrl';
+import { dataUrl, getSiteProfile } from './dataUrl';
 
-export function mapImageUrl(
-  module: DungeonModule | undefined,
-  placeholder = false
-): string {
-  const imageName = placeholder
-    ? 'RareModule_1x1'
-    : module?.img_name || module?.sl_base_name || 'RareModule_1x1';
-  return dataUrl(
-    import.meta.env.VITE_DATA_VERSION || 'dev',
-    `/data/img/${imageName}.webp`
+export function useMapImageUrl() {
+  const profile = getSiteProfile(useLocation().pathname);
+  const version =
+    (profile === 'test'
+      ? import.meta.env.VITE_TEST_DATA_VERSION
+      : import.meta.env.VITE_DATA_VERSION) || 'dev';
+  return useCallback(
+    (module: DungeonModule | undefined, placeholder = false) => {
+      const imageName = placeholder
+        ? 'RareModule_1x1'
+        : module?.img_name || module?.sl_base_name || 'RareModule_1x1';
+      return dataUrl(version, `/data/img/${imageName}.webp`, profile);
+    },
+    [profile, version]
   );
 }
 

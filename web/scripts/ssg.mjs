@@ -18,6 +18,7 @@ import { execSync } from 'child_process';
 import {
   readFileSync,
   writeFileSync,
+  existsSync,
   mkdirSync,
   cpSync,
   rmSync,
@@ -34,6 +35,9 @@ const ROOT = new URL('../../', import.meta.url).pathname;
 const DIST = join(WEB, 'dist');
 const SSR_OUT = join(WEB, 'dist-ssr');
 const DATA = join(ROOT, 'data', 'json');
+const TEST_DATA_ROOT = join(ROOT, 'data', 'test');
+const TEST_DATA = join(TEST_DATA_ROOT, 'json');
+const TEST_IMG = join(TEST_DATA_ROOT, 'img');
 const SITE = 'https://dnd9.icetar.com';
 const BASE = process.env.VITE_BASE || '/';
 const HOME_TITLE_DESCRIPTIONS = {
@@ -55,19 +59,23 @@ function readJSON(p) {
   return JSON.parse(readFileSync(p, 'utf-8'));
 }
 
-// ---- step 0: compute data version ----
-let latestMtime = 0;
-function scanDir(dir) {
-  for (const f of readdirSync(dir)) {
-    const fp = join(dir, f);
-    const st = statSync(fp);
-    if (st.isDirectory()) scanDir(fp);
-    else if (f.endsWith('.json') && f !== 'meta.json')
-      latestMtime = Math.max(latestMtime, st.mtimeMs);
+// ---- step 0: compute live and test data versions ----
+function latestJsonMtime(dir) {
+  if (!existsSync(dir)) return 0;
+  let latest = 0;
+  function scan(current) {
+    for (const f of readdirSync(current)) {
+      const fp = join(current, f);
+      const st = statSync(fp);
+      if (st.isDirectory()) scan(fp);
+      else if (f.endsWith('.json') && f !== 'meta.json')
+        latest = Math.max(latest, st.mtimeMs);
+    }
   }
+  scan(dir);
+  return latest;
 }
-scanDir(DATA);
-const dataDate = String(Math.floor(latestMtime / 1000));
+const dataDate = String(Math.floor(latestJsonMtime(DATA) / 1000));
 const SEASON_VERSION = 11;
 const dataVersion = createBuildVersion(
   collectBuildInputs(ROOT, QUICK, {
@@ -77,10 +85,32 @@ const dataVersion = createBuildVersion(
   })
 );
 const dataPathVersion = `r-${dataVersion}`;
+const hasTestData = existsSync(join(TEST_DATA, 'index.json'));
+const testDataDate = hasTestData
+  ? String(Math.floor(latestJsonMtime(TEST_DATA) / 1000))
+  : '';
+const testDataVersion = hasTestData
+  ? createBuildVersion(
+      collectBuildInputs(ROOT, QUICK, {
+        base: BASE,
+        dataDate: testDataDate,
+        seasonVersion: SEASON_VERSION,
+        profile: 'test',
+        dataRoot: 'data/test',
+      })
+    )
+  : '';
 process.env.VITE_DATA_VERSION = dataVersion;
 process.env.VITE_DATA_DATE = dataDate;
+process.env.VITE_TEST_DATA_VERSION = testDataVersion;
+process.env.VITE_TEST_DATA_DATE = testDataDate;
 process.env.VITE_SEASON_VERSION = String(SEASON_VERSION);
-console.log(`[ssg] release version: ${dataVersion}, data date: ${dataDate}`);
+console.log(`[ssg] live release: ${dataVersion}, data date: ${dataDate}`);
+console.log(
+  hasTestData
+    ? `[ssg] test release: ${testDataVersion}, data date: ${testDataDate}`
+    : '[ssg] test data absent; /test/ link and shell omitted'
+);
 
 // ---- step 1: build client ----
 console.log('[ssg] building client SPA…');
@@ -106,23 +136,43 @@ function copyDeep(src, dest) {
     }
   }
 }
-// Write meta.json before copying so /data/json/meta.json remains available for
-// version checks while large JSON files live only under /data/{version}/json/.
-writeFileSync(
-  join(DATA, 'meta.json'),
-  JSON.stringify({
-    schemaVersion: 2,
-    version: dataVersion,
-    dataDate,
-    seasonVersion: SEASON_VERSION,
-  })
-);
+// Keep generated metadata in dist only; source data trees remain untouched.
+// Large JSON files live only under /data/{version}/json/.
+const liveMeta = JSON.stringify({
+  schemaVersion: 2,
+  version: dataVersion,
+  dataDate,
+  seasonVersion: SEASON_VERSION,
+});
 copyDeep(publicJsonDir, vJsonDir);
 copyDeep(publicImgDir, vImgDir);
 rmSync(join(vJsonDir, 'meta.json'), { force: true });
 rmSync(publicJsonDir, { recursive: true, force: true });
 mkdirSync(publicJsonDir, { recursive: true });
-cpSync(join(DATA, 'meta.json'), join(publicJsonDir, 'meta.json'));
+writeFileSync(join(publicJsonDir, 'meta.json'), liveMeta);
+
+if (hasTestData) {
+  const testPublicJsonDir = join(DIST, 'data', 'test', 'json');
+  const testVersionRoot = join(DIST, 'data', 'test', `r-${testDataVersion}`);
+  const testVersionJsonDir = join(testVersionRoot, 'json');
+  const testVersionImgDir = join(testVersionRoot, 'img');
+  mkdirSync(testVersionJsonDir, { recursive: true });
+  mkdirSync(testVersionImgDir, { recursive: true });
+  const testMeta = JSON.stringify({
+    schemaVersion: 2,
+    version: testDataVersion,
+    dataDate: testDataDate,
+    seasonVersion: SEASON_VERSION,
+    profile: 'test',
+  });
+  copyDeep(TEST_DATA, testVersionJsonDir);
+  if (existsSync(TEST_IMG)) copyDeep(TEST_IMG, testVersionImgDir);
+  rmSync(join(testVersionJsonDir, 'meta.json'), { force: true });
+  rmSync(testPublicJsonDir, { recursive: true, force: true });
+  rmSync(join(DIST, 'data', 'test', 'img'), { recursive: true, force: true });
+  mkdirSync(testPublicJsonDir, { recursive: true });
+  writeFileSync(join(testPublicJsonDir, 'meta.json'), testMeta);
+}
 
 const legacyDataVersion = Number(dataDate).toString(36);
 rmSync(publicImgDir, { recursive: true, force: true });
@@ -1422,6 +1472,52 @@ const urlsPerLanguage =
 console.log(
   `[ssg] ${sitemapFiles.length} language sitemap files generated (${urlsPerLanguage} URLs per language)`
 );
+
+if (hasTestData) {
+  const rootShell = readFileSync(join(DIST, 'index.html'), 'utf8');
+  const versionedTestShell = rootShell.replace(
+    /(<meta name="df5-version" content=")[^"]*(">)/,
+    `$1${testDataVersion}$2`
+  );
+  if (versionedTestShell === rootShell)
+    throw new Error('[ssg] test shell could not set its release version');
+
+  for (const lang of LANGS) {
+    const testShell = versionedTestShell.replace(
+      /(<html[^>]*\blang=")[^"]*(")/,
+      `$1${lang}$2`
+    );
+    const testShellDir = join(DIST, lang, 'test');
+    mkdirSync(testShellDir, { recursive: true });
+    writeFileSync(join(testShellDir, 'index.html'), testShell, 'utf8');
+    writeFileSync(join(DIST, lang, 'test-shell.html'), testShell, 'utf8');
+
+    redirectRules.push(
+      `/test/${lang} /${lang}/test/ 301`,
+      `/test/${lang}/ /${lang}/test/ 301`,
+      `/test/${lang}/* /${lang}/test/:splat 301`,
+      `/${lang}/test/index.html /${lang}/test/ 301`,
+      `/${lang}/test /${lang}/test/ 301`,
+      `/${lang}/test/ /${lang}/test-shell.html 200`,
+      `/${lang}/test/* /${lang}/test-shell.html 200`
+    );
+  }
+
+  const defaultTestHome = `/${DEFAULT_LANG}/test/`;
+  redirectRules.push(
+    `/test ${defaultTestHome} 301`,
+    `/test/ ${defaultTestHome} 301`,
+    `/test/* ${defaultTestHome}:splat 301`
+  );
+  writeFileSync(
+    join(DIST, '_redirects'),
+    `${redirectRules.join('\n')}\n`,
+    'utf8'
+  );
+  console.log(
+    `[ssg] test shells and legacy redirects generated for ${LANGS.length} languages`
+  );
+}
 
 function countDistFiles(dir) {
   let files = 0;

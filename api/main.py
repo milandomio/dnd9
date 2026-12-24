@@ -8,8 +8,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 
 from collector import run
-from config import DATA_DELIVERY_DIR, DB_PATH, IMG_SRC, LOG_DIR, OUTPUT_DIR
+from config import DATA_DELIVERY_DIR, DB_PATH, LOG_DIR, OUTPUT_DIR
 from db_freshness import inspect_database
+from image_utils import module_image_sources
 from pipeline_timer import PipelineTimer
 
 PLACEHOLDER_IMG = "RareModule_1x1"
@@ -57,11 +58,11 @@ def _deliver(timer: PipelineTimer | None = None):
     (json_dst / "meta.json").write_text(json.dumps(meta, separators=(",", ":")), encoding="utf-8")
     img_dst = dst / "img"
     img_dst.mkdir(parents=True, exist_ok=True)
-    if IMG_SRC.exists():
-        for f in IMG_SRC.iterdir():
-            shutil.copy2(f, img_dst / f.name)
+    images = module_image_sources()
+    for name, source in images.items():
+        shutil.copy2(source, img_dst / name)
 
-    img_count = len(list(IMG_SRC.iterdir())) if IMG_SRC.exists() else 0
+    img_count = len(images)
     if timer:
         timer.end_step()
     print(f"\n[DELIVER] data delivered to {dst}")

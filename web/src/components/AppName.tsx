@@ -1,8 +1,11 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useTheme } from '../hooks/useTheme';
 import { useLocale } from '../i18n/useLocale';
-import { useLanguage, stripLangPrefix } from '../i18n/LanguageContext';
-import { DEFAULT_LANG } from '../i18n/locale';
+import {
+  useLanguage,
+  stripLangPrefix,
+  withLangPrefix as buildLangPath,
+} from '../i18n/LanguageContext';
 
 /**
  * Site name in the navbar, right after the search box. Links back to the home
@@ -15,7 +18,7 @@ export default function AppName() {
   const { lang } = useLanguage();
   const { pathname } = useLocation();
   const isHome = stripLangPrefix(pathname) === '/';
-  const homePath = lang === DEFAULT_LANG ? '/' : `/${lang}/`;
+  const homePath = buildLangPath('/', lang, false);
 
   const title = (
     <Link

@@ -15,19 +15,19 @@ import { useSearchIndex, type SearchEntry } from '../hooks/useSearchIndex';
 import {
   SUPPORTED_LANGS,
   LANG_DISPLAY_NAME,
-  DEFAULT_LANG,
   type SupportedLang,
 } from '../i18n/locale';
 import {
   useLanguage,
   stripLangPrefix,
-  withLangPrefix,
+  withLangPrefix as buildLangPath,
 } from '../i18n/LanguageContext';
 import { useLocale } from '../i18n/useLocale';
 import { useSSRData } from '../context/SSRDataContext';
 import { DataVersionLoader } from '../hooks/useDataVersion';
 import { SEARCH_TARGET_EVENT } from '../hooks/useSearchTargetSignal';
 import { formatGroupLabel } from '../utils/formatGroupLabel';
+import { getSiteProfile } from '../utils/dataUrl';
 import AutoScrollButton from './AutoScrollButton';
 import AppName from './AppName';
 
@@ -66,7 +66,7 @@ function localizedHref(
   hash: string,
   nextLang: SupportedLang
 ) {
-  const localized = withLangPrefix(path, nextLang);
+  const localized = buildLangPath(path, nextLang);
   const canonicalPath =
     localized === '/' ? '/' : localized.replace(/\/?$/, '/');
   return `${canonicalPath}${search}${hash}`;
@@ -239,7 +239,14 @@ export default function NavBar() {
     transition: 'all 0.2s',
   };
 
+  const isTestProfile = getSiteProfile(location.pathname) === 'test';
   const breadcrumbs: { label: string; path: string }[] = [];
+  if (isTestProfile) {
+    breadcrumbs.push({
+      label: ut('ui.nav.test'),
+      path: `/${lang}/test/`,
+    });
+  }
   if (!isDetailTemplate && parts.length >= 2) {
     for (let i = 0; i < parts.length - 1; i++) {
       const key = parts[i];
@@ -675,7 +682,7 @@ export default function NavBar() {
             </Link>
           ))}
           <Link
-            to={lang === DEFAULT_LANG ? '/' : `/${lang}/`}
+            to={buildLangPath('/', lang, false)}
             style={linkStyle}
             onMouseEnter={(e) => {
               e.currentTarget.style.background = tokens.accent;

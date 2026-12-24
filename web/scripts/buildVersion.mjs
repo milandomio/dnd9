@@ -46,8 +46,9 @@ export function collectBuildInputs(root, quick = false, options = {}) {
   }
   addTree('web/src');
   addTree('web/public', { skipPublicData: true });
-  addTree('data/json', { skipMeta: true });
-  addTree('data/img');
+  const dataRoot = options.dataRoot ?? 'data';
+  addTree(`${dataRoot}/json`, { skipMeta: true });
+  addTree(`${dataRoot}/img`);
   inputs.push({
     path: 'build-options',
     content: JSON.stringify({ mode: quick ? 'quick' : 'full', ...options }),

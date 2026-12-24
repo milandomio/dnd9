@@ -1,3 +1,4 @@
+import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,6 +23,32 @@ const EXPECTED_PLACEHOLDER = {
   'zh-Hant': '搜尋物品/怪物/實體...',
 };
 
+const TEST_CRUMB_LABEL = {
+  'zh-Hans': '测试服',
+  en: 'Test',
+  de: 'Testserver',
+  es: 'Pruebas',
+  fr: 'Test',
+  ja: 'テスト',
+  ko: '테스트',
+  'pt-BR': 'Teste',
+  ru: 'Тест',
+  'zh-Hant': '測試服',
+};
+
+const HOME_LINK_LABEL = {
+  'zh-Hans': '返回首页',
+  en: 'Home',
+  de: 'Startseite',
+  es: 'Inicio',
+  fr: 'Accueil',
+  ja: 'ホーム',
+  ko: '홈',
+  'pt-BR': 'Início',
+  ru: 'Главная',
+  'zh-Hant': '回首頁',
+};
+
 const LANGS = [
   'zh-Hans',
   'en',
@@ -39,9 +66,30 @@ const HOME_PAGES = LANGS.map((lang) => ({
   desc: `HomePage(${lang})`,
   lang,
 }));
+const TEST_HOME_PAGES = LANGS.map((lang) => ({
+  path: `/${lang}/test/`,
+  desc: `TestHomePage(${lang})`,
+  lang,
+  dataProfile: 'test',
+  expectedHrefs: [`/${lang}/test/lootdrops/`],
+}));
 
 const PAGES = [
   ...HOME_PAGES,
+  ...TEST_HOME_PAGES,
+  {
+    path: '/zh-Hans/test/lootdrops/',
+    desc: 'TestLootdropsList',
+    lang: 'zh-Hans',
+    dataProfile: 'test',
+  },
+  {
+    path: '/test/zh-Hans/',
+    desc: 'LegacyTestHome',
+    lang: 'zh-Hans',
+    dataProfile: 'test',
+    expectedFinalPath: '/zh-Hans/test/',
+  },
   { path: '/zh-Hans/items/', desc: 'ItemsList', lang: 'zh-Hans' },
   { path: '/en/items/', desc: 'ItemsList(en)', lang: 'en' },
   { path: '/ja/items/', desc: 'ItemsList(ja)', lang: 'ja' },
@@ -165,6 +213,8 @@ async function testPage(
     path,
     desc,
     lang,
+    dataProfile,
+    expectedFinalPath,
     textChecks = [],
     staticDescriptionChecks = [],
     expectedHrefs = [],
@@ -203,6 +253,13 @@ async function testPage(
       resourceErrors.push(`${url}: HTTP ${response.status()}`);
     }
   });
+  const profileDataResponse = dataProfile
+    ? page.waitForResponse(
+        (response) =>
+          new URL(response.url()).pathname.includes(`/data/${dataProfile}/`),
+        { timeout: TIMEOUT }
+      )
+    : null;
 
   try {
     const staticResponse = await fetch(`${BASE}${path}`);
@@ -232,6 +289,11 @@ async function testPage(
       throw new Error(`document HTTP ${response?.status() ?? 'none'}`);
 
     await page.locator('#root').waitFor({ state: 'visible', timeout: TIMEOUT });
+    if (expectedFinalPath) {
+      await page.waitForURL((url) => url.pathname === expectedFinalPath, {
+        timeout: TIMEOUT,
+      });
+    }
     const placeholder = EXPECTED_PLACEHOLDER[lang];
     await page
       .locator(`input[placeholder=${JSON.stringify(placeholder)}]`)
@@ -242,6 +304,12 @@ async function testPage(
       undefined,
       { timeout: TIMEOUT }
     );
+    if (profileDataResponse) {
+      const dataResponse = await profileDataResponse;
+      if (!dataResponse.ok()) {
+        throw new Error(`${dataProfile} data HTTP ${dataResponse.status()}`);
+      }
+    }
 
     const title = await page.title();
     const htmlLang = await page.locator('html').getAttribute('lang');
@@ -276,6 +344,28 @@ async function testPage(
     for (const { pattern, expected } of textChecks) {
       if (pattern.test(rootText) !== expected) {
         throw new Error(`text check failed: ${pattern} expected=${expected}`);
+      }
+    }
+    if (dataProfile === 'test') {
+      const testHomeHref = `/${lang}/test/`;
+      const testBreadcrumb = page
+        .locator(`a[href=${JSON.stringify(testHomeHref)}]`)
+        .filter({ hasText: TEST_CRUMB_LABEL[lang] });
+      if ((await testBreadcrumb.count()) === 0) {
+        throw new Error(`missing test breadcrumb: ${testHomeHref}`);
+      }
+      const liveHomeHref = `/${lang}/`;
+      const homeLink = page
+        .locator(`a[href=${JSON.stringify(liveHomeHref)}]`)
+        .filter({ hasText: HOME_LINK_LABEL[lang] });
+      if ((await homeLink.count()) === 0) {
+        throw new Error(`missing live home link: ${liveHomeHref}`);
+      }
+      const brandHomeHref = await page
+        .locator('.navbar-brand a')
+        .getAttribute('href');
+      if (brandHomeHref !== liveHomeHref) {
+        throw new Error(`brand home href=${brandHomeHref}`);
       }
     }
     for (const href of expectedHrefs) {
@@ -530,6 +620,23 @@ async function testLargeLootdropReferenceLoading(browser) {
 }
 
 async function main() {
+  const redirectsPath = path.join(REPO_ROOT, 'web', 'dist', '_redirects');
+  const redirects = fs.readFileSync(redirectsPath, 'utf8');
+  const requiredRedirects = [
+    `/ /zh-Hans/ 301`,
+    ...LANGS.flatMap((lang) => [
+      `/test/${lang}/* /${lang}/test/:splat 301`,
+      `/${lang}/test /${lang}/test/ 301`,
+      `/${lang}/test/* /${lang}/test-shell.html 200`,
+    ]),
+  ];
+  for (const rule of requiredRedirects) {
+    assert.ok(redirects.includes(rule), `missing _redirects rule: ${rule}`);
+  }
+  console.log(
+    `PASS test route redirects preserved for ${LANGS.length} languages`
+  );
+
   const browser = await chromium.launch({ headless: true });
   const failures = [];
 

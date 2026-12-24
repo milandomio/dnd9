@@ -43,7 +43,25 @@ function AntdLocaleProvider({ children }: { children: ReactNode }) {
  */
 function AppRoutes() {
   const location = useLocation();
-  const segment = location.pathname.split('/').filter(Boolean)[0];
+  const pathSegments = location.pathname.split('/').filter(Boolean);
+  const segment = pathSegments[0];
+
+  if (segment === 'test') {
+    const hasLegacyLang = isSupportedLang(pathSegments[1]);
+    const lang = hasLegacyLang ? pathSegments[1] : DEFAULT_LANG;
+    const routeParts = pathSegments.slice(hasLegacyLang ? 2 : 1);
+    const trailingSlash = location.pathname.endsWith('/');
+    const routeSuffix = routeParts.length
+      ? `/${routeParts.join('/')}${trailingSlash ? '/' : ''}`
+      : '/';
+    return (
+      <Navigate
+        to={`/${lang}/test${routeSuffix}${location.search}${location.hash}`}
+        replace
+      />
+    );
+  }
+
   if (segment && !isSupportedLang(segment)) {
     return (
       <Navigate
@@ -56,6 +74,39 @@ function AppRoutes() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/:lang" element={<HomePage />} />
+      <Route path="/:lang/test" element={<HomePage />} />
+      <Route path="/:lang/test/quest_npc" element={<QuestNPCPage />} />
+      <Route
+        path="/:lang/test/quest_npc/:npc_name"
+        element={<QuestNPCDetailPage />}
+      />
+      <Route
+        path="/:lang/test/dungeon_modules"
+        element={<DungeonModulesPage />}
+      />
+      <Route
+        path="/:lang/test/dungeon_modules/:group"
+        element={<DungeonModuleGroupPage />}
+      />
+      <Route
+        path="/:lang/test/dungeon_modules/:group/:name"
+        element={<DungeonModuleDetailPage />}
+      />
+      <Route path="/:lang/test/lights" element={<LightsPage />} />
+      <Route path="/:lang/test/dungeon_timer" element={<DungeonTimerPage />} />
+      <Route path="/:lang/test/crafts" element={<CraftsPage />} />
+      <Route path="/:lang/test/crafts/:merchant" element={<CraftsPage />} />
+      <Route path="/:lang/test/dungeon_shops" element={<DungeonShopsPage />} />
+      <Route
+        path="/:lang/test/dungeon_shops/:region"
+        element={<DungeonShopDetailPage />}
+      />
+      <Route
+        path="/:lang/test/lootdrops/:name"
+        element={<LootdropDetailPage />}
+      />
+      <Route path="/:lang/test/:page" element={<ListPage />} />
+      <Route path="/:lang/test/:page/:name" element={<DetailPage />} />
       <Route path="/:lang/quest_npc" element={<QuestNPCPage />} />
       <Route
         path="/:lang/quest_npc/:npc_name"

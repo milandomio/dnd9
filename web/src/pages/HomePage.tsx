@@ -3,11 +3,11 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import type { IndexEntry } from '../types/data';
 import { useDataVersion } from '../hooks/useDataVersion';
-import { dataUrl } from '../utils/dataUrl';
+import { dataUrl, getSiteProfile } from '../utils/dataUrl';
 import { useSSRData } from '../context/SSRDataContext';
 import { useTheme } from '../hooks/useTheme';
 import { useLocale } from '../i18n/useLocale';
-import { useLanguage } from '../i18n/LanguageContext';
+import { useLanguage, withLangPrefix } from '../i18n/LanguageContext';
 import { ssrLocalizedTitle } from '../i18n/ssrTitle';
 import { localizedSeoDescription } from '../i18n/seo';
 
@@ -118,6 +118,19 @@ const CARD_GRID_STYLE = {
   gap: 14,
 } as const;
 
+const TEST_SERVER_LABELS: Record<string, string> = {
+  'zh-Hans': '测试服',
+  'zh-Hant': '測試服',
+  en: 'Test Server',
+  de: 'Testserver',
+  es: 'Servidor de prueba',
+  fr: 'Serveur de test',
+  ja: 'テストサーバー',
+  ko: '테스트 서버',
+  'pt-BR': 'Servidor de teste',
+  ru: 'Тестовый сервер',
+};
+
 export default function HomePage() {
   const ssrData = useSSRData<IndexEntry[]>('home');
   const [data, setData] = useState<IndexEntry[]>(ssrData || []);
@@ -139,13 +152,17 @@ export default function HomePage() {
   }, [ssrData, dataVersion]);
 
   const entries = data.filter((e) => !('_comment' in e));
+  const showTestServer =
+    Boolean(import.meta.env.VITE_TEST_DATA_VERSION) &&
+    getSiteProfile() === 'live';
+  const testServerLabel = TEST_SERVER_LABELS[lang] ?? TEST_SERVER_LABELS.en;
 
   const renderCard = (entry: IndexEntry) => {
     const t = CARD_THEME[entry.page] ?? DEFAULT_THEME;
     return (
       <Link
         key={entry.page}
-        to={`/${lang}/${entry.page}/`}
+        to={withLangPrefix(`/${lang}/${entry.page}/`, lang)}
         style={{
           textDecoration: 'none',
           display: 'block',
@@ -236,7 +253,67 @@ export default function HomePage() {
         <meta property="og:description" content={description} />
         <meta property="og:type" content="website" />
       </Helmet>
-      <div style={CARD_GRID_STYLE}>{entries.map(renderCard)}</div>
+      <div style={CARD_GRID_STYLE}>
+        {showTestServer && (
+          <Link
+            data-testid="test-site-link"
+            to={`/${lang}/test/`}
+            aria-label={testServerLabel}
+            style={{
+              textDecoration: 'none',
+              display: 'block',
+              background: tokens.surface,
+              border: '2px solid #1677ff',
+              borderRadius: 16,
+              padding: '18px 16px',
+              textAlign: 'center',
+              transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+              boxShadow: `0 4px 6px ${tokens.darkShadow}`,
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.background = dark
+                ? 'linear-gradient(145deg, #17345f, #254b7b)'
+                : 'linear-gradient(145deg, #e6f4ff, #cfe8ff)';
+              e.currentTarget.style.transform = 'translateY(-8px) scale(1.02)';
+              e.currentTarget.style.boxShadow = `0 12px 24px ${tokens.deepShadow}`;
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.background = tokens.surface;
+              e.currentTarget.style.transform = 'none';
+              e.currentTarget.style.boxShadow = `0 4px 6px ${tokens.darkShadow}`;
+            }}
+          >
+            <div
+              aria-hidden="true"
+              style={{
+                height: 54,
+                display: 'grid',
+                placeItems: 'center',
+                color: '#1677ff',
+                fontSize: 15,
+                fontWeight: 800,
+                letterSpacing: 1.2,
+              }}
+            >
+              TEST
+            </div>
+            <div
+              style={{
+                color: tokens.text,
+                fontSize: 20,
+                fontWeight: 'bold',
+                marginBottom: 2,
+              }}
+            >
+              【{testServerLabel}】
+            </div>
+            <div style={{ color: dark ? '#b7d7ff' : '#0b3b91', fontSize: 13 }}>
+              {lang.startsWith('zh') ? '独立测试服数据' : 'Separate test data'}
+            </div>
+          </Link>
+        )}
+        {entries.map(renderCard)}
+      </div>
 
       <div
         style={{
@@ -250,7 +327,7 @@ export default function HomePage() {
       >
         <span>{ut('ui.home.experimental')}：</span>
         <Link
-          to={`/${lang}/dungeon_timer/`}
+          to={withLangPrefix(`/${lang}/dungeon_timer/`, lang)}
           style={{
             color: tokens.accent,
             textDecoration: 'none',

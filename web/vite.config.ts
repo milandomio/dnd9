@@ -65,12 +65,14 @@ export default defineConfig(() => {
             },
             {
               // Always prefer the deployed version online; retain the last response for offline startup.
-              urlPattern: ({ url }) => url.pathname === '/data/json/meta.json',
+              urlPattern: ({ url }) =>
+                url.pathname === '/data/json/meta.json' ||
+                url.pathname === '/data/test/json/meta.json',
               handler: 'NetworkOnly',
             },
             {
               urlPattern: ({ url }) =>
-                /^\/data\/(?:r-v[0-9a-f]{24}|[a-z0-9]+)\/(?:json|img)\//.test(
+                /^\/data\/(?:test\/)?(?:r-v[0-9a-f]{24}|[a-z0-9]+)\/(?:json|img)\//.test(
                   url.pathname
                 ),
               handler: 'CacheFirst',
