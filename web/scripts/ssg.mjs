@@ -1498,8 +1498,9 @@ if (hasTestData) {
       `/test/${lang}/* /${lang}/test/:splat 301`,
       `/${lang}/test/index.html /${lang}/test/ 301`,
       `/${lang}/test /${lang}/test/ 301`,
-      `/${lang}/test/ /${lang}/test-shell.html 200`,
-      `/${lang}/test/* /${lang}/test-shell.html 200`
+      // Pages redirects .html URLs to their extensionless canonical form.
+      `/${lang}/test/ /${lang}/test-shell 200`,
+      `/${lang}/test/* /${lang}/test-shell 200`
     );
   }
 
