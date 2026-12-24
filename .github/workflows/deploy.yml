@@ -31,7 +31,12 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
 
-      - name: Run data pipeline
+      - name: Run live data pipeline
+        run: python api/main.py
+
+      - name: Run test data pipeline
+        env:
+          DARKFIND_PROFILE: test
         run: python api/main.py
 
       - name: Install web deps

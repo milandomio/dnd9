@@ -1,3 +1,4 @@
+import os
 import re
 from pathlib import Path
 
@@ -8,8 +9,28 @@ API_DIR = SRC_DIR.parent
 # DarkFindV5/
 PROJECT_DIR = API_DIR.parent
 
-GAME_ROOT = PROJECT_DIR.parent / "Output" / "Exports" / "DungeonCrawler" / "Content" / "DungeonCrawler"
-DATA_DIR = GAME_ROOT / "Data" / "Generated" / "V2"
+PROFILE = os.environ.get("DARKFIND_PROFILE", "live").strip().lower()
+if PROFILE not in {"live", "test"}:
+    raise ValueError(f"Unsupported DARKFIND_PROFILE: {PROFILE!r}; expected 'live' or 'test'")
+
+EXPORT_NAME = "DungeonCrawler" if PROFILE == "live" else "DungeonCrawler-Test"
+DEFAULT_GAME_ROOT = PROJECT_DIR.parent / "Output" / "Exports" / EXPORT_NAME / "Content" / "DungeonCrawler"
+GAME_ROOT = Path(os.environ.get("DARKFIND_GAME_ROOT", str(DEFAULT_GAME_ROOT))).expanduser().resolve()
+DATA_DIR = GAME_ROOT / "Data" / "Generated"
+if PROFILE == "live":
+    DATA_DIR = DATA_DIR / "V2"
+    QUEST_DATA_DIR = DATA_DIR / "Quest" / "Quest"
+    QUEST_CONTENT_DIR = DATA_DIR / "Quest"
+    QUEST_REWARD_DIR = DATA_DIR / "Quest" / "QuestReward"
+else:
+    # Test assets moved out of Generated/V2. The current test package has no
+    # Id_Quest JSON assets; pointing here intentionally prevents live quest reuse.
+    QUEST_DATA_DIR = GAME_ROOT / "Data" / "DataAsset" / "Quest"
+    QUEST_CONTENT_DIR = QUEST_DATA_DIR
+    QUEST_REWARD_DIR = QUEST_DATA_DIR
+QUEST_PROPS_DIR = DATA_DIR / "Props" / "Props"
+QUEST_EXPORT_ROOT = GAME_ROOT
+
 MAPS_DIR = GAME_ROOT / "Maps" / "Dungeon" / "Modules"
 
 LOCALIZATION_DIR = GAME_ROOT.parent / "Localization" / "Game" / "zh-Hans"
@@ -41,16 +62,21 @@ CRAFT_STOCK_DIR = DATA_DIR / "Merchant" / "StockCraft"
 SPAWNER_DIR = DATA_DIR / "Spawner" / "Spawner"
 ART_DIR = DATA_DIR / "Art"
 
-# DB 文件
-DB_PATH = API_DIR / "data" / "darkfindv5.db"
-# JSON 输出（collector 写入到此）
-OUTPUT_DIR = API_DIR / "output" / "json"
-# 日志目录
-LOG_DIR = API_DIR / "logs"
-# 图片源目录
+
+def _profile_path(env_name: str, default: Path) -> Path:
+    return Path(os.environ.get(env_name, str(default))).expanduser().resolve()
+
+
+# Each profile owns every mutable artifact. Live paths remain backward compatible.
+_profile_data_dir = API_DIR / "data" / ("test" if PROFILE == "test" else "")
+_profile_output_dir = API_DIR / "output" / ("test" if PROFILE == "test" else "")
+_profile_log_dir = API_DIR / "logs" / ("test" if PROFILE == "test" else "")
+_profile_delivery_dir = PROJECT_DIR / "data" / ("test" if PROFILE == "test" else "")
+DB_PATH = _profile_path("DARKFIND_DB_PATH", _profile_data_dir / "darkfindv5.db")
+OUTPUT_DIR = _profile_path("DARKFIND_OUTPUT_DIR", _profile_output_dir / "json")
+LOG_DIR = _profile_path("DARKFIND_LOG_DIR", _profile_log_dir)
 IMG_SRC = SRC_DIR / "img"
-# 交付目标（前端构建时从此读取）
-DATA_DELIVERY_DIR = PROJECT_DIR / "data"
+DATA_DELIVERY_DIR = _profile_path("DARKFIND_DATA_DELIVERY_DIR", _profile_delivery_dir)
 
 SPAWNER_ALIAS_MAP = {
     "ReinforcedDungeonDoor02": "ReinforcedDungeonDoor01",
