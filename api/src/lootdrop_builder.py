@@ -470,8 +470,20 @@ def build_and_save_lootdrop_details(
     used_translation_keys: set[str] | None = None,
     lootdrop_group_info_out: dict[str, dict[str, list[dict]]] | None = None,
     point_pools: dict | None = None,
+    *,
+    spawn_only: bool = False,
 ) -> dict[str, float]:
     """Build and save lootdrop detail files. Returns item_max_score."""
+
+    def source_score(entry: dict) -> float:
+        spawn_rate = entry["spawn_rate"]
+        return spawn_rate if spawn_only else spawn_rate * entry["drop_rates"].get("豪客赛", 0) / 100
+
+    def has_rate(entry: dict) -> bool:
+        if spawn_only:
+            return entry["spawn_rate"] > 0
+        return any(rate > 0 for rate in entry["drop_rates"].values())
+
     _timings: dict[str, float] = {
         "setup": 0.0,
         "source_coords": 0.0,
@@ -780,14 +792,18 @@ def build_and_save_lootdrop_details(
                 _en = _m_data.get("entity_name", _m_data["name"])
                 # synthetic special: rates keyed under real entity GoldChest_UnderSea
                 _rate_en = "GoldChest_UnderSea" if _en == GOLDCHEST_SPECIAL else _en
-                _dr = drop_engine.get_group_drop_rates(item_name, _rate_en, _g, _rate_profile)
-                if not _dr:
+                _dr = (
+                    drop_engine.get_graded_ore_rates(item_name, _rate_en, _g)
+                    if spawn_only
+                    else drop_engine.get_group_drop_rates(item_name, _rate_en, _g, _rate_profile)
+                )
+                if not spawn_only and not _dr:
                     _dr = (
                         drop_engine.get_group_drop_rates(item_name, "GoldChest", _g, _rate_profile)
                         if _en == GOLDCHEST_SPECIAL
                         else None
                     )
-                if not _dr:
+                if not spawn_only and not _dr:
                     _dr = {"PVE": 0, "普通": 0, "豪客赛": 0}
                 _coord_labels = {_c["label"] for _c in _m_data["coords"] if _c.get("label")}
                 if _has_locked:
@@ -890,14 +906,14 @@ def build_and_save_lootdrop_details(
         # that group+grade (LootDropCount == 0). They must not surface as
         # sources, otherwise the item page lists monsters that never drop it.
         for _g in list(_group_drop_info.keys()):
-            _kept = [_e for _e in _group_drop_info[_g] if any(_v > 0 for _v in (_e.get("drop_rates") or {}).values())]
+            _kept = [_e for _e in _group_drop_info[_g] if has_rate(_e)]
             if _kept:
                 _group_drop_info[_g] = _kept
             else:
                 del _group_drop_info[_g]
         # Sort by spawn_rate * drop_rate descending
         for _g_list in _group_drop_info.values():
-            _g_list.sort(key=lambda x: x["spawn_rate"] * x["drop_rates"].get("豪客赛", 0), reverse=True)
+            _g_list.sort(key=source_score, reverse=True)
 
         # Build valid translation-group pairs from all entries (keep even if 豪客赛=0)
         _valid_tg: set[tuple[str, str]] = set()
@@ -931,7 +947,7 @@ def build_and_save_lootdrop_details(
                 _g = map_base_to_group.get(_c["map"], "")
                 _hk = _hk_map.get(_g, 0)
                 _sr = _sr_map.get(_g, 100)
-                _score = _sr * _hk / 100
+                _score = _c.get("spawn_rate", _sr) if spawn_only else _sr * _hk / 100
                 _c["score"] = round(_score, 4)
         merged = {k: v for k, v in merged.items() if v["coords"]}
         for _v in merged.values():
@@ -1003,17 +1019,14 @@ def build_and_save_lootdrop_details(
         for _g_list in _group_drop_info.values():
             for _entry in _g_list:
                 _trans = _entry["translation"]
-                _score = round(_entry["spawn_rate"] * _entry["drop_rates"].get("豪客赛", 0) / 100, 4)
+                _score = round(source_score(_entry), 4)
                 if _trans not in _max_scores or _score > _max_scores[_trans]:
                     _max_scores[_trans] = _score
         for _m in monsters_out:
             _m["max_score"] = _max_scores.get(_m["translation"], _NO_SCORE)
         # Remove monsters whose group_drop_info entries all have zero rates
         _trans_with_any_rate: set[str] = {
-            _e["translation"]
-            for _g_entries in _group_drop_info.values()
-            for _e in _g_entries
-            if any(v > 0 for v in _e["drop_rates"].values())
+            _e["translation"] for _g_entries in _group_drop_info.values() for _e in _g_entries if has_rate(_e)
         }
         if _trans_with_any_rate:
             monsters_out = [_m for _m in monsters_out if _m["translation"] in _trans_with_any_rate]
@@ -1183,17 +1196,20 @@ def build_and_save_lootdrop_details(
                         for _entry in _entries:
                             _en = _entry.get("_entity_name", _entry["translation"])
                             _rate_en = "GoldChest_UnderSea" if _en == GOLDCHEST_SPECIAL else _en
-                            _vdr = drop_engine.get_variant_group_drop_rates(
-                                luck_grade, _rate_en, _g, item_name=variant_name
-                            )
-                            if not _vdr:
+                            if spawn_only:
+                                _vdr = drop_engine.get_graded_ore_rates(variant_name, _rate_en, _g)
+                                if not _vdr and not drop_engine.has_configured_item_source(variant_name, _rate_en, _g):
+                                    continue
+                            else:
                                 _vdr = drop_engine.get_variant_group_drop_rates(
-                                    luck_grade, "GoldChest", _g, item_name=variant_name
+                                    luck_grade, _rate_en, _g, item_name=variant_name
                                 )
-                            if not _vdr:
-                                _vdr = {"PVE": 0, "普通": 0, "豪客赛": 0}
-                            if _vdr.get("豪客赛", 0) <= 0:
-                                continue
+                                if not _vdr:
+                                    _vdr = drop_engine.get_variant_group_drop_rates(
+                                        luck_grade, "GoldChest", _g, item_name=variant_name
+                                    )
+                                if not _vdr or _vdr.get("豪客赛", 0) <= 0:
+                                    continue
                             _sid = _source_id(_public_source_entity(_en), _entry.get("_source_kind", "direct"))
                             if _sid not in sources:
                                 _translation_ids = source_ids_by_translation.get(_entry["translation"], set())
@@ -1239,6 +1255,8 @@ def build_and_save_lootdrop_details(
                 detail.pop("monsters", None)
                 detail.pop("group_drop_info", None)
                 if not detail["sources"] or not detail["variants"]:
+                    if spawn_only:
+                        continue
                     raise RuntimeError(f"empty merged lootdrop family: {item_name}")
                 _timings["variant_details"] += time.perf_counter() - _variant_details_started
             # Clean internal keys from group_drop_info before saving base detail

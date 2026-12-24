@@ -280,6 +280,14 @@ class SchemaManager:
             );
             CREATE INDEX IF NOT EXISTS idx_lrw_rate_grade ON lootdrop_rate_weights (rate_id, luck_grade);
 
+            CREATE TABLE IF NOT EXISTS graded_ore_drop_rates (
+                group_id TEXT NOT NULL,
+                map_group TEXT NOT NULL,
+                dungeon_grade INTEGER NOT NULL,
+                item_name TEXT NOT NULL,
+                chance REAL NOT NULL
+            );
+
             CREATE TABLE IF NOT EXISTS mutually_exclusive_groups (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 map_base TEXT NOT NULL,

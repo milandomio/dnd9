@@ -3,6 +3,18 @@ import type { SupportedLang } from './locale';
 type UILocaleDict = Record<string, string>;
 
 const BRAND_NAME = '越来越黑暗闪电指南 DarkFlashNav';
+const TEST_PROFILE_LABEL: Record<SupportedLang, string> = {
+  'zh-Hans': '测试服',
+  en: 'Test',
+  de: 'Testserver',
+  es: 'Pruebas',
+  fr: 'Test',
+  ja: 'テスト',
+  ko: '테스트',
+  'pt-BR': 'Teste',
+  ru: 'Тест',
+  'zh-Hant': '測試服',
+};
 
 const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
   'zh-Hans': {
@@ -215,6 +227,9 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': '缩放',
     'ui.detail.composite_rate': '综合爆率',
     'ui.detail.composite_spawn_rate': '综合生成率',
+    'ui.detail.ref_spawn_rate': '生成率：',
+    'ui.detail.single_draw_rate': '单次抽取爆率：',
+    'ui.filter.hide_zero_spawn_rate': '隐藏零生成率',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate': '该品质未配置掉落，爆率：0%',
     'ui.detail.ref_rate': '参考爆率：',
@@ -567,6 +582,9 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'Scale',
     'ui.detail.composite_rate': 'Composite Rate',
     'ui.detail.composite_spawn_rate': 'Composite Spawn Rate',
+    'ui.detail.ref_spawn_rate': 'Spawn Rate: ',
+    'ui.detail.single_draw_rate': 'Drop chance per draw: ',
+    'ui.filter.hide_zero_spawn_rate': 'Hide zero spawn rates',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       'This rarity is not configured to drop. Drop rate: 0%',
@@ -925,6 +943,8 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'Skalierung',
     'ui.detail.composite_rate': 'Gesamtrate',
     'ui.detail.composite_spawn_rate': 'Gesamte Spawn-Rate',
+    'ui.detail.ref_spawn_rate': 'Spawn-Rate: ',
+    'ui.filter.hide_zero_spawn_rate': 'Spawn-Rate von null ausblenden',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       'Diese Seltenheit ist nicht als Drop konfiguriert. Droprate: 0%',
@@ -1287,6 +1307,8 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'Escala',
     'ui.detail.composite_rate': 'Tasa compuesta',
     'ui.detail.composite_spawn_rate': 'Tasa de generación compuesta',
+    'ui.detail.ref_spawn_rate': 'Tasa de generación: ',
+    'ui.filter.hide_zero_spawn_rate': 'Ocultar tasas de generación cero',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       'Esta rareza no esta configurada como botin. Probabilidad: 0%',
@@ -1648,6 +1670,8 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'Échelle',
     'ui.detail.composite_rate': 'Taux composite',
     'ui.detail.composite_spawn_rate': 'Taux de génération composite',
+    'ui.detail.ref_spawn_rate': 'Taux d’apparition : ',
+    'ui.filter.hide_zero_spawn_rate': 'Masquer les taux d’apparition nuls',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       "Cette rarete n'est pas configuree comme butin. Taux: 0%",
@@ -2005,6 +2029,9 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'スケール',
     'ui.detail.composite_rate': '総合確率',
     'ui.detail.composite_spawn_rate': '総合生成率',
+    'ui.detail.ref_spawn_rate': '生成率：',
+    'ui.detail.single_draw_rate': '单次抽取爆率：',
+    'ui.filter.hide_zero_spawn_rate': '生成率がゼロの地点を非表示',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       'このレアリティはドロップに設定されていません。ドロップ率: 0%',
@@ -2358,6 +2385,8 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': '크기',
     'ui.detail.composite_rate': '종합 확률',
     'ui.detail.composite_spawn_rate': '종합 생성 확률',
+    'ui.detail.ref_spawn_rate': '생성 확률: ',
+    'ui.filter.hide_zero_spawn_rate': '생성 확률이 0인 지점 숨기기',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       '이 등급은 드롭으로 설정되지 않았습니다. 드롭률: 0%',
@@ -2717,6 +2746,8 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'Escala',
     'ui.detail.composite_rate': 'Taxa composta',
     'ui.detail.composite_spawn_rate': 'Taxa composta de geração',
+    'ui.detail.ref_spawn_rate': 'Taxa de geração: ',
+    'ui.filter.hide_zero_spawn_rate': 'Ocultar taxas de geração zero',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       'Esta raridade nao esta configurada para cair. Taxa: 0%',
@@ -3076,6 +3107,8 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': 'Масштаб',
     'ui.detail.composite_rate': 'Общий шанс',
     'ui.detail.composite_spawn_rate': 'Общий шанс появления',
+    'ui.detail.ref_spawn_rate': 'Шанс появления: ',
+    'ui.filter.hide_zero_spawn_rate': 'Скрыть точки с нулевым шансом появления',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate':
       'Эта редкость не настроена для выпадения. Шанс: 0%',
@@ -3428,6 +3461,9 @@ const UI_LOCALE: Record<SupportedLang, UILocaleDict> = {
     'ui.detail.scale': '縮放',
     'ui.detail.composite_rate': '綜合爆率',
     'ui.detail.composite_spawn_rate': '綜合生成率',
+    'ui.detail.ref_spawn_rate': '生成率：',
+    'ui.detail.single_draw_rate': '单次抽取爆率：',
+    'ui.filter.hide_zero_spawn_rate': '隱藏零生成率',
     'ui.detail.module_spawn_rate': '{rate}%',
     'ui.detail.no_drop_rate': '此稀有度未設定掉落。掉落率：0%',
     'ui.detail.ref_rate': '參考爆率：',
@@ -4165,7 +4201,11 @@ function extraUiDict(lang: SupportedLang): UILocaleDict {
     UI_EXTRA_LOCALE[lang] ??
     (lang.startsWith('zh') ? UI_EXTRA_LOCALE['zh-Hans'] : UI_EXTRA_LOCALE.en) ??
     {};
-  return { ...localized, 'ui.brand.name': BRAND_NAME };
+  return {
+    ...localized,
+    'ui.brand.name': BRAND_NAME,
+    'ui.nav.test': TEST_PROFILE_LABEL[lang],
+  };
 }
 
 export function uiT(lang: SupportedLang, key: string): string {

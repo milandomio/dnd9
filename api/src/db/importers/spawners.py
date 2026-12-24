@@ -3,6 +3,7 @@ from decimal import Decimal
 
 from config import LOOTDROP_DIR, LOOTDROP_GROUP_DIR, LOOTDROP_RATE_DIR, MAPS_DIR, SPAWNER_DIR
 from drop_rate import _round_rate
+from graded_ore_rates import ORE_POOL_GROUPS, ore_item_chances
 
 from .._helpers import load_json_dir, ue_asset_base_name
 from .spawner_coordinates import extract_all_spawners
@@ -280,6 +281,30 @@ class SpawnersImporter:
             "INSERT INTO lootdrop_rate_weights (rate_id, luck_grade, weight) VALUES (?, ?, ?)",
             rows,
         )
+        c.execute("DELETE FROM graded_ore_drop_rates")
+        pool_links = c.execute(
+            "SELECT DISTINCT group_id, lootdrop_id, lootdrop_rate_id FROM lootdrop_groups WHERE drop_count > 0"
+        ).fetchall()
+        ore_pools = load_json_dir(LOOTDROP_DIR)
+        ore_rows = []
+        for group_id, pool_id, rate_id in pool_links:
+            prefix = "id_lootdrop_gradedore_"
+            if not pool_id.lower().startswith(prefix):
+                continue
+            map_group = ORE_POOL_GROUPS.get(pool_id.lower()[len(prefix) :])
+            pool = ore_pools.get(pool_id)
+            rate_asset = files.get(rate_id)
+            if not (map_group and pool and rate_asset):
+                continue
+            items = pool[0].get("Properties", {}).get("LootDropItemArray", [])
+            rates = rate_asset[0].get("Properties", {}).get("LootDropRateItemArray", [])
+            for rate in rates:
+                grade = rate.get("DungeonGrade", 0)
+                if grade <= 0 or rate.get("Scope") != "EDCLootDropRateScope::DungeonGrade":
+                    continue
+                for item, chance in ore_item_chances(items, rate).items():
+                    ore_rows.append((group_id, map_group, grade, item, chance))
+        c.executemany("INSERT INTO graded_ore_drop_rates VALUES (?, ?, ?, ?, ?)", ore_rows)
         self.conn.commit()
         return len(rows)
 

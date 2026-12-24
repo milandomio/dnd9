@@ -72,6 +72,7 @@ class DropRateEngine:
         self._combined_spawn_rate_cache: dict[str, float] = {}
         self._item_to_ld_ids: dict[str, set[str]] = {}
         self._base_item_spawners: dict[str, set[str]] = {}
+        self._graded_ore_rates: dict[tuple[str, str, str], dict[int, float]] = {}
         self._variant_rate_cache: dict[tuple, float] = {}
         self._candidate_ids_cache: dict[str, set[str]] = {}
         self._all_groups_cache: dict[tuple, dict[str, dict[str, float]]] = {}
@@ -150,6 +151,13 @@ class DropRateEngine:
                         self._ore_ldg[_stripped] = _row["lootdrop_group_id"]
         for _spawners in self._ordered_group_spawners.values():
             _spawners.sort()
+
+        self._graded_ore_rates.clear()
+        if _c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='graded_ore_drop_rates'").fetchone():
+            for group_id, map_group, grade, item, chance in _c.execute(
+                "SELECT group_id, map_group, dungeon_grade, item_name, chance FROM graded_ore_drop_rates"
+            ):
+                self._graded_ore_rates.setdefault((group_id, map_group, item), {})[grade] = chance
 
         # lootdrop_groups
         for _row in _c.execute(
@@ -688,6 +696,32 @@ class DropRateEngine:
                 candidate_ids.update(_base_groups)
         self._candidate_ids_cache[monster_name] = candidate_ids
         return candidate_ids
+
+    def get_graded_ore_rates(self, item_name: str, entity_name: str, map_group: str) -> dict[str, float]:
+        group_id = self._spawner_ldg.get(entity_name)
+        if not group_id or not self._graded_ore_rates:
+            return {}
+        if _VARIANT_RE.match(item_name):
+            item_names = (item_name,)
+        else:
+            item_names = tuple(f"{item_name}_{suffix}" for suffix in self.get_existing_variant_suffixes(item_name))
+        by_mode: dict[str, float] = {}
+        for name in item_names:
+            for grade, chance in self._graded_ore_rates.get((group_id, map_group, name), {}).items():
+                mode = DUNGEON_MODE_NAMES.get(grade // 1000)
+                if mode is not None:
+                    by_mode[mode] = by_mode.get(mode, 0) + chance
+        return {mode: _round_rate(chance) for mode, chance in by_mode.items()}
+
+    def has_configured_item_source(self, item_name: str, entity_name: str, group_key: str) -> bool:
+        """Check group membership without consulting drop-rate weights."""
+        return any(
+            drop_count > 0 and any(count > 0 for _, count in self._ld_rate_items.get(drop_id, {}).get(item_name, ()))
+            for group_id in self._get_candidate_ids(entity_name)
+            for mode in DUNGEON_MODE_NAMES
+            for suffix in MODULE_GROUP_FLOOR_SUFFIXES.get(group_key, ())
+            for drop_id, _, drop_count in self._ld_groups.get(group_id, {}).get(mode * 1000 + suffix, ())
+        )
 
     def get_variant_group_drop_rates(
         self, luck_grade: int, monster_name: str, group_key: str, item_name: str = ""
